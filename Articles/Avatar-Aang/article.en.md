@@ -10,7 +10,7 @@ tags:
   - avatar-the-last-airbender
   - air-nomads
   - animation
-cover: images/cover-avatar-aang.jpg
+cover: images/cover-avatar-aang-adult-avatar-state.webp
 order: 1
 reading_time_minutes: 10
 ---
@@ -21,9 +21,9 @@ reading_time_minutes: 10
 
 > **Spoiler warning:** This article discusses the complete story of Avatar: The Last Airbender and Aang's later life as shown in The Legend of Korra, including both endings.
 
-![Avatar Aang: The Last Airbender](images/cover-avatar-aang.jpg)
+![Adult Avatar Aang in the Avatar State, eyes and arrow glowing](images/cover-avatar-aang-adult-avatar-state.webp)
 
-*Avatar Aang promotional artwork from Magic: The Gathering — Avatar: The Last Airbender. Character and artwork are copyrighted promotional material belonging to Nickelodeon, Paramount, Wizards of the Coast, and their respective rights holders; no license is claimed. Composited on an original background for editorial identification only.*
+*Adult Aang in the Avatar State — official textless key art for the film Avatar Aang: The Last Airbender (Paramount+ / Avatar Studios, 2026). Copyrighted promotional material belonging to Paramount, Nickelodeon, Avatar Studios, and their respective rights holders; no license is claimed. Used for editorial identification only.*
 
 > Aang's power matters because he keeps asking what power must never be allowed to do.
 

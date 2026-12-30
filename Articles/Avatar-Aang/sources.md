@@ -12,11 +12,12 @@
 ## Images
 All four images are copyrighted promotional/editorial material. No license is claimed for any of them; they are used for editorial identification only. Avatar: The Last Airbender, Aang, and the artwork belong to Nickelodeon, Paramount, and their respective rights holders (plus Wizards of the Coast for the Magic: The Gathering artwork).
 
-- `images/cover-avatar-aang.jpg` (existing, kept from base article)
-  - Original: Avatar Aang promotional artwork for Magic: The Gathering — Avatar: The Last Airbender
-  - Source page: https://magic.wizards.com/en/products/avatar-the-last-airbender
-  - Rights: Promotional, copyrighted artwork. Character and artwork belong to Nickelodeon, Paramount, Wizards of the Coast, and their respective rights holders. No license is claimed.
-  - Changes: composited on an original dark background, resized, and sharpened for editorial identification.
+- `images/cover-avatar-aang-adult-avatar-state.webp` (main/cover image)
+  - Original: Official textless Paramount+ hero key art for the film Avatar Aang: The Last Airbender (released on Paramount+ 2026-07-25): adult Aang with eyes and arrow glowing in the Avatar State against teal carved Air Nomad circles
+  - Source image: https://avatar-news.com/img/movie/aang-movie-hero-avatar-state-aang-textless-1200.webp
+  - Source page: https://avatar-news.com/projects/avatar-aang-film/ (image credited there to Paramount+ / Avatar Studios)
+  - Rights: Copyrighted promotional key art. Character and artwork belong to Paramount, Nickelodeon, Avatar Studios, and their respective rights holders. No license is claimed; editorial identification use only.
+  - Changes: none to the artwork; downloaded as published (1200x675 WebP, 29,606 bytes).
 - `images/detail-avatar-aang-glider.jpg` (new)
   - Original: Nickelodeon promotional artwork of Aang flying on his glider staff, with series title treatment
   - Source image: https://lightbox-prod.imgix.net/images/assets/100238492-5593260-Avatar_The_Last_Airbender_S3_STV1.jpg

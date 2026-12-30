@@ -10,7 +10,7 @@ tags:
   - avatar-the-last-airbender
   - air-nomads
   - animation
-cover: images/cover-avatar-aang.jpg
+cover: images/cover-avatar-aang-adult-avatar-state.webp
 order: 1
 reading_time_minutes: 10
 ---
@@ -21,9 +21,9 @@ reading_time_minutes: 10
 
 > **هشدار اسپویلر:** این مقاله داستان کامل Avatar: The Last Airbender و زندگی بعدی آنگ در The Legend of Korra، از جمله پایان هر دو، را بررسی می‌کند.
 
-![آواتار آنگ؛ آخرین بادافزار](images/cover-avatar-aang.jpg)
+![آواتار آنگ بزرگسال در حالت آواتار، با چشم‌ها و پیکان درخشان](images/cover-avatar-aang-adult-avatar-state.webp)
 
-*تصویر تبلیغاتی آواتار آنگ از Magic: The Gathering — Avatar: The Last Airbender. شخصیت و اثر، مادهٔ تبلیغاتی دارای حق نشر و متعلق به Nickelodeon، ‏Paramount، ‏Wizards of the Coast و صاحبان حقوق مربوط‌اند؛ هیچ مجوزی ادعا نمی‌شود. برای شناسایی تحریری روی پس‌زمینه‌ای اصیل ترکیب شده است.*
+*آنگ بزرگسال در حالت آواتار؛ تصویر کلیدی رسمی و بدون نوشتهٔ فیلم Avatar Aang: The Last Airbender ‏(Paramount+ / Avatar Studios، ‏2026). مادهٔ تبلیغاتی دارای حق نشر و متعلق به Paramount، ‏Nickelodeon، ‏Avatar Studios و صاحبان حقوق مربوط است؛ هیچ مجوزی ادعا نمی‌شود و فقط برای شناسایی تحریری به کار رفته است.*
 
 > قدرت آنگ مهم است، چون او پیوسته می‌پرسد قدرت هرگز نباید اجازه داشته باشد چه کاری انجام دهد.
 
