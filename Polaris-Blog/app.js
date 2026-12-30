@@ -2,15 +2,15 @@
 "use strict";
 const DATA=window.PB_DATA||[];
 const I18N={
- en:{tagline:"Independent articles",foot:"Polaris Blog — independent articles in English and Persian.",kicker:"Science · Culture · History · Technology",heroA:"Independent articles,",heroB:"read with attention.",hero:"Carefully researched long-form writing in English and Persian — online or offline, with sources and a full image gallery in every piece.",read:"Read the articles",articles:"Articles",languages:"Languages",sections:"Sections each",search:"Search articles…",all:"All",featured:"Featured",min:"min read",sectionsWord:"sections",back:"All articles",toc:"Contents",copy:"Copy link",copied:"Copied ✓",prev:"Previous article",next:"Next article",gallery:"Gallery",noResult:"No article matches your search.",sortNew:"Newest first",sortOld:"Oldest first",sortRead:"Reading time",sortTitle:"Title A–Z",results:"articles shown",openImage:"Open image",close:"Close",prevImg:"Previous image",nextImg:"Next image",smaller:"Smaller text",larger:"Larger text",sort:"Sort articles",theme:"Toggle theme",home:"Polaris Blog home"},
- fa:{tagline:"مقاله‌های مستقل",foot:"Polaris Blog — مقاله‌های مستقل به انگلیسی و فارسی.",kicker:"علم · فرهنگ · تاریخ · فناوری",heroA:"مقاله‌های مستقل،",heroB:"برای خواندن با تأمل.",hero:"نوشته‌های مفصل و دقیق‌پژوهش‌شده به انگلیسی و فارسی؛ آنلاین یا آفلاین، با منابع و نگارخانهٔ کامل تصاویر در هر مقاله.",read:"خواندن مقاله‌ها",articles:"مقاله",languages:"زبان",sections:"بخش در هر مقاله",search:"جست‌وجوی مقاله‌ها…",all:"همه",featured:"منتخب",min:"دقیقه مطالعه",sectionsWord:"بخش",back:"همهٔ مقاله‌ها",toc:"فهرست بخش‌ها",copy:"کپی پیوند",copied:"کپی شد ✓",prev:"مقالهٔ قبلی",next:"مقالهٔ بعدی",gallery:"نگارخانه",noResult:"مقاله‌ای با این جست‌وجو پیدا نشد.",sortNew:"تازه‌ترین اول",sortOld:"قدیمی‌ترین اول",sortRead:"زمان مطالعه",sortTitle:"عنوان الفبا",results:"مقاله نمایش داده شد",openImage:"باز کردن تصویر",close:"بستن",prevImg:"تصویر قبلی",nextImg:"تصویر بعدی",smaller:"متن کوچک‌تر",larger:"متن بزرگ‌تر",sort:"مرتب‌سازی مقاله‌ها",theme:"تغییر تم",home:"صفحهٔ اصلی Polaris Blog"}
+ en:{read:"Read the articles",articles:"Articles",languages:"Languages",sections:"Sections each",search:"Search articles…",all:"All",featured:"Featured",min:"min read",sectionsWord:"sections",back:"All articles",toc:"Contents",copy:"Copy link",copied:"Copied ✓",prev:"Previous article",next:"Next article",gallery:"Gallery",noResult:"No article matches your search.",sortOrder:"Article order",sortNew:"Newest first",more:"Show more articles",sortOld:"Oldest first",sortRead:"Reading time",sortTitle:"Title A–Z",results:"articles shown",openImage:"Open image",close:"Close",prevImg:"Previous image",nextImg:"Next image",smaller:"Smaller text",larger:"Larger text",sort:"Sort articles",theme:"Toggle theme",home:"Polaris Blog home"},
+ fa:{read:"خواندن مقاله‌ها",articles:"مقاله",languages:"زبان",sections:"بخش در هر مقاله",search:"جست‌وجوی مقاله‌ها…",all:"همه",featured:"منتخب",min:"دقیقه مطالعه",sectionsWord:"بخش",back:"همهٔ مقاله‌ها",toc:"فهرست بخش‌ها",copy:"کپی پیوند",copied:"کپی شد ✓",prev:"مقالهٔ قبلی",next:"مقالهٔ بعدی",gallery:"نگارخانه",noResult:"مقاله‌ای با این جست‌وجو پیدا نشد.",sortOrder:"ترتیب مقاله‌ها",sortNew:"تازه‌ترین اول",more:"نمایش مقاله‌های بیشتر",sortOld:"قدیمی‌ترین اول",sortRead:"زمان مطالعه",sortTitle:"عنوان الفبا",results:"مقاله نمایش داده شد",openImage:"باز کردن تصویر",close:"بستن",prevImg:"تصویر قبلی",nextImg:"تصویر بعدی",smaller:"متن کوچک‌تر",larger:"متن بزرگ‌تر",sort:"مرتب‌سازی مقاله‌ها",theme:"تغییر تم",home:"صفحهٔ اصلی Polaris Blog"}
 };
 const store={get(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 const QS=new URLSearchParams(location.search);
 let lang=(QS.get("lang")||store.get("pb-lang","en"))==="fa"?"fa":"en";
 let theme=(QS.get("theme")||store.get("pb-theme","dark"))==="light"?"light":"dark";
 let fs=parseFloat(store.get("pb-fs","1.08"))||1.08;
-let query="",cat="all",sort="new",currentSlug=null;
+let query="",cat="all",sort="order",currentSlug=null,shown=12;
 const $=s=>document.querySelector(s), app=$("#app");
 const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const t=()=>I18N[lang];
@@ -20,7 +20,7 @@ function applyChrome(){
  document.documentElement.dataset.theme=theme;
  const mc=document.querySelector('meta[name="theme-color"]');
  if(mc)mc.setAttribute("content",theme==="dark"?"#232329":"#efeee8");
- $("#tagline").textContent=t().tagline;$("#footText").textContent=t().foot;
+ $("#footText").textContent="Polaris Blog · "+DATA.length+" "+t().articles;
  $("#langEn").classList.toggle("on",lang==="en");$("#langFa").classList.toggle("on",lang==="fa");
  $("#themeBtn").setAttribute("aria-label",t().theme);
  $(".brand").setAttribute("aria-label",t().home);
@@ -35,7 +35,7 @@ function metaHtml(d,a){
  return `<span class="cat">${esc(d.category)}</span><span><b class="val">${d.sections.length}</b> ${t().sectionsWord}</span><span><b class="val">${d.reading}</b> ${t().min}</span>${a.date?`<span class="val">${a.date}</span>`:""}`;
 }
 function card(a,i,featured){
- const d=a[lang],num=String(DATA.indexOf(a)+1).padStart(2,"0");
+ const d=a[lang],num=String(a[lang].order||DATA.indexOf(a)+1).padStart(2,"0");
  return `<article class="card ${featured?"featured":""}">
   <a class="thumb" href="#/article/${a.slug}" aria-label="${esc(d.title)}"><img src="${a.cover}" alt="${esc(d.coverAlt)}" loading="${i<2?"eager":"lazy"}"><span class="badge">${esc(d.category)}${featured?" · "+t().featured:""}</span><span class="num" aria-hidden="true">${num}</span></a>
   <div class="body"><h2><a href="#/article/${a.slug}">${esc(d.title)}</a></h2><p>${esc(d.subtitle)}</p>
@@ -45,28 +45,27 @@ function home(){
  currentSlug=null;
  const cats=[...new Map(DATA.map(a=>[a.catkey,a[lang].category])).entries()];
  let list=DATA.filter(a=>(cat==="all"||a.catkey===cat)&&(!query||(a[lang].title+" "+a[lang].subtitle+" "+a[lang].plain+" "+(a[lang].tags||[]).join(" ")).toLowerCase().includes(query.toLowerCase())));
- if(sort==="old")list=[...list].reverse();
+ if(sort==="new")list=[...list].sort((x,y)=>(y.date||"").localeCompare(x.date||"")||(x.en.order-y.en.order));
+ if(sort==="old")list=[...list].sort((x,y)=>(x.date||"").localeCompare(y.date||"")||(x.en.order-y.en.order));
  if(sort==="read")list=[...list].sort((x,y)=>x[lang].reading-y[lang].reading);
  if(sort==="title")list=[...list].sort((x,y)=>x[lang].title.localeCompare(y[lang].title));
- const sec=DATA.length?Math.max(...DATA.map(a=>a[lang].sections.length)):0;
- const plain=!query&&cat==="all"&&sort==="new";
- app.innerHTML=`<section class="hero"><span class="kicker">${t().kicker}</span>
-  <h1>${t().heroA}<br><span class="hl">${t().heroB}</span> <span class="star" aria-hidden="true">✦</span></h1>
-  <p>${t().hero}</p>
-  <div class="hero-row"><a class="cta" href="#articles" id="readCta">${t().read} <span aria-hidden="true">↓</span></a>
-  <div class="stats"><div class="stat"><b>${DATA.length}</b><span>${t().articles}</span></div>
-  <div class="stat"><b>2</b><span>${t().languages}</span></div>
-  <div class="stat"><b>${sec}</b><span>${t().sections}</span></div></div></div></section>
+ const plain=!query&&cat==="all"&&sort==="order";
+ const visible=list.slice(0,shown);
+ app.innerHTML=`<section class="hero" aria-label="${DATA.length} ${t().articles}">
+  <h1 class="hero-count"><span class="hl">${DATA.length}</span> ${t().articles} <span class="star" aria-hidden="true">✦</span></h1>
+  <div class="hero-row"><a class="cta" href="#articles" id="readCta">${t().read} <span aria-hidden="true">↓</span></a></div></section>
   <div class="toolbar" id="articles"><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg><input id="q" type="search" placeholder="${t().search}" value="${esc(query)}" aria-label="${t().search}"><kbd>/</kbd></label>
   <div class="chips"><button class="chip ${cat==="all"?"on":""}" data-cat="all">${t().all}</button>${cats.map(([k,v])=>`<button class="chip ${cat===k?"on":""}" data-cat="${k}">${esc(v)}</button>`).join("")}</div>
   <select class="sort" id="sort" aria-label="${t().sort}">
-   <option value="new" ${sort==="new"?"selected":""}>${t().sortNew}</option><option value="old" ${sort==="old"?"selected":""}>${t().sortOld}</option>
+   <option value="order" ${sort==="order"?"selected":""}>${t().sortOrder}</option><option value="new" ${sort==="new"?"selected":""}>${t().sortNew}</option><option value="old" ${sort==="old"?"selected":""}>${t().sortOld}</option>
    <option value="read" ${sort==="read"?"selected":""}>${t().sortRead}</option><option value="title" ${sort==="title"?"selected":""}>${t().sortTitle}</option></select></div>
   <p class="result-count"><b>${list.length}</b> ${t().results}</p>
-  ${list.length?`<div class="grid">${list.map((a,i)=>card(a,i,plain&&i===0)).join("")}</div>`:`<div class="empty">${t().noResult}</div>`}`;
- const q=$("#q");q.oninput=()=>{query=q.value;const pos=q.selectionStart;home();const nq=$("#q");nq.focus();try{nq.setSelectionRange(pos,pos)}catch(e){}};
- app.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{cat=b.dataset.cat;render();});
- $("#sort").onchange=e=>{sort=e.target.value;home();};
+  ${list.length?`<div class="grid">${visible.map((a,i)=>card(a,i,plain&&i===0)).join("")}</div>`:`<div class="empty">${t().noResult}</div>`}
+  ${list.length>visible.length?`<div class="more-row"><button class="cta more-btn" id="moreBtn" type="button">${t().more} (${list.length-visible.length})</button></div>`:""}`;
+ const q=$("#q");q.oninput=()=>{query=q.value;shown=12;const pos=q.selectionStart;home();const nq=$("#q");nq.focus();try{nq.setSelectionRange(pos,pos)}catch(e){}};
+ app.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{cat=b.dataset.cat;shown=12;render();});
+ const mb=$("#moreBtn");if(mb)mb.onclick=()=>{shown+=12;home();};
+ $("#sort").onchange=e=>{sort=e.target.value;shown=12;home();};
  $("#readCta").onclick=e=>{e.preventDefault();document.getElementById("articles").scrollIntoView({behavior:"smooth",block:"start"});};
 }
 let lbItems=[],lbIdx=0,lbReturnFocus=null;
@@ -140,7 +139,7 @@ function article(slug){
 function render(){
  applyChrome();
  const m=location.hash.match(/^#\/article\/([\w-]+)/);
- if(m)article(m[1]);else{document.title="Polaris Blog — Independent Bilingual Articles";home();}
+ if(m)article(m[1]);else{document.title="Polaris Blog";home();}
  updateProgress();
 }
 function updateProgress(){
