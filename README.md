@@ -1,82 +1,47 @@
 <div align="center">
 
-<img src="assets/logo.svg" width="96" alt="Polaris Blog logo">
+<img src="Polaris-Blog/logo.svg" width="92" alt="Polaris Blog logo">
 
 # Polaris Blog
 
-**Independent articles for curious minds — in English and Persian, online or fully offline.**
+**Independent, carefully researched articles in English and Persian — readable online or offline.**
 
-[Read online](https://polaris-void.github.io/Polaris-Blog/) · [فارسی](README.FA.md)
+[Read the publication](https://polaris-void.github.io/Polaris-Blog/) · [نسخهٔ فارسی](README.FA.md)
+
+<img src="Polaris-Blog/PREVIEW.png" alt="Polaris Blog preview" width="100%">
+
+<img src="Polaris-Blog/PREVIEW-COMBINED.png" alt="Polaris Blog dark and light themes" width="100%">
 
 </div>
 
-![Polaris Blog — dark theme](PREVIEW.png)
-
 ## About
 
-Polaris Blog is an independent bilingual publication. Every article stands on
-its own subject — science, culture, history, technology — researched against
-primary or reputable sources, written to be read slowly, and published in
-complete English and Persian editions. The Persian edition is a full
-right-to-left reading experience in Vazirmatn, not a machine-translated mirror.
+Polaris Blog is an independent bilingual publication. Every article is written and published in both English and Persian, with the same structure, images and sources in each language. Topics span science, culture, history and technology. The reading experience is built for attention: a clean editorial layout, full right-to-left Persian typography with Vazirmatn, dark and light themes, search and category filtering, a table of contents with reading progress, and a full-screen image gallery.
 
-The whole archive also lives in a single self-contained `index.html`:
-embedded fonts and images, zero network requests, dark and light themes,
-search, category filter, sorting, article table of contents, reading
-progress, font-size control, copy-link, hash deep links, and a print
-stylesheet. Save the file and the publication works anywhere, offline.
+## How it works
 
-## Articles
+The site is a fast static publication served by GitHub Pages. The root `index.html` loads the interface from the `Polaris-Blog/` folder, and all article content is generated automatically from Markdown:
 
-| Article | Category | Sections | Languages |
-|---|---|---|---|
-| Polaris — the North Star, precisely | Astronomy | 6 | English · فارسی |
-| Void — the emptiest places in the universe | Cosmology | 6 | English · فارسی |
-| Avatar Aang — the last airbender | Culture | 6 | English · فارسی |
+- Each article lives in its own folder under `Articles/`, with `article.en.md`, `article.fa.md`, `sources.md` and an `images/` folder.
+- A GitHub Actions workflow watches the `Articles/` folder. Whenever Markdown or images are added or changed, it regenerates `Polaris-Blog/data.js` and commits it back — the new or updated article appears on the site with no other manual step.
+- The same build can be run locally with `python3 Polaris-Blog/tools/build.py`.
 
-Each article has an at-a-glance facts table, a central pull-quote, cited
-sources, and credited images. The Avatar Aang article carries a spoiler
-warning and covers the complete story.
+## Adding an article
 
-![Polaris Blog article view](PREVIEW-ARTICLE.png)
-
-## Dark and light
-
-![Polaris Blog — dark and light themes](PREVIEW-COMBINED.png)
+1. Create a folder under `Articles/` with an English name, for example `Articles/My-Topic/`.
+2. Add `article.en.md` and `article.fa.md` (start from the templates in `Polaris-Blog/templates/`), plus `sources.md`.
+3. Put images in `Articles/My-Topic/images/` with English file names and reference them from the Markdown.
+4. Commit and push. The workflow builds and publishes automatically.
 
 ## Repository structure
 
-| Path | What it is |
+| Path | Purpose |
 |---|---|
-| `index.html` | The complete publication in one offline file |
-| `articles/<slug>/article.en.md` | English article source |
-| `articles/<slug>/article.fa.md` | Persian article source |
-| `articles/<slug>/sources.md` | Sources and image credits |
-| `articles/<slug>/images/` | Article images |
-| `templates/` | Article templates (EN/FA) and the editorial standard |
-| `tools/` | Build script and site template |
-| `assets/logo.svg` | The Polaris Blog mark |
-| `PREVIEW*.png` | Screenshots captured from the actual `index.html` |
+| `index.html` | Site entry point for GitHub Pages |
+| `Polaris-Blog/` | Interface: styles, scripts, generated data, logo, fonts, previews, templates and build tool |
+| `Articles/` | One folder per article: bilingual Markdown, sources and images |
+| `.github/workflows/` | Automatic build on every article change |
 
-Markdown is the source of truth: adding an article means adding one folder
-with both language editions, sources, and images, then rebuilding
-`index.html` with `tools/build.py`.
+## License and image rights
 
-## Editorial standard
-
-See `templates/EDITORIAL-STANDARD.md`. In short: every article is
-independent and self-contained; facts are checked against primary or
-reputable sources; contested claims are labelled as debated; numbers carry
-their uncertainties; and every image is credited with its license or rights
-status in `sources.md` — no license is claimed unless verified.
-
-**Image rights note:** the Avatar Aang images are promotional artwork and
-remain the property of their respective rights holders; they are used for
-editorial identification and no open license is claimed for them. The same
-care applies to any image whose `sources.md` carries a publication note.
-
-## License
-
-Code and original text are released under the
-[Apache License 2.0](LICENSE). Article images belong to their respective
-rights holders as documented in each `sources.md`.
+Code and original text are released under the [Apache License 2.0](LICENSE). Images belong to their respective rights holders; each article's `sources.md` records the credit and license or editorial-use basis for every image, and no license is claimed where none was granted.
