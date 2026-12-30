@@ -141,7 +141,7 @@ def build():
         art["catkey"]=re.sub(r"[^a-z0-9]+","-",art["en"].get("category","general").lower()).strip("-") or "general"
         art["date"]=art["en"].get("date","")
         data.append(art); print(slug,len(art["en"]["sections"]),"sections",len(imgmap),"images")
-    data.sort(key=lambda a:(a["en"].get("order",99),a["slug"])); data.sort(key=lambda a:a.get("date",""),reverse=True)
+    data.sort(key=lambda a:(a["en"].get("order",99),a["slug"]))  # stable article numbering by front-matter order; new articles append with next order
     OUT.parent.mkdir(parents=True,exist_ok=True)
     OUT.write_text("window.PB_DATA="+json.dumps(data,ensure_ascii=False)+";\n")
     print("data.js bytes",OUT.stat().st_size,"articles",len(data))
