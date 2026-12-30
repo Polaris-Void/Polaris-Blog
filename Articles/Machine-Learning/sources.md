@@ -1,0 +1,41 @@
+# Sources and image credits
+
+## Article sources
+- Samuel, A. L. 1959, "Some Studies in Machine Learning Using the Game of Checkers", IBM Journal of Research and Development (origin of the term; learning without explicit programming): https://doi.org/10.1147/rd.33.0210
+- Google — Machine Learning Crash Course (supervised learning, classification vs regression, training/validation/test splits, overfitting, regularisation, precision and recall, ROC curves): https://developers.google.com/machine-learning/crash-course
+- Hastie, T., Tibshirani, R. & Friedman, J. — The Elements of Statistical Learning (bias–variance trade-off, cross-validation, model families): https://web.stanford.edu/~hastie/ElemStatLearn/
+- Sutton, R. S. & Barto, A. G. — Reinforcement Learning: An Introduction, 2nd edition (agent, environment, reward, exploration vs exploitation): http://incompleteideas.net/book/the-book-2nd.html
+- scikit-learn documentation — Cross-validation: evaluating estimator performance (held-out evaluation, leakage risks): https://scikit-learn.org/stable/modules/cross_validation.html
+- NIST — Towards a Standard for Identifying and Managing Bias in Artificial Intelligence (sources of bias in data, models, and deployment): https://www.nist.gov/publications/towards-standard-identifying-and-managing-bias-artificial-intelligence
+
+## Images
+- `images/cover-machine-learning.jpg` (1600×900)
+  - Original: AlphaGo computer rack — decommissioned AlphaGo backend rack.
+  - Credit: Immigrant laborer (Wikimedia Commons)
+  - License: CC0 1.0 Universal (public domain dedication) — https://creativecommons.org/publicdomain/zero/1.0/
+  - Source: https://commons.wikimedia.org/wiki/File:AlphaGo_computer_rack.jpg
+  - Changes: cropped to 16:9 and resized.
+- `images/detail-supervised-unsupervised-learning.png` (1347×633)
+  - Original: Supervised and unsupervised machine learning (diagram).
+  - Credit: Langs, G., Röhrich, S., Hofmanninger, J. et al.
+  - License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0
+  - Source: https://commons.wikimedia.org/wiki/File:Supervised_and_unsupervised_machine_learning.webp
+  - Changes: converted from WebP to PNG and resized.
+- `images/detail-reinforcement-learning.png` (1280×1238)
+  - Original: Reinforcement learning diagram — agent, environment, state, action, reward loop.
+  - Credit: Megajuice (Wikimedia Commons)
+  - License: CC0 1.0 Universal (public domain dedication) — https://creativecommons.org/publicdomain/zero/1.0/
+  - Source: https://commons.wikimedia.org/wiki/File:Reinforcement_learning_diagram.svg
+  - Changes: rendered from SVG on a white background and resized.
+- `images/detail-overfitting.png` (1280×1280)
+  - Original: Overfitting — diagram showing overfitting of a classifier.
+  - Credit: Chabacano (Wikimedia Commons)
+  - License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) — https://creativecommons.org/licenses/by-sa/4.0
+  - Source: https://commons.wikimedia.org/wiki/File:Overfitting.svg
+  - Changes: rendered from SVG on a white background and resized. The rendered version is offered under the same CC BY-SA 4.0 license.
+- `images/detail-roc-curve.png` (1280×839)
+  - Original: ROC curve.
+  - Credit: Masato8686819 (Wikimedia Commons)
+  - License: Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0) — https://creativecommons.org/licenses/by-sa/3.0
+  - Source: https://commons.wikimedia.org/wiki/File:ROC_curve.svg
+  - Changes: rendered from SVG on a white background and resized. The rendered version is offered under the same CC BY-SA 3.0 license.
