@@ -11,7 +11,7 @@ tags:
   - air-nomads
   - animation
 cover: images/cover-avatar-aang.jpg
-order: 3
+order: 1
 reading_time_minutes: 10
 ---
 
