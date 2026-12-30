@@ -2,9 +2,9 @@
    Signature: ink outline + hard offset shadow (zero blur), pink = active,
    yellow = badge/CTA, cyan = meta values, doodle tile + aurora ground,
    Vazirmatn heavy weights, sticker press physics on everything clickable. */
-@font-face{font-family:Vazirmatn;font-weight:400;font-display:swap;src:url(fonts/vazirmatn-400.woff2) format('woff2')}
-@font-face{font-family:Vazirmatn;font-weight:700;font-display:swap;src:url(fonts/vazirmatn-700.woff2) format('woff2')}
-@font-face{font-family:Vazirmatn;font-weight:900;font-display:swap;src:url(fonts/vazirmatn-900.woff2) format('woff2')}
+/* Two files cover every weight (ranges), one less download on slow links */
+@font-face{font-family:Vazirmatn;font-weight:100 600;font-display:swap;src:url(fonts/vazirmatn-400.woff2) format('woff2')}
+@font-face{font-family:Vazirmatn;font-weight:700 900;font-display:swap;src:url(fonts/vazirmatn-900.woff2) format('woff2')}
 
 :root,html[data-theme="dark"]{color-scheme:dark;
   --bg:#232329;--bg-deep:#1c1c22;--ink:#101016;--ink-soft:#17171f;
@@ -114,8 +114,12 @@ html{scrollbar-width:thin;scrollbar-color:var(--ink) transparent}
 html[data-theme="light"] .icon-btn .sun{display:none}
 html[data-theme="light"] .icon-btn .moon{display:block}
 /* language toggle — same button as theme toggle, label = other language */
-.lang-btn{width:auto;min-width:38px;padding:0 11px;font-size:13px;font-weight:800;line-height:1;
-  white-space:nowrap}
+.lang-btn{width:auto;min-width:38px;padding:0 12px;font-size:13.5px;font-weight:800;
+  line-height:1.9;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;
+  text-align:center;overflow:visible}
+/* Vazirmatn Persian glyphs sit low in their line box: lift the FA label
+   (shown while UI language is English) into true optical center */
+html[lang="en"] .lang-btn{padding-bottom:4px}
 
 main{position:relative;z-index:1;max-width:1280px;margin:0 auto;
   padding:0 clamp(14px,3.5vw,40px) 76px}
@@ -502,3 +506,14 @@ img.img-broken{background:var(--bg-deep) var(--doodle);min-height:120px;object-f
 .boot-error .cta{cursor:pointer;font:inherit}
 #loader.done{opacity:0;pointer-events:none}
 @media print{#loader{display:none!important}}
+
+/* Article body skeleton while the lazy body file loads */
+.skeleton{-webkit-user-select:none;user-select:none;padding:6px 0 2px}
+.sk-line,.sk-block{border:2.5px solid var(--ink);border-radius:10px;margin:14px 0;
+ background:linear-gradient(100deg,var(--card-solid) 40%,var(--surface) 50%,var(--card-solid) 60%);
+ background-size:200% 100%;animation:skShimmer 1.3s linear infinite}
+.sk-line{height:18px}.sk-line.w60{width:60%;height:26px}.sk-line.w80{width:80%}
+.sk-line.w70{width:70%}.sk-block{height:190px;border-radius:18px}
+.sk-msg{text-align:center;font-weight:700;color:var(--text-dim);margin-top:18px}
+@keyframes skShimmer{from{background-position:180% 0}to{background-position:-20% 0}}
+@media(prefers-reduced-motion:reduce){.sk-line,.sk-block{animation:none}}

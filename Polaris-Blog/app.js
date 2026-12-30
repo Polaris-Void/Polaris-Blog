@@ -1,9 +1,10 @@
 (function(){
 "use strict";
-const DATA=window.PB_DATA||[];
+let DATA=Array.isArray(window.PB_META)?window.PB_META:[];
+const bodyCache=new Map();let articleToken=0;
 const I18N={
- en:{read:"Read the articles",articles:"Articles",languages:"Languages",sections:"Sections each",search:"Search articles…",all:"All",featured:"Featured",min:"min read",sectionsWord:"sections",back:"All articles",toc:"Contents",copy:"Copy link",copied:"Copied ✓",prev:"Previous article",next:"Next article",gallery:"Gallery",noResult:"No article matches your search.",sortOrder:"Article order",sortNew:"Newest first",more:"Show more articles",sortOld:"Oldest first",sortRead:"Reading time",sortTitle:"Title A–Z",results:"articles shown",openImage:"Open image",close:"Close",prevImg:"Previous image",nextImg:"Next image",smaller:"Smaller text",larger:"Larger text",sort:"Sort articles",theme:"Toggle theme",home:"Polaris Blog home",loadError:"The articles could not be loaded. Check your connection and try again.",retry:"Retry"},
- fa:{read:"خواندن مقاله‌ها",articles:"مقاله",languages:"زبان",sections:"بخش در هر مقاله",search:"جست‌وجوی مقاله‌ها…",all:"همه",featured:"منتخب",min:"دقیقه مطالعه",sectionsWord:"بخش",back:"همهٔ مقاله‌ها",toc:"فهرست بخش‌ها",copy:"کپی پیوند",copied:"کپی شد ✓",prev:"مقالهٔ قبلی",next:"مقالهٔ بعدی",gallery:"نگارخانه",noResult:"مقاله‌ای با این جست‌وجو پیدا نشد.",sortOrder:"ترتیب مقاله‌ها",sortNew:"تازه‌ترین اول",more:"نمایش مقاله‌های بیشتر",sortOld:"قدیمی‌ترین اول",sortRead:"زمان مطالعه",sortTitle:"عنوان الفبا",results:"مقاله نمایش داده شد",openImage:"باز کردن تصویر",close:"بستن",prevImg:"تصویر قبلی",nextImg:"تصویر بعدی",smaller:"متن کوچک‌تر",larger:"متن بزرگ‌تر",sort:"مرتب‌سازی مقاله‌ها",theme:"تغییر تم",home:"صفحهٔ اصلی Polaris Blog",loadError:"مقاله‌ها بارگذاری نشدند. اتصال اینترنت را بررسی و دوباره تلاش کنید.",retry:"تلاش دوباره"}
+ en:{read:"Read the articles",articles:"Articles",languages:"Languages",sections:"Sections each",search:"Search articles…",all:"All",featured:"Featured",min:"min read",sectionsWord:"sections",back:"All articles",toc:"Contents",copy:"Copy link",copied:"Copied ✓",prev:"Previous article",next:"Next article",gallery:"Gallery",noResult:"No article matches your search.",sortOrder:"Article order",sortNew:"Newest first",more:"Show more articles",sortOld:"Oldest first",sortRead:"Reading time",sortTitle:"Title A–Z",results:"articles shown",openImage:"Open image",close:"Close",prevImg:"Previous image",nextImg:"Next image",smaller:"Smaller text",larger:"Larger text",sort:"Sort articles",theme:"Toggle theme",home:"Polaris Blog home",loadError:"The articles could not be loaded. Check your connection and try again.",retry:"Retry",loadingArticle:"Loading the article…",articleError:"This article could not be loaded. Check your connection and try again."},
+ fa:{read:"خواندن مقاله‌ها",articles:"مقاله",languages:"زبان",sections:"بخش در هر مقاله",search:"جست‌وجوی مقاله‌ها…",all:"همه",featured:"منتخب",min:"دقیقه مطالعه",sectionsWord:"بخش",back:"همهٔ مقاله‌ها",toc:"فهرست بخش‌ها",copy:"کپی پیوند",copied:"کپی شد ✓",prev:"مقالهٔ قبلی",next:"مقالهٔ بعدی",gallery:"نگارخانه",noResult:"مقاله‌ای با این جست‌وجو پیدا نشد.",sortOrder:"ترتیب مقاله‌ها",sortNew:"تازه‌ترین اول",more:"نمایش مقاله‌های بیشتر",sortOld:"قدیمی‌ترین اول",sortRead:"زمان مطالعه",sortTitle:"عنوان الفبا",results:"مقاله نمایش داده شد",openImage:"باز کردن تصویر",close:"بستن",prevImg:"تصویر قبلی",nextImg:"تصویر بعدی",smaller:"متن کوچک‌تر",larger:"متن بزرگ‌تر",sort:"مرتب‌سازی مقاله‌ها",theme:"تغییر تم",home:"صفحهٔ اصلی Polaris Blog",loadError:"مقاله‌ها بارگذاری نشدند. اتصال اینترنت را بررسی و دوباره تلاش کنید.",retry:"تلاش دوباره",loadingArticle:"در حال بارگذاری مقاله…",articleError:"این مقاله بارگذاری نشد. اتصال اینترنت را بررسی و دوباره تلاش کنید."}
 };
 const store={get(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 const QS=new URLSearchParams(location.search);
@@ -26,6 +27,7 @@ document.addEventListener("error",e=>{
 function hideLoader(){
  window.__PB_BOOTED=true;
  if(window.__PB_BOOT_TIMER)clearTimeout(window.__PB_BOOT_TIMER);
+ if(window.__PB_SLOW_TIMER)clearTimeout(window.__PB_SLOW_TIMER);
  const l=document.getElementById("loader");
  if(l){l.classList.remove("failed");l.classList.add("done");
   setTimeout(()=>l.remove(),350);}
@@ -54,19 +56,19 @@ function applyChrome(){
  $("#topnav").querySelectorAll("button").forEach(b=>b.onclick=()=>{cat=b.dataset.cat;if(location.hash&&location.hash!=="#/")location.hash="#/";else render();});
 }
 function metaHtml(d,a){
- return `<span class="cat">${esc(d.category)}</span><span><b class="val">${d.sections.length}</b> ${t().sectionsWord}</span><span><b class="val">${d.reading}</b> ${t().min}</span>${a.date?`<span class="val">${a.date}</span>`:""}`;
+ return `<span class="cat">${esc(d.category)}</span><span><b class="val">${d.nsec}</b> ${t().sectionsWord}</span><span><b class="val">${d.reading}</b> ${t().min}</span>${a.date?`<span class="val">${a.date}</span>`:""}`;
 }
 function card(a,i,featured){
  const d=a[lang],num=String(a[lang].order||DATA.indexOf(a)+1).padStart(2,"0");
  return `<article class="card ${featured?"featured":""}">
-  <a class="thumb" href="#/article/${a.slug}" aria-label="${esc(d.title)}"><img src="${a.cover}" alt="${esc(d.coverAlt)}" loading="${i<2?"eager":"lazy"}" decoding="async"${i===0?' fetchpriority="high"':""}><span class="badge">${esc(d.category)}${featured?" · "+t().featured:""}</span><span class="num" aria-hidden="true">${num}</span></a>
+  <a class="thumb" href="#/article/${a.slug}" aria-label="${esc(d.title)}"><img src="${a.cover}" alt="${esc(d.title)}" loading="${i===0?"eager":"lazy"}" decoding="async" fetchpriority="${i===0?"high":"low"}"><span class="badge">${esc(d.category)}${featured?" · "+t().featured:""}</span><span class="num" aria-hidden="true">${num}</span></a>
   <div class="body"><h2><a href="#/article/${a.slug}">${esc(d.title)}</a></h2><p>${esc(d.subtitle)}</p>
   <div class="meta">${metaHtml(d,a)}</div></div></article>`;
 }
 function home(){
  currentSlug=null;
  const cats=[...new Map(DATA.map(a=>[a.catkey,a[lang].category])).entries()];
- let list=DATA.filter(a=>(cat==="all"||a.catkey===cat)&&(!query||(a[lang].title+" "+a[lang].subtitle+" "+a[lang].plain+" "+(a[lang].tags||[]).join(" ")).toLowerCase().includes(query.toLowerCase())));
+ let list=DATA.filter(a=>(cat==="all"||a.catkey===cat)&&(!query||(a[lang].title+" "+a[lang].subtitle+" "+a[lang].search).toLowerCase().includes(query.toLowerCase())));
  if(sort==="new")list=[...list].sort((x,y)=>(y.date||"").localeCompare(x.date||"")||(x.en.order-y.en.order));
  if(sort==="old")list=[...list].sort((x,y)=>(x.date||"").localeCompare(y.date||"")||(x.en.order-y.en.order));
  if(sort==="read")list=[...list].sort((x,y)=>x[lang].reading-y[lang].reading);
@@ -105,59 +107,134 @@ let touchX=null;
 $("#lightbox").addEventListener("touchstart",e=>touchX=e.touches[0].clientX,{passive:true});
 $("#lightbox").addEventListener("touchend",e=>{if(touchX===null)return;const dx=e.changedTouches[0].clientX-touchX;
  if(Math.abs(dx)>45)stepLB(dx<0?1:-1);touchX=null;},{passive:true});
+
+/* Article bodies are separate generated files, fetched only when an
+   article is opened (or prefetched on hover/touch). Script-tag loading
+   keeps file:// working and lets the browser cache each body. */
+function loadScript(src){
+ return new Promise((resolve,reject)=>{
+  const sc=document.createElement("script");
+  sc.src=src;sc.async=true;sc.fetchPriority="high";
+  sc.onload=()=>{sc.remove();resolve();};
+  sc.onerror=()=>{sc.remove();reject(new Error("load failed: "+src));};
+  document.head.appendChild(sc);
+ });
+}
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+function loadBody(slug,lg){
+ const key=slug+"."+lg;
+ if(bodyCache.has(key))return bodyCache.get(key);
+ const promise=(async()=>{
+  const base="Polaris-Blog/data/"+key+".js";
+  let lastErr=null;
+  for(let attempt=0;attempt<3;attempt++){
+   try{
+    const bust=attempt?"&r="+Date.now():"";
+    await loadScript(base+"?v="+encodeURIComponent(window.PB_VERSION||"1")+bust);
+    const body=window.PB_ARTICLE;
+    if(!body||!Array.isArray(body.sections))throw new Error("bad article data");
+    return body;
+   }catch(e){lastErr=e;if(attempt<2)await sleep(attempt?2500:900);}
+  }
+  throw lastErr||new Error("article load failed");
+ })();
+ bodyCache.set(key,promise);
+ promise.catch(()=>bodyCache.delete(key)); /* allow manual retry */
+ return promise;
+}
+/* Prefetch on intent (hover / touchstart), never on save-data connections. */
+function prefetchFromEvent(e){
+ if(navigator.connection&&navigator.connection.saveData)return;
+ const a=e.target.closest&&e.target.closest('a[href^="#/article/"]');
+ if(!a)return;
+ const m=a.getAttribute("href").match(/^#\/article\/([\w-]+)/);
+ if(m)loadBody(m[1],lang).catch(()=>{});
+}
+document.addEventListener("mouseover",prefetchFromEvent,{passive:true});
+document.addEventListener("touchstart",prefetchFromEvent,{passive:true});
+document.addEventListener("pointerdown",prefetchFromEvent,{passive:true});
 function article(slug){
  const i=DATA.findIndex(a=>a.slug===slug);if(i<0){location.hash="#/";return;}
  currentSlug=slug;
- const a=DATA[i],d=a[lang];
+ /* Free the slow link for the article body: cancel card image downloads. */
+ app.querySelectorAll("img").forEach(im=>im.removeAttribute("src"));
+ const token=++articleToken,lg=lang;
+ const a=DATA[i],d=a[lg];
  document.title=d.title+" — Polaris Blog";
- const toc=d.sections.map((s,j)=>`<a href="#/article/${slug}" data-sec="${j}"><span class="n">${String(j+1).padStart(2,"0")}</span><span>${esc(s.title)}</span></a>`).join("");
- const gallery=a.gallery.length?`<h2>${t().gallery}</h2><div class="gallery">${a.gallery.map((g,j)=>`<button type="button" data-gal="${j}" aria-label="${t().openImage} ${j+1}"><img src="${g.src}" alt="" loading="lazy" decoding="async"></button>`).join("")}</div>`:"";
+ const toc=d.headings.map((h,j)=>`<a href="#/article/${slug}" data-sec="${j}"><span class="n">${String(j+1).padStart(2,"0")}</span><span>${esc(h)}</span></a>`).join("");
  const prev=DATA[i-1],next=DATA[i+1];
  app.innerHTML=`<a class="back" href="#/"><span aria-hidden="true">${arrowBack()}</span> ${t().back}</a>
-  <div class="cover"><button class="cover-btn" id="coverBtn" type="button" aria-label="${t().openImage}"><img id="coverImg" src="${a.cover}" alt="${esc(d.coverAlt)}" decoding="async" fetchpriority="high"><span class="badge">${esc(d.category)}</span><span class="zoom" aria-hidden="true">+</span></button></div>
-  ${d.caption?`<p class="caption">${d.caption}</p>`:""}
+  <div class="cover"><button class="cover-btn" id="coverBtn" type="button" aria-label="${t().openImage}"><img id="coverImg" src="${a.cover}" alt="${esc(d.title)}" decoding="async" fetchpriority="high"><span class="badge">${esc(d.category)}</span><span class="zoom" aria-hidden="true">+</span></button></div>
+  <p class="caption" id="coverCaption" hidden></p>
   <header class="article-head"><div class="eyebrow">Polaris Blog · ${esc(d.category)}</div>
    <h1>${esc(d.title)}</h1><div class="sub">${esc(d.subtitle)}</div>
    <div class="article-bar"><div class="meta">${metaHtml(d,a)}</div>
    <button class="tool-btn" id="fsDown" type="button" aria-label="${t().smaller}">A−</button>
    <button class="tool-btn" id="fsUp" type="button" aria-label="${t().larger}">A+</button>
    <button class="tool-btn" id="copyBtn" type="button">⧉ ${t().copy}</button></div></header>
-  ${d.spoiler?`<div class="spoiler">${esc(d.spoiler)}</div>`:""}
+  <div id="spoilerSlot"></div>
   <div class="layout"><aside class="toc"><h3>${t().toc}</h3>${toc}</aside>
-  <article class="prose" style="--fs:${fs}rem">
-   ${d.quote?`<blockquote class="pullquote">${esc(d.quote)}</blockquote>`:""}
-   ${d.sections.map((s,j)=>`<section id="sec-${j}"><h2>${esc(s.title)}</h2>${s.html}</section>`).join("")}
-   ${gallery}
-   ${d.sources?`<div class="sources">${d.sources}</div>`:""}
+  <article class="prose" style="--fs:${fs}rem" aria-busy="true">
+   <div class="skeleton" role="status" aria-label="${t().loadingArticle}">
+    <div class="sk-line w60"></div><div class="sk-line"></div><div class="sk-line"></div>
+    <div class="sk-line w80"></div><div class="sk-block"></div><div class="sk-line"></div>
+    <div class="sk-line w70"></div><p class="sk-msg">${t().loadingArticle}</p></div>
   </article></div>
-  <nav class="pager">${prev?`<a class="prev" href="#/article/${prev.slug}"><small>${arrowBack()} ${t().prev}</small><b>${esc(prev[lang].title)}</b></a>`:"<span></span>"}
-  ${next?`<a class="next" href="#/article/${next.slug}"><small>${t().next} ${lang==="fa"?"←":"→"}</small><b>${esc(next[lang].title)}</b></a>`:"<span></span>"}</nav>`;
+  <nav class="pager">${prev?`<a class="prev" href="#/article/${prev.slug}"><small>${arrowBack()} ${t().prev}</small><b>${esc(prev[lg].title)}</b></a>`:"<span></span>"}
+  ${next?`<a class="next" href="#/article/${next.slug}"><small>${t().next} ${lg==="fa"?"←":"→"}</small><b>${esc(next[lg].title)}</b></a>`:"<span></span>"}</nav>`;
  window.scrollTo(0,0);
- app.querySelectorAll(".prose img").forEach(im=>{im.loading="lazy";im.decoding="async";});
- const caps={};app.querySelectorAll(".fig").forEach(f=>{const b=f.querySelector("[data-lightbox]"),c=f.querySelector("figcaption");
-  if(b)caps[b.dataset.lightbox]=c?c.innerHTML:"";});
- const seen=new Set(),items=[];
- const push=(src,cap)=>{if(src&&!seen.has(src)){seen.add(src);items.push({src,cap:cap||caps[src]||"",alt:""});}};
- push(a.cover,d.caption||"");
- a.gallery.forEach(g=>push(g.src));
- const openAt=src=>openLB(items,Math.max(0,items.findIndex(x=>x.src===src)));
- $("#coverBtn").onclick=()=>openAt(a.cover);
- app.querySelectorAll("[data-lightbox]").forEach(b=>b.onclick=()=>openAt(b.dataset.lightbox));
- app.querySelectorAll("[data-gal]").forEach(b=>b.onclick=()=>openAt(a.gallery[+b.dataset.gal].src));
  app.querySelectorAll(".toc a").forEach(link=>link.onclick=e=>{e.preventDefault();
-  document.getElementById("sec-"+link.dataset.sec).scrollIntoView({behavior:"smooth"});});
+  const el=document.getElementById("sec-"+link.dataset.sec);
+  if(el)el.scrollIntoView({behavior:"smooth"});});
  const setFs=v=>{fs=Math.min(1.35,Math.max(.92,v));store.set("pb-fs",fs);
   const p=app.querySelector(".prose");if(p)p.style.setProperty("--fs",fs+"rem");};
  $("#fsUp").onclick=()=>setFs(fs+.06);
  $("#fsDown").onclick=()=>setFs(fs-.06);
  $("#copyBtn").onclick=async e=>{try{await navigator.clipboard.writeText(location.href);}catch(err){}
    e.currentTarget.textContent="⧉ "+t().copied;setTimeout(()=>{const b=$("#copyBtn");if(b)b.textContent="⧉ "+t().copy;},1600);};
- const secs=[...app.querySelectorAll(".prose section")],links=[...app.querySelectorAll(".toc a")];
- const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){
-  links.forEach(l=>{const on=l.dataset.sec===en.target.id.slice(4);l.classList.toggle("on",on);
-   if(on&&innerWidth<=980)l.scrollIntoView({block:"nearest",inline:"center",behavior:"smooth"});});}}),
-  {rootMargin:"-20% 0px -70% 0px"});
- secs.forEach(s=>io.observe(s));
+ /* Cover opens the lightbox even before the body arrives. */
+ let galleryItems=[{src:a.cover,cap:"",alt:""}];
+ $("#coverBtn").onclick=()=>openLB(galleryItems,0);
+ loadBody(slug,lg).then(body=>{
+  if(token!==articleToken||currentSlug!==slug||lang!==lg)return;
+  const cap=$("#coverCaption");
+  if(body.caption){cap.innerHTML=body.caption;cap.hidden=false;}
+  if(body.spoiler)$("#spoilerSlot").innerHTML=`<div class="spoiler">${esc(body.spoiler)}</div>`;
+  const gallery=body.gallery&&body.gallery.length?`<h2>${t().gallery}</h2><div class="gallery">${body.gallery.map((g,j)=>`<button type="button" data-gal="${j}" aria-label="${t().openImage} ${j+1}"><img src="${g.src}" alt="" loading="lazy" decoding="async"></button>`).join("")}</div>`:"";
+  const prose=app.querySelector(".prose");
+  prose.removeAttribute("aria-busy");
+  prose.innerHTML=`
+   ${body.quote?`<blockquote class="pullquote">${esc(body.quote)}</blockquote>`:""}
+   ${body.sections.map((sec,j)=>`<section id="sec-${j}"><h2>${esc(sec.title)}</h2>${sec.html}</section>`).join("")}
+   ${gallery}
+   ${body.sources?`<div class="sources">${body.sources}</div>`:""}`;
+  prose.querySelectorAll("img").forEach(im=>{im.loading="lazy";im.decoding="async";});
+  const caps={};prose.querySelectorAll(".fig").forEach(f=>{const b=f.querySelector("[data-lightbox]"),c=f.querySelector("figcaption");
+   if(b)caps[b.dataset.lightbox]=c?c.innerHTML:"";});
+  const seen=new Set(),items=[];
+  const push=(src,c)=>{if(src&&!seen.has(src)){seen.add(src);items.push({src,cap:c||caps[src]||"",alt:""});}};
+  push(a.cover,body.caption||"");
+  (body.gallery||[]).forEach(g=>push(g.src));
+  galleryItems=items;
+  const openAt=src=>openLB(items,Math.max(0,items.findIndex(x=>x.src===src)));
+  $("#coverBtn").onclick=()=>openAt(a.cover);
+  prose.querySelectorAll("[data-lightbox]").forEach(b=>b.onclick=()=>openAt(b.dataset.lightbox));
+  prose.querySelectorAll("[data-gal]").forEach(b=>b.onclick=()=>openAt(body.gallery[+b.dataset.gal].src));
+  const secs=[...prose.querySelectorAll("section")],links=[...app.querySelectorAll(".toc a")];
+  const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){
+   links.forEach(l=>{const on=l.dataset.sec===en.target.id.slice(4);l.classList.toggle("on",on);
+    if(on&&innerWidth<=980)l.scrollIntoView({block:"nearest",inline:"center",behavior:"smooth"});});}}),
+   {rootMargin:"-20% 0px -70% 0px"});
+  secs.forEach(sec=>io.observe(sec));
+  updateProgress();
+ }).catch(()=>{
+  if(token!==articleToken||currentSlug!==slug||lang!==lg)return;
+  const prose=app.querySelector(".prose");
+  prose.removeAttribute("aria-busy");
+  prose.innerHTML=`<div class="empty boot-error"><p>${t().articleError}</p>
+   <button class="cta" type="button" id="articleRetry">${t().retry}</button></div>`;
+  $("#articleRetry").onclick=()=>article(slug);
+ });
 }
 function render(){
  applyChrome();
@@ -239,13 +316,36 @@ addEventListener("keydown",e=>{
  if(e.key==="/"&&!/input|textarea|select/i.test(document.activeElement.tagName)){
   e.preventDefault();const q=$("#q");if(q)q.focus();}
 });
-try{
- if(!Array.isArray(DATA)||!DATA.length)throw new Error("article data unavailable");
- render();
- requestAnimationFrame(hideLoader);
- setTimeout(()=>versionCheck(false),1500);
- setInterval(()=>versionCheck(false),3600e3); /* long-open tabs: hourly re-check, daily cadence inside */
-}catch(err){
- bootError();
+/* Metadata is tiny now, but on a slow link even that can stall: retry the
+   fetch automatically (cache-busted, with backoff) and only show an error
+   after ~20s of total failure. Late success renders immediately. */
+async function ensureMeta(){
+ if(DATA.length)return true;
+ const deadline=Date.now()+20000;
+ const delays=[0,1500,4000,8000];
+ for(let attempt=0;attempt<delays.length;attempt++){
+  if(delays[attempt])await sleep(delays[attempt]);
+  if(Date.now()>deadline)break;
+  try{
+   await loadScript("Polaris-Blog/data.js?r="+Date.now());
+   if(Array.isArray(window.PB_META)&&window.PB_META.length){
+    DATA=window.PB_META;return true;
+   }
+  }catch(e){/* keep retrying until the deadline */}
+ }
+ const remain=deadline-Date.now();
+ if(remain>0)await sleep(remain);
+ return DATA.length>0;
 }
+(async()=>{
+ try{
+  if(!await ensureMeta())throw new Error("article data unavailable");
+  render();
+  requestAnimationFrame(hideLoader);
+  setTimeout(()=>versionCheck(false),8000);
+  setInterval(()=>versionCheck(false),3600e3); /* long-open tabs: hourly re-check, daily cadence inside */
+ }catch(err){
+  bootError();
+ }
+})();
 })();
