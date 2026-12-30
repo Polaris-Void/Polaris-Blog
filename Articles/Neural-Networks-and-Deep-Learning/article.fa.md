@@ -12,7 +12,7 @@ tags:
   - convolutional-networks
   - transformers
   - machine-learning
-cover: images/cover-mnist-embedding.png
+cover: images/cover-mnist-embedding.jpg
 order: 8
 reading_time_minutes: 10
 ---
@@ -21,7 +21,7 @@ reading_time_minutes: 10
 
 *شبکهٔ عصبی مغز مینیاتوری نیست؛ تابعی ریاضی و لایه‌لایه است که میلیون‌ها عدد تنظیم‌پذیرش، مثال به مثال، آن‌قدر میزان می‌شوند تا الگوها پدیدار شوند.*
 
-![شبکه‌های عصبی و یادگیری عمیق، به زبان روشن](images/cover-mnist-embedding.png)
+![شبکه‌های عصبی و یادگیری عمیق، به زبان روشن](images/cover-mnist-embedding.jpg)
 
 *جاسازی t-SNE مجموعه‌دادهٔ ارقام دست‌نویس MNIST: هر نقطه تصویر یک رقم است، با رنگ برچسبش، و ارقام شبیه به هم کنار هم خوشه می‌سازند. Kyle McDonald، مجوز CC BY 2.0، از Wikimedia Commons.*
 

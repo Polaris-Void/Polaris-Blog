@@ -12,7 +12,7 @@ tags:
   - convolutional-networks
   - transformers
   - machine-learning
-cover: images/cover-mnist-embedding.png
+cover: images/cover-mnist-embedding.jpg
 order: 8
 reading_time_minutes: 10
 ---
@@ -21,7 +21,7 @@ reading_time_minutes: 10
 
 *A neural network is not a miniature brain; it is a layered mathematical function whose millions of adjustable numbers are tuned, example by example, until patterns emerge.*
 
-![Neural Networks and Deep Learning, Explained](images/cover-mnist-embedding.png)
+![Neural Networks and Deep Learning, Explained](images/cover-mnist-embedding.jpg)
 
 *A t-SNE embedding of the MNIST handwritten-digit dataset: each point is one digit image, coloured by its label, and similar digits cluster together. Kyle McDonald, CC BY 2.0, via Wikimedia Commons.*
 

@@ -13,7 +13,7 @@
 - LeCun, Cortes & Burges, The MNIST database of handwritten digits (cover dataset): https://yann.lecun.com/exdb/mnist/
 
 ## Images
-- `images/cover-mnist-embedding.png` (1417×1369)
+- `images/cover-mnist-embedding.jpg` (1417×1369)
   - Original: T-SNE Embedding of MNIST.
   - Credit: Kyle McDonald
   - License: Creative Commons Attribution 2.0 Generic (CC BY 2.0) — https://creativecommons.org/licenses/by/2.0
