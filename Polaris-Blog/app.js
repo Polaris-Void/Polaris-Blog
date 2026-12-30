@@ -42,7 +42,8 @@ function applyChrome(){
  const mc=document.querySelector('meta[name="theme-color"]');
  if(mc)mc.setAttribute("content",theme==="dark"?"#232329":"#efeee8");
  $("#footText").textContent="Polaris Blog · "+DATA.length+" "+t().articles;
- $("#langEn").classList.toggle("on",lang==="en");$("#langFa").classList.toggle("on",lang==="fa");
+ const lb=$("#langBtn");lb.textContent=lang==="fa"?"EN":"فارسی";
+ lb.setAttribute("aria-label",lang==="fa"?"تغییر زبان به انگلیسی · Switch to English":"Switch to Persian · تغییر زبان به فارسی");
  $("#themeBtn").setAttribute("aria-label",t().theme);
  $(".brand").setAttribute("aria-label",t().home);
  $(".lb-close").setAttribute("aria-label",t().close);
@@ -171,10 +172,60 @@ function updateProgress(){
 }
 addEventListener("scroll",updateProgress,{passive:true});
 $("#toTop").onclick=()=>scrollTo({top:0,behavior:"smooth"});
-$("#langEn").onclick=()=>{lang="en";store.set("pb-lang",lang);render();};
-$("#langFa").onclick=()=>{lang="fa";store.set("pb-lang",lang);render();};
+$("#langBtn").onclick=()=>{lang=lang==="fa"?"en":"fa";store.set("pb-lang",lang);render();};
 $("#themeBtn").onclick=()=>{theme=theme==="dark"?"light":"dark";store.set("pb-theme",theme);applyChrome();};
-addEventListener("hashchange",render);
+
+/* ===== automatic self-refresh: new daily articles arrive on their own =====
+   Once a day (background, cache:'no-store') compare the tiny version.txt
+   stamp that build.py writes next to data.js with the version this page
+   loaded. If it changed, reload exactly once — the reader is never asked.
+   Guards: at most one auto-reload per 24h (stamp written BEFORE reloading),
+   a failed/offline check simply waits for the next day, file:// never
+   fetches, and a reader mid-article is never interrupted: the refresh is
+   deferred until they return home (or their next visit). A page copy older
+   than 3 days forces one refresh even if the version check cannot run. */
+const DAY=864e5;
+let refreshPending=false;
+function autoReload(){
+ const now=Date.now(),last=+store.get("pb-last-auto-reload","0")||0;
+ if(now-last<DAY)return false;
+ store.set("pb-last-auto-reload",String(now));
+ store.set("pb-born",String(now));
+ store.set("pb-last-check",String(now));
+ const u=new URL(location.href);
+ u.searchParams.set("r",String(now));
+ location.replace(u.toString());
+ return true;
+}
+function maybeRefresh(){
+ if(currentSlug){refreshPending=true;return;}
+ refreshPending=false;
+ autoReload();
+}
+async function versionCheck(force){
+ if(!/^https?:$/.test(location.protocol))return;
+ const now=Date.now();
+ const lastCheck=+store.get("pb-last-check","0")||0;
+ const lastReload=+store.get("pb-last-auto-reload","0")||0;
+ let born=+store.get("pb-born","0")||0;
+ if(!born){born=now;store.set("pb-born",String(now));} /* first visit: start the 3-day clock */
+ const stale=now-Math.max(born,lastReload)>3*DAY;
+ if(!force&&now-lastCheck<DAY){
+   if(stale)maybeRefresh(); /* stale copy: refresh once */
+   return;
+ }
+ store.set("pb-last-check",String(now)); /* stamp attempt first: no retry loops */
+ try{
+  const res=await fetch("Polaris-Blog/version.txt",{cache:"no-store"});
+  if(!res.ok)throw new Error("version check failed");
+  const remote=(await res.text()).trim();
+  if(remote&&window.PB_VERSION&&remote!==window.PB_VERSION)maybeRefresh();
+  else if(stale)maybeRefresh();
+ }catch(e){
+  if(stale)maybeRefresh(); /* offline but stale: one try, guarded */
+ }
+}
+addEventListener("hashchange",()=>{render();if(refreshPending&&!currentSlug)maybeRefresh();});
 addEventListener("keydown",e=>{
  if(!$("#lightbox").hidden){
   if(e.key==="Escape")closeLB();
@@ -192,6 +243,8 @@ try{
  if(!Array.isArray(DATA)||!DATA.length)throw new Error("article data unavailable");
  render();
  requestAnimationFrame(hideLoader);
+ setTimeout(()=>versionCheck(false),1500);
+ setInterval(()=>versionCheck(false),3600e3); /* long-open tabs: hourly re-check, daily cadence inside */
 }catch(err){
  bootError();
 }
