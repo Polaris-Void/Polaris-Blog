@@ -11,7 +11,7 @@ tags:
   - dark-energy
   - galaxies
 cover: images/cover-void-cosmic-web.jpg
-order: 2
+order: 3
 reading_time_minutes: 11
 ---
 
