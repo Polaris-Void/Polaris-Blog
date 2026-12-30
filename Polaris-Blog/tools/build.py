@@ -1,12 +1,22 @@
 #!/usr/bin/env python3
-"""Polaris Blog build: scan Articles/*/article.{en,fa}.md -> Polaris-Blog/data.js
-Adding a new folder under Articles/ with article.en.md + article.fa.md (+ images/)
-and pushing is enough: the GitHub Actions workflow runs this and commits data.js.
+"""Polaris Blog build: scan Articles/*/article.{en,fa}.md -> lightweight data.
+
+Outputs (all generated, all committed by the GitHub Actions workflow):
+  Polaris-Blog/data.js            metadata ONLY (titles/excerpts/search index)
+                                  so the home page boots fast on slow links
+  Polaris-Blog/data/<slug>.<lang>.js
+                                  one article body per file, loaded lazily
+                                  only when that article is opened
+  Polaris-Blog/version.txt        content version stamp for auto-refresh
+Adding a new folder under Articles/ with article.en.md + article.fa.md
+(+ images/) and pushing is enough: the workflow runs this and commits
+the generated outputs.
 """
 import hashlib, html, json, re, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 ARTICLES = ROOT / "Articles"
 OUT = ROOT / "Polaris-Blog" / "data.js"
+DATA_DIR = ROOT / "Polaris-Blog" / "data"
 def inline(s):
     s = html.escape(s)
     s = re.sub(r"\[([^\]]+)\]\((https?://[^)]+)\)", r'<a href="\2" target="_blank" rel="noopener noreferrer">\1</a>', s)
@@ -120,7 +130,7 @@ def parse_md(path, imgmap):
 
 
 def build():
-    data=[]
+    meta=[]; bodies={}  # bodies[(slug,lang)] = payload dict
     if not ARTICLES.exists(): print("no Articles/"); return
     for d in sorted(p for p in ARTICLES.iterdir() if p.is_dir()):
         en=d/"article.en.md"; fa=d/"article.fa.md"
@@ -128,26 +138,52 @@ def build():
         slug=d.name.lower()
         imgs=sorted((d/"images").glob("*")) if (d/"images").exists() else []
         imgmap={p.name:f"Articles/{d.name}/images/{p.name}" for p in imgs if p.is_file()}
-        art={"slug":slug,"folder":d.name}
+        parsed={}
         for lang,path in (("en",en),("fa",fa)):
-            if path.exists(): art[lang]=parse_md(path,imgmap)
-        if "fa" not in art: art["fa"]=art["en"]
+            if path.exists(): parsed[lang]=parse_md(path,imgmap)
+        if "fa" not in parsed: parsed["fa"]=parsed["en"]
         cover=""
         m=re.search(r"^cover:\s*(\S+)",en.read_text(),re.M)
         if m: cover=f"Articles/{d.name}/{m.group(1)}"
         elif imgmap: cover=next((v for k,v in imgmap.items() if k.startswith("cover-")),next(iter(imgmap.values())))
-        art["cover"]=cover
-        art["gallery"]=[{"src":v,"name":k} for k,v in imgmap.items()]
-        art["catkey"]=re.sub(r"[^a-z0-9]+","-",art["en"].get("category","general").lower()).strip("-") or "general"
-        art["date"]=art["en"].get("date","")
-        data.append(art); print(slug,len(art["en"]["sections"]),"sections",len(imgmap),"images")
-    data.sort(key=lambda a:(a["en"].get("order",99),a["slug"]))  # stable article numbering by front-matter order; new articles append with next order
+        gallery=[{"src":v,"name":k} for k,v in imgmap.items()]
+        art={"slug":slug,"folder":d.name,"cover":cover,
+             "catkey":re.sub(r"[^a-z0-9]+","-",parsed["en"].get("category","general").lower()).strip("-") or "general",
+             "date":parsed["en"].get("date","")}
+        for lang in ("en","fa"):
+            p=parsed[lang]
+            headings=[s["title"] for s in p["sections"]]
+            # Search index: title/subtitle/tags/headings + start of body text.
+            # Full-text body search is intentionally traded for a tiny boot.
+            search=" ".join([p["title"],p["subtitle"]," ".join(p["tags"]),
+                             " ".join(headings),p["plain"][:250]])
+            art[lang]={"title":p["title"],"subtitle":p["subtitle"],
+                       "category":p["category"],"tags":p["tags"],
+                       "reading":p["reading"],"order":p["order"],
+                       "nsec":len(p["sections"]),"headings":headings,
+                       "search":re.sub(r"\s+"," ",search).strip()}
+            bodies[(slug,lang)]={"caption":p["caption"],"quote":p["quote"],
+                                 "spoiler":p["spoiler"],"sections":p["sections"],
+                                 "sources":p["sources"],"gallery":gallery}
+        meta.append(art); print(slug,len(parsed["en"]["sections"]),"sections",len(imgmap),"images")
+    meta.sort(key=lambda a:(a["en"].get("order",99),a["slug"]))  # stable numbering by front-matter order
+    DATA_DIR.mkdir(parents=True,exist_ok=True)
+    # Write one lazy body file per article+language; drop stale ones.
+    wanted=set()
+    body_payloads=[]
+    for (slug,lang),body in sorted(bodies.items()):
+        payload=json.dumps(body,ensure_ascii=False,separators=(",",":"))
+        body_payloads.append(payload)
+        name=f"{slug}.{lang}.js"; wanted.add(name)
+        (DATA_DIR/name).write_text("window.PB_ARTICLE="+payload+";\n")
+    for old in DATA_DIR.glob("*.js"):
+        if old.name not in wanted: old.unlink(); print("removed stale",old.name)
+    payload=json.dumps(meta,ensure_ascii=False,separators=(",",":"))
+    # Content version stamp: bumps whenever metadata or any body changes.
+    version="%d-%s"%(len(meta),hashlib.sha256((payload+"".join(body_payloads)).encode("utf-8")).hexdigest()[:16])
     OUT.parent.mkdir(parents=True,exist_ok=True)
-    payload=json.dumps(data,ensure_ascii=False)
-    # Content version stamp: bumps automatically whenever articles change.
-    # The site checks the tiny version.txt once a day and refreshes itself.
-    version="%d-%s"%(len(data),hashlib.sha256(payload.encode("utf-8")).hexdigest()[:16])
-    OUT.write_text("window.PB_VERSION="+json.dumps(version)+";\nwindow.PB_DATA="+payload+";\n")
+    OUT.write_text("window.PB_VERSION="+json.dumps(version)+";\nwindow.PB_META="+payload+";\n")
     (OUT.parent/"version.txt").write_text(version+"\n")
-    print("data.js bytes",OUT.stat().st_size,"articles",len(data),"version",version)
+    print("data.js (metadata) bytes",OUT.stat().st_size,"articles",len(meta),
+          "body files",len(wanted),"version",version)
 if __name__=="__main__": build()
