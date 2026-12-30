@@ -13,7 +13,7 @@ tags:
   - precession
   - ursa-minor
 cover: images/cover-polaris-star-trails.jpg
-order: 1
+order: 2
 reading_time_minutes: 10
 ---
 
