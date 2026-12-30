@@ -488,3 +488,20 @@ table.facts th{color:var(--secondary);font-weight:900;white-space:nowrap;width:3
 .hero h1{margin:0}
 .hero-row{margin-top:0;margin-inline-start:auto}
 @media(max-width:560px){.hero-row{margin-inline-start:0}}
+
+/* ===== UI selection rule: chrome is never selectable, article text is ===== */
+body{-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+.prose,.prose p,.prose h2,.prose h3,.prose li,.prose blockquote,.prose td,.prose th,
+.prose figcaption,.caption,.sources,.article-head h1,.article-head .sub{
+  -webkit-user-select:text;user-select:text}
+.prose button,.prose .gallery,.prose .fig-btn,.toc,.pager,.article-bar,.spoiler{
+  -webkit-user-select:none;user-select:none}
+input,textarea,select{-webkit-user-select:text;user-select:text}
+img{-webkit-user-drag:none}
+/* missing/slow image placeholder: layout stays, no broken icon, no hang */
+img.img-broken{background:var(--bg-deep) var(--doodle);min-height:120px;object-fit:cover}
+.thumb img.img-broken,.cover-btn img.img-broken,.gallery img.img-broken{min-height:0;height:100%}
+.boot-error{display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
+.boot-error .cta{cursor:pointer;font:inherit}
+#loader.done{opacity:0;pointer-events:none}
+@media print{#loader{display:none!important}}

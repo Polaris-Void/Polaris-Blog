@@ -2,8 +2,8 @@
 "use strict";
 const DATA=window.PB_DATA||[];
 const I18N={
- en:{read:"Read the articles",articles:"Articles",languages:"Languages",sections:"Sections each",search:"Search articles…",all:"All",featured:"Featured",min:"min read",sectionsWord:"sections",back:"All articles",toc:"Contents",copy:"Copy link",copied:"Copied ✓",prev:"Previous article",next:"Next article",gallery:"Gallery",noResult:"No article matches your search.",sortOrder:"Article order",sortNew:"Newest first",more:"Show more articles",sortOld:"Oldest first",sortRead:"Reading time",sortTitle:"Title A–Z",results:"articles shown",openImage:"Open image",close:"Close",prevImg:"Previous image",nextImg:"Next image",smaller:"Smaller text",larger:"Larger text",sort:"Sort articles",theme:"Toggle theme",home:"Polaris Blog home"},
- fa:{read:"خواندن مقاله‌ها",articles:"مقاله",languages:"زبان",sections:"بخش در هر مقاله",search:"جست‌وجوی مقاله‌ها…",all:"همه",featured:"منتخب",min:"دقیقه مطالعه",sectionsWord:"بخش",back:"همهٔ مقاله‌ها",toc:"فهرست بخش‌ها",copy:"کپی پیوند",copied:"کپی شد ✓",prev:"مقالهٔ قبلی",next:"مقالهٔ بعدی",gallery:"نگارخانه",noResult:"مقاله‌ای با این جست‌وجو پیدا نشد.",sortOrder:"ترتیب مقاله‌ها",sortNew:"تازه‌ترین اول",more:"نمایش مقاله‌های بیشتر",sortOld:"قدیمی‌ترین اول",sortRead:"زمان مطالعه",sortTitle:"عنوان الفبا",results:"مقاله نمایش داده شد",openImage:"باز کردن تصویر",close:"بستن",prevImg:"تصویر قبلی",nextImg:"تصویر بعدی",smaller:"متن کوچک‌تر",larger:"متن بزرگ‌تر",sort:"مرتب‌سازی مقاله‌ها",theme:"تغییر تم",home:"صفحهٔ اصلی Polaris Blog"}
+ en:{read:"Read the articles",articles:"Articles",languages:"Languages",sections:"Sections each",search:"Search articles…",all:"All",featured:"Featured",min:"min read",sectionsWord:"sections",back:"All articles",toc:"Contents",copy:"Copy link",copied:"Copied ✓",prev:"Previous article",next:"Next article",gallery:"Gallery",noResult:"No article matches your search.",sortOrder:"Article order",sortNew:"Newest first",more:"Show more articles",sortOld:"Oldest first",sortRead:"Reading time",sortTitle:"Title A–Z",results:"articles shown",openImage:"Open image",close:"Close",prevImg:"Previous image",nextImg:"Next image",smaller:"Smaller text",larger:"Larger text",sort:"Sort articles",theme:"Toggle theme",home:"Polaris Blog home",loadError:"The articles could not be loaded. Check your connection and try again.",retry:"Retry"},
+ fa:{read:"خواندن مقاله‌ها",articles:"مقاله",languages:"زبان",sections:"بخش در هر مقاله",search:"جست‌وجوی مقاله‌ها…",all:"همه",featured:"منتخب",min:"دقیقه مطالعه",sectionsWord:"بخش",back:"همهٔ مقاله‌ها",toc:"فهرست بخش‌ها",copy:"کپی پیوند",copied:"کپی شد ✓",prev:"مقالهٔ قبلی",next:"مقالهٔ بعدی",gallery:"نگارخانه",noResult:"مقاله‌ای با این جست‌وجو پیدا نشد.",sortOrder:"ترتیب مقاله‌ها",sortNew:"تازه‌ترین اول",more:"نمایش مقاله‌های بیشتر",sortOld:"قدیمی‌ترین اول",sortRead:"زمان مطالعه",sortTitle:"عنوان الفبا",results:"مقاله نمایش داده شد",openImage:"باز کردن تصویر",close:"بستن",prevImg:"تصویر قبلی",nextImg:"تصویر بعدی",smaller:"متن کوچک‌تر",larger:"متن بزرگ‌تر",sort:"مرتب‌سازی مقاله‌ها",theme:"تغییر تم",home:"صفحهٔ اصلی Polaris Blog",loadError:"مقاله‌ها بارگذاری نشدند. اتصال اینترنت را بررسی و دوباره تلاش کنید.",retry:"تلاش دوباره"}
 };
 const store={get(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 const QS=new URLSearchParams(location.search);
@@ -15,6 +15,27 @@ const $=s=>document.querySelector(s), app=$("#app");
 const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const t=()=>I18N[lang];
 const arrowBack=()=>lang==="fa"?"→":"←";
+/* A missing/slow image must never hang or break the page: swap it for a
+   clean placeholder box that keeps the layout exactly as designed. */
+document.addEventListener("error",e=>{
+ const img=e.target;
+ if(img&&img.tagName==="IMG"&&!img.dataset.broken){
+  img.dataset.broken="1";img.classList.add("img-broken");img.removeAttribute("src");
+ }
+},true);
+function hideLoader(){
+ window.__PB_BOOTED=true;
+ if(window.__PB_BOOT_TIMER)clearTimeout(window.__PB_BOOT_TIMER);
+ const l=document.getElementById("loader");
+ if(l){l.classList.remove("failed");l.classList.add("done");
+  setTimeout(()=>l.remove(),350);}
+}
+function bootError(){
+ const l=document.getElementById("loader");
+ if(l)l.remove();
+ app.innerHTML=`<div class="empty boot-error"><p>${t().loadError}</p>
+  <button class="cta" type="button" onclick="location.reload()">${t().retry}</button></div>`;
+}
 function applyChrome(){
  document.documentElement.lang=lang;document.documentElement.dir=lang==="fa"?"rtl":"ltr";
  document.documentElement.dataset.theme=theme;
@@ -37,7 +58,7 @@ function metaHtml(d,a){
 function card(a,i,featured){
  const d=a[lang],num=String(a[lang].order||DATA.indexOf(a)+1).padStart(2,"0");
  return `<article class="card ${featured?"featured":""}">
-  <a class="thumb" href="#/article/${a.slug}" aria-label="${esc(d.title)}"><img src="${a.cover}" alt="${esc(d.coverAlt)}" loading="${i<2?"eager":"lazy"}"><span class="badge">${esc(d.category)}${featured?" · "+t().featured:""}</span><span class="num" aria-hidden="true">${num}</span></a>
+  <a class="thumb" href="#/article/${a.slug}" aria-label="${esc(d.title)}"><img src="${a.cover}" alt="${esc(d.coverAlt)}" loading="${i<2?"eager":"lazy"}" decoding="async"${i===0?' fetchpriority="high"':""}><span class="badge">${esc(d.category)}${featured?" · "+t().featured:""}</span><span class="num" aria-hidden="true">${num}</span></a>
   <div class="body"><h2><a href="#/article/${a.slug}">${esc(d.title)}</a></h2><p>${esc(d.subtitle)}</p>
   <div class="meta">${metaHtml(d,a)}</div></div></article>`;
 }
@@ -89,10 +110,10 @@ function article(slug){
  const a=DATA[i],d=a[lang];
  document.title=d.title+" — Polaris Blog";
  const toc=d.sections.map((s,j)=>`<a href="#/article/${slug}" data-sec="${j}"><span class="n">${String(j+1).padStart(2,"0")}</span><span>${esc(s.title)}</span></a>`).join("");
- const gallery=a.gallery.length?`<h2>${t().gallery}</h2><div class="gallery">${a.gallery.map((g,j)=>`<button type="button" data-gal="${j}" aria-label="${t().openImage} ${j+1}"><img src="${g.src}" alt="" loading="lazy"></button>`).join("")}</div>`:"";
+ const gallery=a.gallery.length?`<h2>${t().gallery}</h2><div class="gallery">${a.gallery.map((g,j)=>`<button type="button" data-gal="${j}" aria-label="${t().openImage} ${j+1}"><img src="${g.src}" alt="" loading="lazy" decoding="async"></button>`).join("")}</div>`:"";
  const prev=DATA[i-1],next=DATA[i+1];
  app.innerHTML=`<a class="back" href="#/"><span aria-hidden="true">${arrowBack()}</span> ${t().back}</a>
-  <div class="cover"><button class="cover-btn" id="coverBtn" type="button" aria-label="${t().openImage}"><img id="coverImg" src="${a.cover}" alt="${esc(d.coverAlt)}"><span class="badge">${esc(d.category)}</span><span class="zoom" aria-hidden="true">+</span></button></div>
+  <div class="cover"><button class="cover-btn" id="coverBtn" type="button" aria-label="${t().openImage}"><img id="coverImg" src="${a.cover}" alt="${esc(d.coverAlt)}" decoding="async" fetchpriority="high"><span class="badge">${esc(d.category)}</span><span class="zoom" aria-hidden="true">+</span></button></div>
   ${d.caption?`<p class="caption">${d.caption}</p>`:""}
   <header class="article-head"><div class="eyebrow">Polaris Blog · ${esc(d.category)}</div>
    <h1>${esc(d.title)}</h1><div class="sub">${esc(d.subtitle)}</div>
@@ -111,6 +132,7 @@ function article(slug){
   <nav class="pager">${prev?`<a class="prev" href="#/article/${prev.slug}"><small>${arrowBack()} ${t().prev}</small><b>${esc(prev[lang].title)}</b></a>`:"<span></span>"}
   ${next?`<a class="next" href="#/article/${next.slug}"><small>${t().next} ${lang==="fa"?"←":"→"}</small><b>${esc(next[lang].title)}</b></a>`:"<span></span>"}</nav>`;
  window.scrollTo(0,0);
+ app.querySelectorAll(".prose img").forEach(im=>{im.loading="lazy";im.decoding="async";});
  const caps={};app.querySelectorAll(".fig").forEach(f=>{const b=f.querySelector("[data-lightbox]"),c=f.querySelector("figcaption");
   if(b)caps[b.dataset.lightbox]=c?c.innerHTML:"";});
  const seen=new Set(),items=[];
@@ -166,5 +188,11 @@ addEventListener("keydown",e=>{
  if(e.key==="/"&&!/input|textarea|select/i.test(document.activeElement.tagName)){
   e.preventDefault();const q=$("#q");if(q)q.focus();}
 });
-render();
+try{
+ if(!Array.isArray(DATA)||!DATA.length)throw new Error("article data unavailable");
+ render();
+ requestAnimationFrame(hideLoader);
+}catch(err){
+ bootError();
+}
 })();
