@@ -3,7 +3,7 @@
 Adding a new folder under Articles/ with article.en.md + article.fa.md (+ images/)
 and pushing is enough: the GitHub Actions workflow runs this and commits data.js.
 """
-import html, json, re, pathlib, sys
+import hashlib, html, json, re, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 ARTICLES = ROOT / "Articles"
 OUT = ROOT / "Polaris-Blog" / "data.js"
@@ -143,6 +143,11 @@ def build():
         data.append(art); print(slug,len(art["en"]["sections"]),"sections",len(imgmap),"images")
     data.sort(key=lambda a:(a["en"].get("order",99),a["slug"]))  # stable article numbering by front-matter order; new articles append with next order
     OUT.parent.mkdir(parents=True,exist_ok=True)
-    OUT.write_text("window.PB_DATA="+json.dumps(data,ensure_ascii=False)+";\n")
-    print("data.js bytes",OUT.stat().st_size,"articles",len(data))
+    payload=json.dumps(data,ensure_ascii=False)
+    # Content version stamp: bumps automatically whenever articles change.
+    # The site checks the tiny version.txt once a day and refreshes itself.
+    version="%d-%s"%(len(data),hashlib.sha256(payload.encode("utf-8")).hexdigest()[:16])
+    OUT.write_text("window.PB_VERSION="+json.dumps(version)+";\nwindow.PB_DATA="+payload+";\n")
+    (OUT.parent/"version.txt").write_text(version+"\n")
+    print("data.js bytes",OUT.stat().st_size,"articles",len(data),"version",version)
 if __name__=="__main__": build()
