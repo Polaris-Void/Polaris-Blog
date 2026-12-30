@@ -11,7 +11,7 @@ Every article in this archive follows the same system, in both languages.
 
 ## Structure
 
-- Exactly 6 sections (`##` headings), in the same order in English and Persian.
+- Exactly 8 sections (`##` headings), in the same order in English and Persian.
 - Title, subtitle, cover image with caption and credit, one pull quote,
   an at-a-glance facts table, and a sources list.
 - Standard length: roughly 1,150–1,450 words per language. Readable in one
@@ -45,3 +45,7 @@ Every article in this archive follows the same system, in both languages.
   `cover-<slug>.jpg` and `detail-<slug>.jpg`.
 - Markdown is the source of truth. HTML is generated, never hand-written
   per article.
+
+## Numbering
+
+- Every article carries a permanent `order` in both front matters. Existing numbers never change; a new article takes the next free number and appends at the end.

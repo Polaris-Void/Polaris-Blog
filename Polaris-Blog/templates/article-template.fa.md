@@ -9,6 +9,7 @@ tags:
   - tag-one
   - tag-two
 cover: images/cover-article-slug.jpg
+order: 0  # next free article number; never reuse or renumber
 reading_time_minutes: 6
 ---
 
