@@ -25,12 +25,12 @@ jobs:
         run: python3 Polaris-Blog/tools/build.py
       - name: Commit generated data
         run: |
-          if git diff --quiet -- Polaris-Blog/data.js; then
+          if [ -z "$(git status --porcelain -- Polaris-Blog/data.js Polaris-Blog/version.txt)" ]; then
             echo "data.js already up to date"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add Polaris-Blog/data.js
+          git add Polaris-Blog/data.js Polaris-Blog/version.txt
           git commit -m "Build Polaris Blog data"
           git push
