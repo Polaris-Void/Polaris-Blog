@@ -12,11 +12,77 @@
 <meta property="og:url" content="https://polaris-void.github.io/Polaris-Blog/">
 <meta property="og:image" content="https://polaris-void.github.io/Polaris-Blog/Polaris-Blog/PREVIEW.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="Polaris-Blog/logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="Polaris-Blog/style.css">
+<link rel="icon" href="Polaris-Blog/logo.svg?v=20261230b" type="image/svg+xml">
+<link rel="preload" href="Polaris-Blog/data.js?v=20261230b" as="script">
+<link rel="stylesheet" href="Polaris-Blog/style.css?v=20261230b">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Polaris Blog","url":"https://polaris-void.github.io/Polaris-Blog/","inLanguage":["en","fa"]}</script>
+<style>
+/* Critical shell: painted before style.css/data.js arrive, so the page is
+   never blank and never stuck on a loading state. */
+html{background:#232329}
+html[data-theme="light"]{background:#efeee8}
+body{margin:0}
+#loader{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;
+  background:#232329;color:#f3f3f6;font-family:Vazirmatn,Tahoma,"Segoe UI",system-ui,sans-serif;
+  -webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;
+  transition:opacity .25s ease}
+html[data-theme="light"] #loader{background:#efeee8;color:#1d1d25}
+#loader.done{opacity:0;pointer-events:none}
+#loader .boot-card{text-align:center;padding:30px 38px;border:3px solid #101016;border-radius:24px;
+  background:rgba(66,66,78,.5);box-shadow:6px 6px 0 #101016;max-width:min(92vw,420px)}
+html[data-theme="light"] #loader .boot-card{background:rgba(255,255,255,.8)}
+#loader .boot-star{display:block;font-size:44px;line-height:1;color:#ffeb00;
+  text-shadow:2px 2px 0 #101016;animation:bootSpin 1.6s cubic-bezier(.4,0,.2,1) infinite}
+@keyframes bootSpin{0%{transform:rotate(0) scale(1)}50%{transform:rotate(180deg) scale(1.18)}100%{transform:rotate(360deg) scale(1)}}
+#loader .boot-name{font-size:24px;font-weight:900;margin-top:12px}
+#loader .boot-msg{margin-top:6px;font-size:14px;opacity:.75}
+#loader .boot-error{display:none;margin-top:16px}
+#loader.failed .boot-error{display:block}
+#loader.failed .boot-star{animation:none;color:#ff2a5f}
+#loader .boot-error p{margin:0 0 14px;font-size:15px;line-height:1.9}
+#loader .boot-retry{font:inherit;font-weight:800;cursor:pointer;padding:10px 26px;border-radius:99px;
+  border:2.5px solid #101016;background:#ffeb00;color:#17171f;box-shadow:4px 4px 0 #101016;
+  -webkit-user-select:none;user-select:none}
+#loader .boot-retry:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #101016}
+@media(prefers-reduced-motion:reduce){#loader .boot-star{animation:none}#loader{transition:none}}
+</style>
+<script>
+/* Pre-paint theme/language + boot watchdog: if the app has not booted within
+   2.5s (slow network, failed data/app), show a bilingual error with retry
+   instead of an endless loading page. A late boot still hides it. */
+(function(){
+  try{
+    var q=new URLSearchParams(location.search);
+    var lang=(q.get("lang")||localStorage.getItem("pb-lang")||"en")==="fa"?"fa":"en";
+    var theme=(q.get("theme")||localStorage.getItem("pb-theme")||"dark")==="light"?"light":"dark";
+    document.documentElement.lang=lang;
+    document.documentElement.dir=lang==="fa"?"rtl":"ltr";
+    document.documentElement.dataset.theme=theme;
+  }catch(e){}
+  window.__PB_BOOT_TIMER=setTimeout(function(){
+    if(window.__PB_BOOTED)return;
+    var l=document.getElementById("loader");
+    if(l)l.classList.add("failed");
+  },2500);
+})();
+</script>
 </head>
 <body>
+<div id="loader" role="status" aria-label="Loading Polaris Blog">
+  <div class="boot-card">
+    <span class="boot-star" aria-hidden="true">✦</span>
+    <div class="boot-name">Polaris Blog</div>
+    <div class="boot-msg">Loading… · در حال بارگذاری…</div>
+    <div class="boot-error">
+      <p>Loading is taking too long. Check your connection and try again.<br>
+      بارگذاری طول کشید. اتصال اینترنت را بررسی و دوباره تلاش کنید.</p>
+      <button class="boot-retry" type="button" onclick="location.reload()">Retry · تلاش دوباره</button>
+    </div>
+  </div>
+</div>
+<noscript><div style="padding:24px;text-align:center;font-family:Tahoma,sans-serif">
+Polaris Blog needs JavaScript to display its articles. · برای نمایش مقاله‌ها جاوااسکریپت لازم است.
+</div></noscript>
 <div class="aurora a1" aria-hidden="true"></div>
 <div class="aurora a2" aria-hidden="true"></div>
 <div class="aurora a3" aria-hidden="true"></div>
@@ -26,7 +92,7 @@
 <div id="progress" aria-hidden="true"></div>
 <header class="topbar">
   <a class="brand" href="#/" aria-label="Polaris Blog home">
-    <img src="Polaris-Blog/logo.svg" alt="" width="40" height="40">
+    <img src="Polaris-Blog/logo.svg?v=20261230b" alt="" width="40" height="40">
     <span class="brand-text"><strong>Polaris Blog</strong></span>
   </a>
   <nav id="topnav" aria-label="Categories"></nav>
@@ -54,7 +120,7 @@
   </div>
 </div>
 <button id="toTop" class="to-top" type="button" aria-label="Back to top" hidden>↑</button>
-<script src="Polaris-Blog/data.js"></script>
-<script src="Polaris-Blog/app.js"></script>
+<script defer src="Polaris-Blog/data.js?v=20261230b"></script>
+<script defer src="Polaris-Blog/app.js?v=20261230b"></script>
 </body>
 </html>
