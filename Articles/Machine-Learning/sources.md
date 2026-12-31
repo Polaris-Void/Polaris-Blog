@@ -9,12 +9,13 @@
 - NIST — Towards a Standard for Identifying and Managing Bias in Artificial Intelligence (sources of bias in data, models, and deployment): https://www.nist.gov/publications/towards-standard-identifying-and-managing-bias-artificial-intelligence
 
 ## Images
-- `images/cover-waymo-self-driving-car.jpg` (1200×675)
+- `images/cover-waymo-self-driving-car.jpg` (1920×1080)
   - Original: Waymo Jaguar I-Pace in San Francisco 2023 dllu.jpg — a Waymo self-driving car.
   - Credit: Dllu (Wikimedia Commons)
   - License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0
   - Source: https://commons.wikimedia.org/wiki/File:Waymo_Jaguar_I-Pace_in_San_Francisco_2023_dllu.jpg
   - Changes: cropped to 16:9 and resized.
+  - Hi-res upgrade: main 1920×1080 (338,823 bytes) plus `images/cover-waymo-self-driving-car@2x.jpg` 2560×1440 (570,829 bytes) for lightbox, same framing from the Wikimedia original (11648×8736); no upscaling.
 
 - `images/detail-supervised-unsupervised-learning.png` (1347×633)
   - Original: Supervised and unsupervised machine learning (diagram).
