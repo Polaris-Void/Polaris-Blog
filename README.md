@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Polaris-Blog/logo.svg" width="92" alt="Polaris Blog logo">
+<img src="Polaris-Blog/logo.png" width="120" alt="Polaris Blog logo">
 
 # Polaris Blog
 
