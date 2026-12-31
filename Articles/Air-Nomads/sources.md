@@ -22,4 +22,4 @@ Article text is original editorial writing for Polaris Blog. Sources below were 
 
 ## Rights note
 
-Avatar: The Last Airbender, The Legend of Korra, and related names, characters, and places belong to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders. This article is independent editorial writing about the works; it is not affiliated with or endorsed by the rights holders, and no license over their material is claimed.
+Avatar: The Last Airbender, The Legend of Korra, and related names, characters, and places belong to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders. This article is editorial writing about the works; it is not affiliated with or endorsed by the rights holders, and no license over their material is claimed.
