@@ -11,7 +11,7 @@ tags:
   - aang
   - sky-bison
   - air-temples
-cover: images/cover-air-temple.svg
+cover: images/cover-southern-air-temple.webp
 order: 16
 reading_time_minutes: 10
 ---
@@ -22,9 +22,9 @@ reading_time_minutes: 10
 
 > **Spoiler warning:** This article discusses the complete story of Avatar: The Last Airbender (2005–2008) and The Legend of Korra, including the destruction of the Air Nomads and their rebirth.
 
-![A mountain air temple with spires, prayer flags, and a sky bison flying past](images/cover-air-temple.svg)
+![Southern Air Temple towers above misty mountains in Avatar Aang: The Last Airbender](images/cover-southern-air-temple.webp)
 
-*An air temple above the clouds, home to monks, nuns, and sky bison. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*The Southern Air Temple, Aang's childhood home, above mist-wrapped mountains in a still from the film Avatar Aang: The Last Airbender. Copyrighted material belonging to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders; no license is claimed. Used for editorial identification only.*
 
 > The Air Nomads measured wealth by what they could let go of, and freedom by how little they needed to hold.
 
@@ -40,9 +40,9 @@ Although they were nomads, the Air Nomads were not homeless. Their civilisation 
 
 The temples were monasteries, schools, and spiritual centres rather than cities. Children were raised communally by elders and mentors, which is why Aang's bond with Monk Gyatso — guardian, teacher, and playful co-conspirator — carries the weight of parenthood without the name. Daily life combined meditation, chores, games, glider practice, and instruction in airbending and philosophy, and the temples served the wider world as places of pilgrimage and counsel. Nomadism and temples coexisted because travel itself was a practice: Air Nomads journeyed on sky bison along ancient air currents, then returned.
 
-![Four temple silhouettes at four points of a compass rose](images/detail-four-air-temples.svg)
+![Western Air Temple hanging upside down beneath a cliff](images/detail-western-air-temple.webp)
 
-*The four air temples — Northern, Southern, Eastern, and Western — at the corners of the world. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*The Western Air Temple, one of the four air temples, hanging upside down beneath a cliff — built to be reached by sky bison, not by road — in a still from Avatar: The Last Airbender. Copyrighted material belonging to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders; no license is claimed. Used for editorial identification only.*
 
 ## Freedom, detachment, and reverence for life
 
@@ -56,9 +56,9 @@ No account of the Air Nomads is complete without the sky bison, the six-legged f
 
 Bison are intelligent, emotional, and long-lived, and the series treats the bond as kinship rather than ownership. Appa grieves, sulks, forgives, and risks his life for the group; his capture by sandbenders is one of the story's most painful arcs because Aang experiences it as losing family a second time. The bison also explain Air Nomad power and vulnerability at once: a people who could fly needed no roads or armies, but flight is not fortification, and the temples' remoteness was no defence against an empire willing to climb mountains with comet-enhanced firebenders.
 
-![A sky bison with a young monk riding on its head, flying above mountains](images/detail-sky-bison.svg)
+![Appa carrying the adult Team Avatar over snowy peaks in Avatar Aang: The Last Airbender](images/detail-appa-sky-bison.webp)
 
-*A sky bison and its lifelong companion: partner, teacher, and family rather than mount. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Appa carries the adult Team Avatar over snowy peaks and clouds in a still from the film Avatar Aang: The Last Airbender: partner, teacher, and family rather than mount. Copyrighted material belonging to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders; no license is claimed. Used for editorial identification only.*
 
 ## The only nation where everyone could bend
 
@@ -78,9 +78,9 @@ What returns, across both series, is therefore not the old nation restored but s
 
 The deeper transformation comes in The Legend of Korra. After Harmonic Convergence, a spiritual shift that Korra allows to reshape the world, airbending reappears in people who were never Air Nomads: Earth Kingdom villagers, Republic City citizens, even the Red Lotus anarchist Zaheer, whose grasp of Air Nomad philosophy without its compassion makes him disturbing. Tenzin, Aang's airbender son, recruits and trains these new airbenders, and with his children they become the Air Nation — defined now by choice and service rather than birth. The new nation keeps the robes, gliders, vegetarianism, and tattoos — Jinora earns hers in a ceremony echoing the old mastery rites — and adds an travelling mission to help wherever balance breaks.
 
-![Robed figures meditating in a circle with gliders resting beside them](images/detail-air-nomad-culture.svg)
+![Young Aang airbending beside Monk Gyatso](images/detail-aang-monk-gyatso.webp)
 
-*Meditation, gliders, and communal life: the daily disciplines of Air Nomad culture. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Young Aang practices airbending beside his mentor and guardian, Monk Gyatso, in a still from Avatar: The Last Airbender: meditation, play, and communal teaching as daily disciplines. Copyrighted material belonging to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders; no license is claimed. Used for editorial identification only.*
 
 ## Inspirations, themes, and why they endure
 

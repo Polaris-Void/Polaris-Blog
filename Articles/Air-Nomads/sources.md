@@ -15,11 +15,31 @@ Article text is original editorial writing for Polaris Blog. Sources below were 
 
 ## Images
 
-- `images/cover-air-temple.svg` — original illustration created for Polaris Blog, released under the Apache License 2.0. An artistic interpretation of the subject; not official artwork, not a screenshot, and not promotional material. No third-party artwork was copied.
-- `images/detail-sky-bison.svg` — original illustration created for Polaris Blog, released under the Apache License 2.0. An artistic interpretation of the subject; not official artwork, not a screenshot, and not promotional material. No third-party artwork was copied.
-- `images/detail-four-air-temples.svg` — original illustration created for Polaris Blog, released under the Apache License 2.0. An artistic interpretation of the subject; not official artwork, not a screenshot, and not promotional material. No third-party artwork was copied.
-- `images/detail-air-nomad-culture.svg` — original illustration created for Polaris Blog, released under the Apache License 2.0. An artistic interpretation of the subject; not official artwork, not a screenshot, and not promotional material. No third-party artwork was copied.
+All four images are copyrighted promotional artwork or stills from Avatar: The Last Airbender, The Legend of Korra, or the film Avatar Aang: The Last Airbender. No license is claimed for any of them; they are used for editorial identification only. The works, characters, places, and artwork belong to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders. This article is editorial writing about the works; it is not affiliated with or endorsed by the rights holders.
 
-## Rights note
+- `images/cover-southern-air-temple.webp`
+  - Original: Film still of the Southern Air Temple above mist-wrapped mountains from Avatar Aang: The Last Airbender, published by Polygon and credited there to Paramount+
+  - Source image: https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/avatar-aang-southern-air-temple.jpg?w=1600&h=900&fit=crop&auto=format
+  - Source page: https://www.polygon.com/avatar-aang-last-airbender-review
+  - Rights: Copyrighted promotional artwork / still. The work and artwork belong to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders. No license is claimed; editorial identification use only.
+  - Changes: resized/converted to WebP for the web (1200x602, 69,002 bytes); no other alteration to the artwork.
+- `images/detail-western-air-temple.webp`
+  - Original: Still of the Western Air Temple hanging beneath a cliff, published by Screen Rant
+  - Source image: https://static0.srcdn.com/wordpress/wp-content/uploads/2021/04/Avatar-The-Last-Airbender-----Western-Air-Temple.jpg?q=50&fit=crop&w=1400&dpr=1.5
+  - Source page: https://screenrant.com/avatar-the-last-airbender-air-nomad-interesting-trivia/
+  - Rights: Copyrighted promotional artwork / still. The work and artwork belong to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders. No license is claimed; editorial identification use only.
+  - Changes: resized/converted to WebP for the web (1000x500, 38,382 bytes); no other alteration to the artwork.
+- `images/detail-appa-sky-bison.webp`
+  - Original: First-look film still of Appa carrying Team Avatar over snowy mountain peaks and clouds, credited to Paramount+ / Avatar Studios on the source page
+  - Source image: https://avatar-news.com/img/movie/aang-movie-appa-flying-mountains-1200.webp
+  - Source page: https://avatar-news.com/projects/avatar-aang-film/
+  - Rights: Copyrighted promotional artwork / still. The work and artwork belong to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders. No license is claimed; editorial identification use only.
+  - Changes: resized/converted to WebP for the web (1000x562, 24,612 bytes); no other alteration to the artwork.
+- `images/detail-aang-monk-gyatso.webp`
+  - Original: Still of young Aang airbending beside Monk Gyatso, published by CBR
+  - Source image: https://static1.cbrimages.com/wordpress/wp-content/uploads/2021/11/Avatar-The-Last-Airbender-Aang-and-Gyatso.jpg
+  - Source page: https://www.cbr.com/avatar-the-last-airbender-airbending-spirit-sub-bending/
+  - Rights: Copyrighted promotional artwork / still. The work and artwork belong to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders. No license is claimed; editorial identification use only.
+  - Changes: resized/converted to WebP for the web (1000x500, 22,414 bytes); no other alteration to the artwork.
 
-Avatar: The Last Airbender, The Legend of Korra, and related names, characters, and places belong to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders. This article is editorial writing about the works; it is not affiliated with or endorsed by the rights holders, and no license over their material is claimed.
+- Publication note: All four images are promotional/copyrighted material, not openly licensed. Confirm image-use permission or the applicable editorial/fair-use basis before public release; do not present any image as licensed.
