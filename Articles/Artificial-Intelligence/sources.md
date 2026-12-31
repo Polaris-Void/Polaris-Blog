@@ -10,12 +10,13 @@
 - European Commission, AI Act (risk classification and obligations): https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
 
 ## Images
-- `images/cover-sophia-robot.jpg` (1200×675)
+- `images/cover-sophia-robot.jpg` (2560×1440)
   - Original: Sophia (robot).jpg — the humanoid robot Sophia.
   - Credit: ITU Pictures
   - License: Creative Commons Attribution 2.0 Generic (CC BY 2.0) — https://creativecommons.org/licenses/by/2.0
   - Source: https://commons.wikimedia.org/wiki/File:Sophia_(robot).jpg
   - Changes: cropped to 16:9 and resized.
+  - Hi-res upgrade: 2560×1440 (361,253 bytes) from the same Wikimedia original (5040×3360), same 16:9 crop; no upscaling.
 
 - `images/detail-alan-turing.jpg` (675×919)
   - Original: Alan Turing Aged 16.jpg
