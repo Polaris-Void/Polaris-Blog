@@ -4,9 +4,9 @@
 
 # Polaris Blog
 
-**Independent, carefully researched articles in English and Persian — readable online or offline.**
+**Bilingual articles in English and Persian — readable online or offline.**
 
-[Read the publication](https://polaris-void.github.io/Polaris-Blog/) · [نسخهٔ فارسی](README.FA.md)
+[Read Polaris Blog](https://polaris-void.github.io/Polaris-Blog/) · [نسخهٔ فارسی](README.FA.md)
 
 <img src="Polaris-Blog/PREVIEW.png" alt="Polaris Blog preview" width="100%">
 
@@ -16,11 +16,11 @@
 
 ## About
 
-Polaris Blog is an independent bilingual publication. Every article is written and published in both English and Persian, with the same structure, images and sources in each language. Topics span science, culture, history and technology. The reading experience is built for attention: a clean editorial layout, full right-to-left Persian typography with Vazirmatn, dark and light themes, search and category filtering, a table of contents with reading progress, and a full-screen image gallery.
+Every Polaris Blog article is written and published in both English and Persian, with the same structure, images and sources in each language. Topics span science, culture, history and technology. The reading experience is built for attention: a clean editorial layout, full right-to-left Persian typography with Vazirmatn, dark and light themes, search and category filtering, a table of contents with reading progress, and a full-screen image gallery.
 
 ## How it works
 
-The site is a fast static publication served by GitHub Pages. The root `index.html` loads the interface from the `Polaris-Blog/` folder, and all article content is generated automatically from Markdown:
+The site is a fast static site served by GitHub Pages. The root `index.html` loads the interface from the `Polaris-Blog/` folder, and all article content is generated automatically from Markdown:
 
 - Each article lives in its own folder under `Articles/`, with `article.en.md`, `article.fa.md`, `sources.md` and an `images/` folder.
 - A GitHub Actions workflow watches the `Articles/` folder. Whenever Markdown or images are added or changed, it regenerates `Polaris-Blog/data.js` and commits it back — the new or updated article appears on the site with no other manual step.
