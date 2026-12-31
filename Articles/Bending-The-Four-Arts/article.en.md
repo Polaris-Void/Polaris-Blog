@@ -12,7 +12,7 @@ tags:
   - waterbending
   - earthbending
   - firebending
-cover: images/cover-four-bending-arts.svg
+cover: images/cover-team-avatar-four-arts.webp
 order: 20
 reading_time_minutes: 10
 ---
@@ -23,9 +23,9 @@ reading_time_minutes: 10
 
 > **Spoiler warning:** This article discusses the complete story of Avatar: The Last Airbender (2005–2008) and The Legend of Korra, including the origin of bending and both endings.
 
-![Four figures bending air, water, earth, and fire in a circle around a glowing center](images/cover-four-bending-arts.svg)
+![Team Avatar in fighting stances: Zuko firebending, Aang airbending, Katara waterbending, and Toph earthbending](images/cover-team-avatar-four-arts.webp)
 
-*The four bending arts arranged as one circle. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Team Avatar in official key art for Avatar: The Last Airbender — Zuko firebending, Sokka, Aang airbending, Katara waterbending, and Toph earthbending: the four arts in one frame. Copyrighted promotional material belonging to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders; no license is claimed. Shown for editorial identification only.*
 
 > Bending is never only about the element in front of you; it is about the person the element reveals.
 
@@ -53,9 +53,9 @@ These teachers are not decorative mythology. Each one encodes the philosophy of 
 
 The creators grounded each art in a real Chinese martial art, working with martial-arts consultant Sifu Kisu, who choreographed the bending movements and performed them as reference for the animators. Airbending is based on Baguazhang, the art of circle walking: constant turning, evasive stepping, and palm changes that let the practitioner flow around an opponent rather than collide. Waterbending is based on Tai Chi, with its emphasis on alignment, breath, and turning an opponent's force back on itself, the push and pull of the tide made into body mechanics. Earthbending is based on Hung Gar, with low, rooted stances and powerful, direct strikes, the body planted like a mountain. Firebending is based on Northern Shaolin, dynamic and forceful, with strong hand and leg techniques, leaps, and aggressive advance.
 
-![Four martial-arts stances in a row, each trailing a different element](images/detail-martial-arts-roots.svg)
+![Aang and Katara practising waterbending stances by a river](images/detail-waterbending-martial-stance.webp)
 
-*Baguazhang, Tai Chi, Hung Gar, and Northern Shaolin: the real roots of the four arts. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Aang and Katara practising waterbending in Avatar: The Last Airbender. The stance, breath, and flowing arms are Tai Chi, the real martial root of the art; Baguazhang, Hung Gar, and Northern Shaolin ground the other three. Copyrighted still belonging to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders; no license is claimed. Shown for editorial identification only.*
 
 The exception proves the rule. Toph Beifong, blind from birth and taught by badgermoles, does not use standard Hung Gar; her earthbending is modeled on Southern Praying Mantis, with its close, sensitive, listening hands.
 
@@ -65,9 +65,9 @@ Because the movements are real, the philosophies are visible. You can tell a wat
 
 Each art contains rarer branches that test its philosophy at the edge. Waterbenders can heal by guiding chi through the body with water, and a few can bloodbend, controlling the water inside a living body. Bloodbending is shown as a violation, invented by Hama in a Fire Nation prison and later used by Yakone and his sons; Katara learns it under duress and works to have it outlawed. Earthbenders can bend metal, once Toph discovers the trace earth inside refined metal, and a rare few can lavabend, turning earth molten, as Bolin and Ghazan do. Firebenders of exceptional control can generate lightning by separating positive and negative energy, and Iroh invents lightning redirection by studying waterbenders, letting the energy pass through the body instead of fighting it. Combustionbending focuses fire through the forehead into explosive blasts.
 
-![A healer's glowing water, bent metal, lightning, and a figure rising on air](images/detail-sub-bending.svg)
+![Toph metalbending, wearing armour formed from bent metal](images/detail-toph-metalbending.webp)
 
-*Healing, metalbending, lightning, and flight: the rare branches of the four arts. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Toph metalbending in the film Avatar Aang: The Last Airbender, her armour shaped from the metal she bends — one of the rare branches, alongside healing, bloodbending, lightning, and flight. Copyrighted still belonging to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders; no license is claimed. Shown for editorial identification only.*
 
 Airbending's rarest branch is flight itself. Guru Laghima, an ancient airbender poet, achieved weightlessness by letting go of all earthly tether, and Zaheer repeats the feat in Korra's era after losing the person he loved most. Jinora, meanwhile, develops spirit projection, sending her spirit out of her body to travel and communicate.
 
@@ -83,9 +83,9 @@ Yet bending creates real inequality, and The Legend of Korra confronts it direct
 
 Only the Avatar can bend all four elements, because only the Avatar carries Raava's spirit, which holds the elements together across lifetimes. The Avatar is also the bridge between the human and spirit worlds, and the Avatar State grants access to the knowledge and power of past lives.
 
-![A figure with hands on another's forehead and chest, light flowing between them](images/detail-energybending.svg)
+![Aang energybending Ozai, hands glowing at his forehead and chest](images/detail-aang-energybending-ozai.webp)
 
-*Energybending: touching the energy within another person. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Aang energybending Ozai in the finale of Avatar: The Last Airbender: hands to forehead and chest, touching the energy within another person. Copyrighted still belonging to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders; no license is claimed. Shown for editorial identification only.*
 
 Energybending is the fifth art, older than the four. A lion turtle teaches it to Aang on the eve of his battle with Fire Lord Ozai: before the elements, people bent the energy within themselves and others. Used well, it can remove a person's bending, as Aang does to Ozai and later to Yakone, or restore bending that was taken, as Korra learns to do. It is also dangerous. If the bender's own spirit is not unbendable, the energy they touch can corrupt and destroy them. The lion turtle's warning makes energybending the moral center of the whole system: the deepest power is not over fire or earth, but over another person's inner life, and it may only be used by someone who cannot be bent by hatred or fear.
 
