@@ -11,7 +11,7 @@ tags:
   - katara
   - northern-water-tribe
   - southern-water-tribe
-cover: images/cover-water-tribe-village.svg
+cover: images/cover-water-tribe-city.webp
 order: 17
 reading_time_minutes: 10
 ---
@@ -22,9 +22,9 @@ reading_time_minutes: 10
 
 > **Spoiler warning:** This article discusses the complete story of Avatar: The Last Airbender (2005–2008) and major events of The Legend of Korra, including both endings.
 
-![A Water Tribe village of ice and snow beneath a polar sky](images/cover-water-tribe-village.svg)
+![A Water Tribe city of ice domes and canals at sunset, overlooked by young Avatar Kuruk](images/cover-water-tribe-city.webp)
 
-*A polar Water Tribe village of domed snow houses, watchtowers, and boats under a low Arctic sky. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*A Water Tribe city at sunset in a keyframe from Avatar Kuruk: Wave of Chaos, via Avatar News. © Nickelodeon / Paramount / Avatar Studios; no license is claimed and the image is used for editorial identification only.*
 
 > Water survives by changing shape without surrendering what it is; the Tribes learned the same lesson the hard way.
 
@@ -40,9 +40,9 @@ The Northern Water Tribe is the most formally ordered of the two. Its capital, A
 
 Government in the North is centralized in a chief, supported by a council of elders and officials. Chief Arnook rules during Aang's visit, and his daughter Yue is a princess whose arranged marriage is treated as a matter of state. Custom is strong: marriages are arranged and roles prescribed. The North also survived the Hundred Year War largely by isolation. Far from the Fire Nation's main campaigns and protected by its walls and its many waterbenders, it endured where the South was bled. When Admiral Zhao finally besieged the city, the defense held only at terrible cost, and the victory depended on spirits as much as soldiers.
 
-![The Northern Water Tribe capital with ice walls and canals](images/detail-northern-water-tribe-city.svg)
+![Ice buildings and a carved bridge in the Northern Water Tribe capital](images/detail-northern-water-tribe-city.webp)
 
-*An ice-walled northern capital of canals, gates, and stepped towers. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Ice architecture and a bridge bearing the water emblem in the Northern Water Tribe capital. Still from Avatar: The Last Airbender © Nickelodeon / Paramount / Avatar Studios; no license is claimed and the image is used for editorial identification only.*
 
 ## The South: villages that endured
 
@@ -50,9 +50,9 @@ The Southern Water Tribe that Katara and Sokka grow up in looks nothing like Agn
 
 The raids worked. One by one the South's benders were taken, until Katara was the last waterbender of her tribe. Her mother, Kya, was killed by the Southern Raiders after falsely claiming to be the bender they sought, protecting her daughter at the cost of her life. An earlier captive, Hama, survived years in a Fire Nation prison by inventing bloodbending, the ability to control the water inside a living body, and escaped to live in hiding in the Earth Kingdom, her trauma turned into a weapon she later forced on Katara. The South's devastation is therefore not background scenery. It is the wound that made Katara who she is, and the reason Aang's return begins in a village that has almost nothing left except stubbornness and love.
 
-![A small Southern Water Tribe camp of snow houses and tents](images/detail-southern-water-tribe-camp.svg)
+![The small Southern Water Tribe camp of tents and a snow house inside its ice wall](images/detail-southern-water-tribe-camp.webp)
 
-*A small southern camp of snow houses, tents, and a watchtower on the ice. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*The Southern Water Tribe camp in Aang’s era: a handful of tents and one snow house inside a low ice wall. Still from Avatar: The Last Airbender © Nickelodeon / Paramount / Avatar Studios; no license is claimed and the image is used for editorial identification only.*
 
 ## Waterbending: combat, healing, and a rule broken
 
@@ -60,9 +60,9 @@ Waterbending is the art of change. Its movements, based in the series on Tai Chi
 
 In the Northern Tribe, however, custom divided the art by gender. Men were taught combat; women were taught healing, and Master Pakku refused to train Katara as a fighter. Katara challenged him, fought him openly, and lost the duel but won the argument when Pakku recognized the betrothal necklace she wore, carved long ago for her grandmother Kanna, who had fled the North rather than accept an arranged marriage. Pakku relented, trained Katara and Aang, and Katara became a master in her own right, later Aang's waterbending teacher. The episode matters because it shows the North's tradition as a choice, not a law of nature: the rule survived only until someone with standing decided it should not.
 
-![A waterbender healing with glowing water held above an injury](images/detail-waterbending-healing.svg)
+![Katara healing Jet with glowing water held in her hands](images/detail-katara-healing-jet.webp)
 
-*A healer guiding luminous water over an injury, the gentlest face of waterbending. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Katara attempts to heal Jet, guiding glowing water over his injury — healing as the gentlest face of waterbending. Still from Avatar: The Last Airbender © Nickelodeon / Paramount / Avatar Studios; no license is claimed and the image is used for editorial identification only.*
 
 ## Moon, ocean, and the Spirit Oasis
 

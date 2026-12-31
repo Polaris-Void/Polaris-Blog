@@ -12,9 +12,23 @@
 
 ## Images
 
-- `images/cover-water-tribe-village.svg`: an original illustration created for Polaris Blog, released under the Apache License 2.0. It is an artistic interpretation of the subject, not official artwork, not a screenshot, and not promotional material. No third-party artwork was copied.
-- `images/detail-northern-water-tribe-city.svg`: an original illustration created for Polaris Blog, released under the Apache License 2.0. It is an artistic interpretation of the subject, not official artwork, not a screenshot, and not promotional material. No third-party artwork was copied.
-- `images/detail-southern-water-tribe-camp.svg`: an original illustration created for Polaris Blog, released under the Apache License 2.0. It is an artistic interpretation of the subject, not official artwork, not a screenshot, and not promotional material. No third-party artwork was copied.
-- `images/detail-waterbending-healing.svg`: an original illustration created for Polaris Blog, released under the Apache License 2.0. It is an artistic interpretation of the subject, not official artwork, not a screenshot, and not promotional material. No third-party artwork was copied.
+All four images are copyrighted stills/keyframes. No license is claimed for any of them; they are used for editorial identification only. Avatar: The Last Airbender, Avatar Kuruk: Wave of Chaos, and the artwork belong to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders.
 
-Avatar: The Last Airbender, The Legend of Korra, and related names, characters, and places belong to Nickelodeon, Paramount, and their respective rights holders. These articles are editorial writing; no affiliation or endorsement is claimed, and no license to the underlying franchise material is claimed.
+- `images/cover-water-tribe-city.webp` — Water Tribe city at sunset, keyframe from Avatar Kuruk: Wave of Chaos.
+  - Source image: https://avatar-news.com/img/kuruk/kuruk-wave-of-chaos-keyframe-water-tribe-city-1200.webp
+  - Source page: https://avatar-news.com/projects/kuruk-wave-of-chaos/
+  - Changes: re-encoded as WebP at 1200x675.
+- `images/detail-northern-water-tribe-city.webp` — Ice architecture and bridge in the Northern Water Tribe capital, still from Avatar: The Last Airbender.
+  - Source image: https://static.wikia.nocookie.net/avatar/images/9/97/N%C3%B6rdlicher_Wasserstamm.png/revision/latest?cb=20201207222033&path-prefix=de
+  - Source: Avatar Wiki (German edition), file "Nördlicher Wasserstamm.png".
+  - Changes: resized to 1000px wide and re-encoded as WebP.
+- `images/detail-southern-water-tribe-camp.webp` — Southern Water Tribe camp of tents and a snow house, still from Avatar: The Last Airbender.
+  - Source image: https://static.wikia.nocookie.net/avatar/images/e/ee/S%C3%BCdlicher_Wasserstamm_nach_Zukos_Besuch.jpg/revision/latest?cb=20201121164336&path-prefix=de
+  - Source: Avatar Wiki (German edition), file "Südlicher Wasserstamm nach Zukos Besuch.jpg".
+  - Changes: resized to 1000px wide and re-encoded as WebP.
+- `images/detail-katara-healing-jet.webp` — Katara attempting to heal Jet, still from Avatar: The Last Airbender.
+  - Source image: https://static.wikia.nocookie.net/avatar/images/1/11/Katara_versucht_Jet_zu_heilen.png/revision/latest?cb=20210522171938&path-prefix=de
+  - Source: Avatar Wiki (German edition), file "Katara versucht Jet zu heilen.png".
+  - Changes: resized to 1000px wide and re-encoded as WebP.
+
+Avatar: The Last Airbender, The Legend of Korra, and related names, characters, and places belong to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders. These articles are editorial writing; no affiliation or endorsement is claimed, and no license to the underlying franchise material is claimed.
