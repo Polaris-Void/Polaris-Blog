@@ -1,0 +1,22 @@
+# Sources — Katara: The Waterbending Master
+
+## Article sources
+
+- Paramount+ — Avatar: The Last Airbender character guide and cast: https://www.paramountplus.com/sneak-peak/avatar-the-last-airbender-character-guide-cast
+- Polygon — The Puppetmaster and bloodbending, 19 years on: https://www.polygon.com/avatar-the-last-airbender-the-puppetmaster-bloodbending-19th-anniversary/
+- Polygon — The story behind Avatar's bending designs: https://www.polygon.com/24073790/avatar-last-airbender-atla-bending-fight-choreography-reference-photography-martial-artist-sifu-kisu
+- Dark Horse Comics — Avatar publishing line: https://www.darkhorse.com/newsfeed/dark-horse-comics-introduction/
+- Wikipedia — List of Avatar: The Last Airbender characters: https://en.wikipedia.org/wiki/List_of_Avatar:_The_Last_Airbender_characters
+- Avatar Wiki — Katara (secondary cross-check only): https://avatar.fandom.com/wiki/Katara
+
+The article text is original editorial writing. No source text was copied.
+
+## Images
+
+- `images/cover-katara-element-banners.webp` (1800×1013, 121446 bytes) — Adult Katara beneath the four element banners, first-look still from Avatar Aang: The Last Airbender, via Avatar News, via Avatar News catalog. Source: https://avatar-news.com/img/movie/aang-movie-katara-element-banners.webp — Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only. Changes: converted/recompressed to WebP at native resolution (quality 88); no upscaling, no cropping.
+- `images/detail-katara-northern-training.webp` (1440×1080, 88768 bytes) — Episode still: Katara defeating Sangok in training at the Northern Water Tribe, via Avatar Wiki (German edition HD still). Source: https://static.wikia.nocookie.net/avatar/images/b/bd/Katara_gewinnt_gegen_Sangok.png/revision/latest?cb=20230821173509&path-prefix=de — Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only. Changes: converted/recompressed to WebP at native resolution (quality 88); no upscaling, no cropping.
+- `images/detail-katara-bloodbending-hama.webp` (1434×1079, 48708 bytes) — Episode still, The Puppetmaster: Katara caught in Hama’s bloodbending grip, via Avatar Wiki (German edition HD still). Source: https://static.wikia.nocookie.net/avatar/images/3/35/Katara_wird_geblutb%C3%A4ndigt.jpeg/revision/latest?cb=20211007151329&path-prefix=de — Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only. Changes: converted/recompressed to WebP at native resolution (quality 88); no upscaling, no cropping.
+- `images/detail-katara-combat-stance.webp` (1438×1079, 59988 bytes) — Episode still: Katara in a combat-ready waterbending stance, via Avatar Wiki (German edition HD still). Source: https://static.wikia.nocookie.net/avatar/images/1/1f/Katara_kampfbereit.png/revision/latest?cb=20211005165501&path-prefix=de — Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only. Changes: converted/recompressed to WebP at native resolution (quality 88); no upscaling, no cropping.
+- `images/detail-elderly-katara-korra.webp` (1919×1079, 85432 bytes) — Still from The Legend of Korra: elderly Katara at the South Pole, via Avatar Wiki (German edition HD still). Source: https://static.wikia.nocookie.net/avatar/images/f/f5/Katara_im_hohen_Alter.png/revision/latest?cb=20201121170904&path-prefix=de — Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only. Changes: converted/recompressed to WebP at native resolution (quality 88); no upscaling, no cropping.
+
+Avatar: The Last Airbender, The Legend of Korra, Avatar Aang: The Last Airbender and related names belong to Nickelodeon, Paramount, Avatar Studios and their respective rights holders. This article is editorial writing and claims no affiliation or license. Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only.
