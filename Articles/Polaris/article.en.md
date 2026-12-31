@@ -57,7 +57,7 @@ Other cultures made the fixed point a person. In Hindu tradition the pole star i
 
 ![Dhruva enthroned as the pole star, Pahari painting by Manaku](images/detail-dhruva-pole-star.jpg)
 
-*Dhruva as the pole star, from a Bhagavata Purana series by the Pahari painter Manaku, about 1740. Public domain, via Wikimedia Commons; cropped and resized.*
+*Dhruva as the pole star, from a Bhagavata Purana series by the Pahari painter Manaku, about 1740. Public domain, via Wikimedia Commons; cropped to the medallion and resized.*
 
 ## Not one star, but three
 

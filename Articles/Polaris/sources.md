@@ -26,12 +26,13 @@
   - License: Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0) — https://creativecommons.org/licenses/by-sa/3.0
   - Source: https://commons.wikimedia.org/wiki/File:Ursa_Minor_constellation_map_negative.png
   - Changes: black padding added on both sides to reach 16:9, and resized. The padded version is offered under the same CC BY-SA 3.0 license.
-- `images/detail-dhruva-pole-star.jpg` (1280×720)
+- `images/detail-dhruva-pole-star.jpg` (832×800)
   - Original: Dhruva as star, from the Bhagavata Purana series by Manaku of Guler, Pahari painting, about 1740.
   - Credit: Manaku (1700–1760)
   - License: Public domain
   - Source: https://commons.wikimedia.org/wiki/File:Dhruva_as_star_from_Bhagavata_purana_series_by_manaku.jpg
-  - Changes: cropped to 16:9 and resized (upscaled from 662×420).
+  - Changes: cropped to the central medallion and resized.
+
 - `images/detail-polaris-triple-system.jpg` (1440×810)
   - Original: Artist's concept of Polaris system (opo0602e), released 9 January 2006; an illustration, not a photograph and not to scale.
   - Credit: NASA/ESA/HST, G. Bacon (STScI)
