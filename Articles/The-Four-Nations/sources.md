@@ -19,13 +19,14 @@ All four images are copyrighted promotional artwork or stills from Avatar: The L
 
 - `images/cover-four-nations-world-map.webp`
   - Original: Map of the World of Avatar in series style: Fire Nation, Earth Kingdom, Water Tribes and Air Temples with the four nation emblems in the corners
-  - Source image: https://avatar-news.com/img/atla/four-nations-world-map-1200.webp
+  - Source image: https://avatar-news.com/img/atla/four-nations-world-map.webp
   - Source page: https://avatar-news.com/projects/atla-animated/
   - Rights: Copyrighted promotional artwork / still. The work and artwork belong to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders. No license is claimed; editorial identification use only.
   - Changes: resized/converted to WebP for the web (1200x675, 115,812 bytes); no other alteration to the artwork.
+  - Hi-res upgrade: unsuffixed avatar-news original 1800×1012 (236,458 bytes) replaces the 1200px variant; largest published version found, no upscaling. Detail four-elements banners upgraded to unsuffixed avatar-news 1800×1013.
 - `images/detail-four-elements-banners.webp`
   - Original: First-look film still of adult Katara standing beneath banners of the four elements, credited to Paramount+ / Avatar Studios on the source page
-  - Source image: https://avatar-news.com/img/movie/aang-movie-katara-element-banners-1200.webp
+  - Source image: https://avatar-news.com/img/movie/aang-movie-katara-element-banners.webp
   - Source page: https://avatar-news.com/projects/avatar-aang-film/
   - Rights: Copyrighted promotional artwork / still. The work and artwork belong to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders. No license is claimed; editorial identification use only.
   - Changes: resized/converted to WebP for the web (1000x562, 53,252 bytes); no other alteration to the artwork.
