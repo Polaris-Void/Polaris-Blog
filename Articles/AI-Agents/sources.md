@@ -10,12 +10,13 @@
 - European Commission, AI Act: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
 
 ## Images
-- `images/cover-curiosity-rover.jpg` (1600×900)
+- `images/cover-curiosity-rover.jpg` (1920×1080)
   - Original: Curiosity - Robot Geologist and Chemist in One!.jpg (artist's concept)
   - Credit: NASA/JPL-Caltech
   - License: Public domain
   - Source: https://commons.wikimedia.org/wiki/File:Curiosity_-_Robot_Geologist_and_Chemist_in_One!.jpg
   - Changes: resized and recompressed.
+  - Hi-res upgrade: main 1920×1080 (376,358 bytes) plus `images/cover-curiosity-rover@2x.jpg` 2560×1440 (653,367 bytes) for lightbox, both from the same Wikimedia/NASA original (6000×3375) with the same framing; no upscaling.
 - `images/detail-reinforcement-learning.png` (1600×1547)
   - Original: Reinforcement learning diagram.svg
   - Credit: Megajuice
