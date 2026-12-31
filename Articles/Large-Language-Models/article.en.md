@@ -12,7 +12,7 @@ tags:
   - natural-language-processing
   - generative-ai
   - ai-safety
-cover: images/cover-library-books.jpg
+cover: images/cover-chatgpt-smartphone.jpg
 order: 5
 reading_time_minutes: 10
 ---
@@ -21,9 +21,9 @@ reading_time_minutes: 10
 
 *A large language model learns the statistical shape of language from vast text, then generates new text one token at a time.*
 
-![Large Language Models, Explained](images/cover-library-books.jpg)
+![Large Language Models, Explained](images/cover-chatgpt-smartphone.jpg)
 
-*Books on shelves: language models learn from digitised text at a scale no person could read. Mide min, CC BY-SA 4.0, via Wikimedia Commons; resized.*
+*A smartphone running ChatGPT: a large language model answering in conversation, the interface through which most people now meet the technology. Jernej Furman, CC BY 2.0, via Wikimedia Commons; cropped and resized.*
 
 > An LLM predicts plausible text; turning that prediction into truth is a separate, human responsibility.
 
@@ -75,9 +75,9 @@ Each stage involves choices that shape behaviour. Which texts were included or e
 
 LLMs improved dramatically as models, data, and compute grew together. Research on scaling laws found that prediction error falls smoothly and predictably with scale when the three grow in balance; the Chinchilla study (Hoffmann and colleagues, 2022) showed that many earlier models were under-trained for their size, and that more data with a smaller model often beats the reverse. At larger scales, abilities such as multi-step arithmetic, translation between rarely paired languages, and following novel instructions appear or sharpen — sometimes described as emergent, though whether they arrive suddenly or gradually depends on how they are measured.
 
-![A server room with racks of computers](images/detail-server-room.jpg)
+![The Frontier supercomputer at Oak Ridge National Laboratory](images/detail-frontier-supercomputer.jpg)
 
-*A server room. Training and serving large models requires specialised processors, power, and cooling at industrial scale. Carl Lender, CC BY 2.0, via Wikimedia Commons; resized.*
+*Frontier, one of the world's fastest supercomputers, at Oak Ridge National Laboratory. Training and serving large models requires specialised processors, power, and cooling at industrial scale. OLCF at ORNL, CC BY 2.0, via Wikimedia Commons; resized.*
 
 Scale has a price. Training a frontier model can require tens of thousands of specialised processors running for weeks or months, with corresponding electricity, water, and hardware costs; answering billions of queries adds a continuing inference cost. Efficiency research — smaller models, quantisation, distillation of a large model into a smaller one, sparse mixture-of-experts designs that activate only part of the network per token — is therefore not a footnote but a central direction of the field.
 

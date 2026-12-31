@@ -10,12 +10,13 @@
 - NIST, Artificial Intelligence Risk Management Framework: Generative AI Profile: https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence
 
 ## Images
-- `images/cover-library-books.jpg` (1600×900)
-  - Original: Books on shelves (120).jpg
-  - Credit: Mide min
-  - License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) — https://creativecommons.org/licenses/by-sa/4.0
-  - Source: https://commons.wikimedia.org/wiki/File:Books_on_shelves_(120).jpg
-  - Changes: resized and recompressed. The resized version is offered under the same CC BY-SA 4.0 license.
+- `images/cover-chatgpt-smartphone.jpg` (1200×675)
+  - Original: Smartphone with ChatGPT app (52917381673).jpg
+  - Credit: Jernej Furman from Slovenia
+  - License: Creative Commons Attribution 2.0 Generic (CC BY 2.0) — https://creativecommons.org/licenses/by/2.0
+  - Source: https://commons.wikimedia.org/wiki/File:Smartphone_with_ChatGPT_app_(52917381673).jpg
+  - Changes: cropped to 16:9 and resized.
+
 - `images/detail-word-embedding.png` (1600×1494)
   - Original: Word embedding illustration.svg
   - Credit: Fschwarzentruber
@@ -34,9 +35,9 @@
   - License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0
   - Source: https://commons.wikimedia.org/wiki/File:Self-Attention_(Scaled_dot-product_Attention).png
   - Changes: recompressed.
-- `images/detail-server-room.jpg` (1600×1067)
-  - Original: Server Room (22397102849).jpg
-  - Credit: Carl Lender from Sunrise, USA
+- `images/detail-frontier-supercomputer.jpg` (1000×820)
+  - Original: Frontier Supercomputer (2).jpg — the Frontier supercomputer at Oak Ridge National Laboratory.
+  - Credit: OLCF at ORNL
   - License: Creative Commons Attribution 2.0 Generic (CC BY 2.0) — https://creativecommons.org/licenses/by/2.0
-  - Source: https://commons.wikimedia.org/wiki/File:Server_Room_(22397102849).jpg
+  - Source: https://commons.wikimedia.org/wiki/File:Frontier_Supercomputer_(2).jpg
   - Changes: resized and recompressed.
