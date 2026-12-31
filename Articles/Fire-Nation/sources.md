@@ -16,4 +16,4 @@
 - `images/detail-fire-nation-industry.svg` — Original illustration created for Polaris Blog, released under the Apache License 2.0. It is an artistic interpretation of the subject, not official, screenshot, or promotional material. No third-party artwork was copied.
 - `images/detail-sun-warriors.svg` — Original illustration created for Polaris Blog, released under the Apache License 2.0. It is an artistic interpretation of the subject, not official, screenshot, or promotional material. No third-party artwork was copied.
 
-Avatar: The Last Airbender, The Legend of Korra, and related names belong to Nickelodeon, Paramount, and their respective rights holders. This article is independent editorial writing; no affiliation or endorsement is claimed.
+Avatar: The Last Airbender, The Legend of Korra, and related names belong to Nickelodeon, Paramount, and their respective rights holders. This article is editorial writing; no affiliation or endorsement is claimed.
