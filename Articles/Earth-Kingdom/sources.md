@@ -18,6 +18,7 @@ All four images are copyrighted stills/key art. No license is claimed for any of
   - Source image: https://static.wikia.nocookie.net/avatar/images/6/6f/Ba_Sing_Se.png/revision/latest?cb=20210511175636&path-prefix=de
   - Source: Avatar Wiki (German edition), file "Ba Sing Se.png".
   - Changes: cropped to 16:9, resized to 1200px wide, and re-encoded as WebP.
+  - Hi-res upgrade: same 16:9 crop taken from the Avatar Wiki original (1436×1079) at 1436×806 (116,800 bytes); largest version found, no upscaling. Details upgraded: Omashu/Kyoshi to Avatar Wiki originals (~1436×1079), world map to unsuffixed avatar-news 1800×1012.
 - `images/detail-omashu.webp` — Omashu mountain city, still from Avatar: The Last Airbender.
   - Source image: https://static.wikia.nocookie.net/avatar/images/e/ec/Omashu.jpg/revision/latest?cb=20201024104139&path-prefix=de
   - Source: Avatar Wiki (German edition), file "Omashu.jpg".
@@ -27,7 +28,7 @@ All four images are copyrighted stills/key art. No license is claimed for any of
   - Source: Avatar Wiki (German edition), file "Oyajis Dorf.png".
   - Changes: resized to 1000px wide and re-encoded as WebP.
 - `images/detail-four-nations-world-map.webp` — Four Nations world map from the series opening, Earth Kingdom continent at its centre.
-  - Source image: https://avatar-news.com/img/atla/four-nations-world-map-1200.webp
+  - Source image: https://avatar-news.com/img/atla/four-nations-world-map.webp
   - Source page: https://avatar-news.com/projects/atla-animated/
   - Changes: resized to 1000px wide and re-encoded as WebP.
 
