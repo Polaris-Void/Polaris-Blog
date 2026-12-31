@@ -12,7 +12,7 @@ tags:
   - convolutional-networks
   - transformers
   - machine-learning
-cover: images/cover-mnist-embedding.jpg
+cover: images/cover-nvidia-h100-gpus.jpg
 order: 8
 reading_time_minutes: 10
 ---
@@ -21,9 +21,9 @@ reading_time_minutes: 10
 
 *شبکهٔ عصبی مغز مینیاتوری نیست؛ تابعی ریاضی و لایه‌لایه است که میلیون‌ها عدد تنظیم‌پذیرش، مثال به مثال، آن‌قدر میزان می‌شوند تا الگوها پدیدار شوند.*
 
-![شبکه‌های عصبی و یادگیری عمیق، به زبان روشن](images/cover-mnist-embedding.jpg)
+![شبکه‌های عصبی و یادگیری عمیق، به زبان روشن](images/cover-nvidia-h100-gpus.jpg)
 
-*جاسازی t-SNE مجموعه‌دادهٔ ارقام دست‌نویس MNIST: هر نقطه تصویر یک رقم است، با رنگ برچسبش، و ارقام شبیه به هم کنار هم خوشه می‌سازند. Kyle McDonald، مجوز CC BY 2.0، از Wikimedia Commons.*
+*پردازنده‌های گرافیکی NVIDIA H100، سخت‌افزار تخصصی‌ای که شبکه‌های عمیق در مقیاس بزرگ روی آن آموزش می‌بینند. 极客湾Geekerwan، مجوز CC BY 3.0، از Wikimedia Commons؛ برش و تغییر اندازه داده شده است.*
 
 > یادگیری عمیق نه از آن رو کار می‌کند که واحدی منفرد باهوش است، بلکه چون واحدهای سادهٔ بسیار، در لایه‌ها چیده و با هم آموزش داده‌شده، می‌توانند نمایش‌هایی شگفت‌انگیز غنی بسازند.
 
@@ -35,9 +35,9 @@ reading_time_minutes: 10
 
 تابع‌های فعال‌سازی همان چیزی‌اند که این ترکیب را قدرتمند می‌کند. اگر هر واحد فقط جمع و ضرب می‌کرد، توده‌ای از لایه‌ها از نظر ریاضی به لایه‌ای واحد فرومی‌پاشید، هر قدر هم عمیق بود. فعال‌سازی غیرخطی — در گذشته سیگموئید یا تانژانت هذلولوی و امروز بیشتر «واحد خطی یکسوشده» (ReLU) که مقادیر مثبت را عبور می‌دهد و منفی‌ها را صفر می‌کند — محاسبه را در هر لایه خم می‌کند. با واحد و لایهٔ کافی، چنین شبکه‌هایی می‌توانند دامنهٔ بسیار گسترده‌ای از تابع‌ها را تقریب بزنند. پرسش عملی هرگز این نیست که شبکه‌ای به‌اندازهٔ کافی بزرگ می‌تواند پاسخ را نمایش دهد یا نه؛ این است که آموزش می‌تواند از دادهٔ محدود، وزن‌های درست را پیدا کند یا نه.
 
-![نمودار واحد پرسپترون](images/detail-perceptron-unit.png)
+![نمودار واحد پرسپترون](images/detail-perceptron-diagram.png)
 
-*یک نورون مصنوعی منفرد: ورودی‌های x₀ تا xₙ وزن می‌گیرند، جمع می‌شوند (Σ) و از تابع فعال‌سازی (φ) می‌گذرند. MartinThoma، مجوز CC0، از Wikimedia Commons؛ از SVG رندر شده است.*
+*پرسپترون: ورودی‌ها وزن می‌گیرند، جمع می‌شوند و از تابع فعال‌سازی f می‌گذرند تا خروجی ساخته شود. Mat the w، مجوز CC BY-SA 3.0، از Wikimedia Commons؛ از SVG روی پس‌زمینهٔ سفید رندر و تغییر اندازه داده شده است.*
 
 ## لایه‌ها، عمق و نمایش
 
@@ -135,7 +135,7 @@ RNNهای ساده با وابستگی‌های دوربرد دست‌وپنجه
 - [Vaswani et al. 2017 — Attention Is All You Need](https://arxiv.org/abs/1706.03762)
 - [Kaplan et al. 2020 — Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361)
 - [LeCun et al. — The MNIST database of handwritten digits](https://yann.lecun.com/exdb/mnist/)
-- [Wikimedia Commons — t-SNE embedding of MNIST](https://commons.wikimedia.org/wiki/File:T-SNE_Embedding_of_MNIST.png)
+- [Wikimedia Commons — NVIDIA H100 GPUs](https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_011.png)
 - [Wikimedia Commons — Perceptron unit](https://commons.wikimedia.org/wiki/File:Perceptron-unit.svg)
 - [Wikimedia Commons — Typical CNN](https://commons.wikimedia.org/wiki/File:Typical_cnn.png)
 - [Wikimedia Commons — Recurrent neural network unfold](https://commons.wikimedia.org/wiki/File:Recurrent_neural_network_unfold.svg)

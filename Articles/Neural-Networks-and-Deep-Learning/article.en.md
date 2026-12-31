@@ -12,7 +12,7 @@ tags:
   - convolutional-networks
   - transformers
   - machine-learning
-cover: images/cover-mnist-embedding.jpg
+cover: images/cover-nvidia-h100-gpus.jpg
 order: 8
 reading_time_minutes: 10
 ---
@@ -21,9 +21,9 @@ reading_time_minutes: 10
 
 *A neural network is not a miniature brain; it is a layered mathematical function whose millions of adjustable numbers are tuned, example by example, until patterns emerge.*
 
-![Neural Networks and Deep Learning, Explained](images/cover-mnist-embedding.jpg)
+![Neural Networks and Deep Learning, Explained](images/cover-nvidia-h100-gpus.jpg)
 
-*A t-SNE embedding of the MNIST handwritten-digit dataset: each point is one digit image, coloured by its label, and similar digits cluster together. Kyle McDonald, CC BY 2.0, via Wikimedia Commons.*
+*NVIDIA H100 graphics processors, the specialised hardware on which deep networks are trained at scale. 极客湾Geekerwan, CC BY 3.0, via Wikimedia Commons; cropped and resized.*
 
 > Deep learning works not because a single unit is clever, but because many simple units, arranged in layers and trained together, can build surprisingly rich representations.
 
@@ -35,9 +35,9 @@ The idea has a long pedigree. In 1943 Warren McCulloch and Walter Pitts modelled
 
 Activation functions are what make that combination powerful. If every unit merely added and multiplied, a stack of layers would collapse mathematically into a single layer, no matter how deep. A nonlinear activation — historically a sigmoid or hyperbolic tangent, today most often the rectified linear unit, ReLU, which passes positive values and zeroes negative ones — bends the computation at each layer. With enough units and layers, such networks can approximate a very wide range of functions. The practical question is never whether a big enough network could represent the answer, but whether training can find the right weights from finite data.
 
-![Diagram of a perceptron unit](images/detail-perceptron-unit.png)
+![Diagram of a perceptron unit](images/detail-perceptron-diagram.png)
 
-*A single artificial neuron: inputs x₀…xₙ are weighted, summed (Σ), and passed through an activation function (φ). MartinThoma, CC0, via Wikimedia Commons; rendered from SVG.*
+*A perceptron: inputs are weighted, summed, and passed through an activation function f to produce the output. Mat the w, CC BY-SA 3.0, via Wikimedia Commons; rendered from SVG on a white background and resized.*
 
 ## Layers, depth, and representation
 
@@ -135,7 +135,7 @@ None of this makes deep learning a dead end; it makes it a technology to be engi
 - [Vaswani et al. 2017 — Attention Is All You Need](https://arxiv.org/abs/1706.03762)
 - [Kaplan et al. 2020 — Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361)
 - [LeCun et al. — The MNIST database of handwritten digits](https://yann.lecun.com/exdb/mnist/)
-- [Wikimedia Commons — t-SNE embedding of MNIST](https://commons.wikimedia.org/wiki/File:T-SNE_Embedding_of_MNIST.png)
+- [Wikimedia Commons — NVIDIA H100 GPUs](https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_011.png)
 - [Wikimedia Commons — Perceptron unit](https://commons.wikimedia.org/wiki/File:Perceptron-unit.svg)
 - [Wikimedia Commons — Typical CNN](https://commons.wikimedia.org/wiki/File:Typical_cnn.png)
 - [Wikimedia Commons — Recurrent neural network unfold](https://commons.wikimedia.org/wiki/File:Recurrent_neural_network_unfold.svg)

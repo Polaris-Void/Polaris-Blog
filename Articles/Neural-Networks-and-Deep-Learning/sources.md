@@ -13,33 +13,36 @@
 - LeCun, Cortes & Burges, The MNIST database of handwritten digits (cover dataset): https://yann.lecun.com/exdb/mnist/
 
 ## Images
-- `images/cover-mnist-embedding.jpg` (1417×1369)
-  - Original: T-SNE Embedding of MNIST.
-  - Credit: Kyle McDonald
-  - License: Creative Commons Attribution 2.0 Generic (CC BY 2.0) — https://creativecommons.org/licenses/by/2.0
-  - Source: https://commons.wikimedia.org/wiki/File:T-SNE_Embedding_of_MNIST.png
-  - Changes: none (downloaded as-is).
-- `images/detail-perceptron-unit.png` (1280×1155)
-  - Original: Perceptron-unit.svg — diagram of a single perceptron unit with inputs, summation, and activation.
-  - Credit: MartinThoma (Wikimedia Commons)
-  - License: CC0 1.0 Universal (public domain dedication) — https://creativecommons.org/publicdomain/zero/1.0
-  - Source: https://commons.wikimedia.org/wiki/File:Perceptron-unit.svg
-  - Changes: rendered from SVG to PNG at 1280px wide.
+- `images/cover-nvidia-h100-gpus.jpg` (1075×675)
+  - Original: NVIDIA H100 (极客湾Geekerwan) 011.png — NVIDIA H100 graphics processors.
+  - Credit: 极客湾Geekerwan
+  - License: Creative Commons Attribution 3.0 Unported (CC BY 3.0) — https://creativecommons.org/licenses/by/3.0
+  - Source: https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_011.png
+  - Changes: cropped and resized, converted to JPEG.
+
+- `images/detail-perceptron-diagram.png` (1000×708)
+  - Original: Perceptron.svg — diagram of a perceptron with weighted inputs, summation, and activation function.
+  - Credit: Mat the w (Wikimedia Commons)
+  - License: Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0) — https://creativecommons.org/licenses/by-sa/3.0
+  - Source: https://commons.wikimedia.org/wiki/File:Perceptron.svg
+  - Changes: rendered from SVG to PNG on a white background and resized. The rendered version is offered under the same CC BY-SA 3.0 license.
+
 - `images/detail-typical-cnn.png` (1040×320)
   - Original: Typical cnn.png — diagram of a typical convolutional neural network.
   - Credit: Aphex34 (Wikimedia Commons)
   - License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) — https://creativecommons.org/licenses/by-sa/4.0
   - Source: https://commons.wikimedia.org/wiki/File:Typical_cnn.png
   - Changes: none (downloaded as-is).
-- `images/detail-rnn-unfold.png` (1280×427)
+- `images/detail-rnn-unfold.png` (1000×334)
   - Original: Recurrent neural network unfold.svg — an RNN unfolded over time steps.
   - Credit: fdeloche (Wikimedia Commons)
   - License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) — https://creativecommons.org/licenses/by-sa/4.0
   - Source: https://commons.wikimedia.org/wiki/File:Recurrent_neural_network_unfold.svg
-  - Changes: rendered from SVG to PNG at 1280px wide. The rendered version is offered under the same CC BY-SA 4.0 license.
-- `images/detail-transformer-architecture.png` (1426×1500)
+  - Changes: rendered from SVG to PNG on a white background and resized. The rendered version is offered under the same CC BY-SA 4.0 license.
+
+- `images/detail-transformer-architecture.png` (1000×1052)
   - Original: Transformer, full architecture.png — encoder–decoder transformer diagram.
   - Credit: dvgodoy (Wikimedia Commons)
   - License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0
   - Source: https://commons.wikimedia.org/wiki/File:Transformer,_full_architecture.png
-  - Changes: none (downloaded as-is).
+  - Changes: flattened onto a white background and resized.
