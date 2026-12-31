@@ -24,12 +24,13 @@
   - License: Public domain
   - Source: https://commons.wikimedia.org/wiki/File:Alan_Turing_(1912-1954)_in_1936_at_Princeton_University.jpg
   - Changes: none (downloaded as-is).
-- `images/detail-dartmouth-proposal-1955.jpg` (960×1242)
+- `images/detail-dartmouth-proposal-1955.jpg` (900×1019)
   - Original: First page of "A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence", by John McCarthy et al, 1955.
   - Credit: John McCarthy et al.
   - License: Public domain
   - Source: https://commons.wikimedia.org/wiki/File:A_Proposal_for_the_Dartmouth_Summer_Research_Project_on_Artificial_Intelligence,_by_John_McCarthy_et_al,_1955.pdf
-  - Changes: first page rendered from the PDF to JPEG at 960px wide.
+  - Changes: first page rendered from the PDF to JPEG and cropped to the title and authors.
+
 - `images/detail-mark-i-perceptron.png` (1166×945)
   - Original: Mark I Perceptron, Figure 2 of operator's manual.
   - Credit: John C. Hay and Albert E. Murray

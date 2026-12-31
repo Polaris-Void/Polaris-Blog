@@ -50,7 +50,7 @@ A different path appeared alongside symbolic reasoning. In 1957 Frank Rosenblatt
 
 ![First page of the Dartmouth workshop proposal, 1955](images/detail-dartmouth-proposal-1955.jpg)
 
-*First page of the 1955 proposal for the Dartmouth Summer Research Project on Artificial Intelligence, which gave the field its name. John McCarthy et al., public domain, via Wikimedia Commons; rendered from PDF.*
+*First page of the 1955 proposal for the Dartmouth Summer Research Project on Artificial Intelligence, which gave the field its name. John McCarthy et al., public domain, via Wikimedia Commons; rendered from PDF and cropped.*
 
 ## Symbolic AI meets the real world
 
