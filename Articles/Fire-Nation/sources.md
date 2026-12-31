@@ -18,6 +18,7 @@ All four images are copyrighted stills from Avatar: The Last Airbender. No licen
   - Source image: https://static.wikia.nocookie.net/avatar/images/b/b3/Feuernation_Palast.png/revision/latest?cb=20211008140140&path-prefix=de
   - Source: Avatar Wiki (German edition), file "Feuernation Palast.png".
   - Changes: cropped to 16:9, resized to 1200px wide, and re-encoded as WebP.
+  - Hi-res upgrade: same 16:9 crop taken from the Avatar Wiki original (1436×1079) at 1436×806 (71,076 bytes); largest version found, no upscaling. All three details upgraded to Avatar Wiki originals (factory = top 1435×1076 crop of the tall source, same framing).
 - `images/detail-fire-nation-metal-factory.webp` — Fire Nation metal factory with smoking chimneys.
   - Source image: https://static.wikia.nocookie.net/avatar/images/5/53/Metall-Fabrik.png/revision/latest?cb=20201122120624&path-prefix=de
   - Source: Avatar Wiki (German edition), file "Metall-Fabrik.png".
