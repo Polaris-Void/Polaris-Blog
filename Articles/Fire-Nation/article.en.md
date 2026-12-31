@@ -11,7 +11,7 @@ tags:
   - zuko
   - fire-lord
   - sozin
-cover: images/cover-fire-nation-capital.svg
+cover: images/cover-fire-nation-royal-palace.webp
 order: 19
 reading_time_minutes: 10
 ---
@@ -22,9 +22,9 @@ reading_time_minutes: 10
 
 > **Spoiler warning:** This article discusses the complete story of Avatar: The Last Airbender (2005–2008), its sequel comics, and the Fire Nation's later history in The Legend of Korra, including both endings.
 
-![A red-roofed capital city inside a volcanic caldera, with harbor and warships below](images/cover-fire-nation-capital.svg)
+![The Fire Nation Royal Palace in the capital](images/cover-fire-nation-royal-palace.webp)
 
-*The Fire Nation capital imagined inside its volcanic caldera, above the harbor city. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*The Fire Nation Royal Palace, seat of the Fire Lord in the capital. Still from Avatar: The Last Airbender © Nickelodeon / Paramount / Avatar Studios; no license is claimed and the image is used for editorial identification only.*
 
 > The Fire Nation's tragedy is not that it loved fire, but that it taught itself fire was only for burning other people's homes.
 
@@ -56,9 +56,9 @@ It is worth stating plainly what this ideology required in practice. It required
 
 No nation in Aang's world industrializes like the Fire Nation. Its shipyards launch steel warships powered by coal-fired steam engines, while the Water Tribes still sail in wooden boats and the Earth Kingdom relies on animals and earthbending. Its armies field tanks, armored vehicles that can climb walls and right themselves when overturned, catapults, and eventually a fleet of airships developed from the Mechanist's designs. Factories turn out uniforms, weapons, and machinery at a scale no rival can match.
 
-![Smokestacks, steel warships, and firebenders stoking furnaces in a factory harbor](images/detail-fire-nation-industry.svg)
+![A Fire Nation metal factory with smoking chimneys](images/detail-fire-nation-metal-factory.webp)
 
-*Steam, steel, and firebending joined in one war economy. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*A Fire Nation metal factory, its chimneys smoking over the works — steam, steel, and firebending joined in one war economy. Still from Avatar: The Last Airbender © Nickelodeon / Paramount / Avatar Studios; no license is claimed and the image is used for editorial identification only.*
 
 the same industry poisons its own people. The factory at Jang Hui dumps waste into the river until the fish die and the villagers sicken, while the army takes the metal and leaves the cost behind. Coal mines, prison rigs, and military camps run on forced or desperate labor.
 
@@ -76,9 +76,9 @@ Responsibility, then, is shared but not equal. Sozin, Azulon, and Ozai designed 
 
 Fire Nation culture runs on honor, discipline, and public reputation. The Agni Kai, a formal firebending duel, settles questions of honor between firebenders, and refusing one can mark a person as a coward. Food is famously spicy, festivals fill the streets with lanterns and fireworks, and the theatre thrives, even if the Ember Island Players' version of the Avatar's story is more enthusiastic than accurate.
 
-![A beach house and theatre stage on a resort island at dusk, lanterns lit](images/detail-ember-island.svg)
+![Ember Island beach with holiday houses above the bay](images/detail-ember-island-beach.webp)
 
-*Ember Island at dusk: holidays, theatre, and the private lives behind public honor. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Ember Island’s beach and holiday houses: holidays, theatre, and the private lives behind public honor. Still from Avatar: The Last Airbender © Nickelodeon / Paramount / Avatar Studios; no license is claimed and the image is used for editorial identification only.*
 
 School is where the state reaches into childhood. In the Fire Nation school Aang attends under a false name, students recite loyalty to the Fire Lord, learn a rewritten history in which the Air Nomads had an army and the war is a gift to the world, and are discouraged from dancing, questioning, or standing out.
 
@@ -88,9 +88,9 @@ Ember Island shows the private counterweight to public honor. In a beach house f
 
 Long before the Fire Lords, the Sun Warriors practiced the original firebending, learned from dragons, the first firebenders. Their hidden city, with its stepped pyramids and eternal flame, preserves a philosophy the empire tried to erase: fire is life and energy, not only destruction. The Sun Warriors test visitors rather than trusting them, keep the last two dragons, Ran and Shaw, in secret, and judge Zuko and Aang by whether they can carry a flame without letting it die or letting it consume them.
 
-![Ancient stepped pyramids and two dragons circling above an eternal flame](images/detail-sun-warriors.svg)
+![Ran and Shaw, the last dragons, circling the Sun Warriors’ eternal flame](images/detail-sun-warriors-dragons.webp)
 
-*The Sun Warriors' city and the last dragons, keepers of the first firebending. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Ran and Shaw, the last dragons, circle the eternal flame of the Sun Warriors, keepers of the first firebending. Still from Avatar: The Last Airbender © Nickelodeon / Paramount / Avatar Studios; no license is claimed and the image is used for editorial identification only.*
 
 The empire's relationship with dragons tells the same story in reverse. Dragon hunting became a rite of glory for Fire Nation royalty, and Sozin himself began the tradition that nearly exterminated them. Iroh, who claimed to have killed the last dragon, had in fact lied to protect Ran and Shaw.
 
