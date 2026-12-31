@@ -10,12 +10,13 @@
 - NIST, Artificial Intelligence Risk Management Framework: Generative AI Profile: https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence
 
 ## Images
-- `images/cover-chatgpt-smartphone.jpg` (1200×675)
+- `images/cover-chatgpt-smartphone.jpg` (1920×1080)
   - Original: Smartphone with ChatGPT app (52917381673).jpg
   - Credit: Jernej Furman from Slovenia
   - License: Creative Commons Attribution 2.0 Generic (CC BY 2.0) — https://creativecommons.org/licenses/by/2.0
   - Source: https://commons.wikimedia.org/wiki/File:Smartphone_with_ChatGPT_app_(52917381673).jpg
   - Changes: cropped to 16:9 and resized.
+  - Hi-res upgrade: main 1920×1080 (218,308 bytes) plus `images/cover-chatgpt-smartphone@2x.jpg` 2560×1440 (506,858 bytes) for lightbox, same 16:9 crop from the Wikimedia original (5190×3228); no upscaling.
 
 - `images/detail-word-embedding.png` (1600×1494)
   - Original: Word embedding illustration.svg
