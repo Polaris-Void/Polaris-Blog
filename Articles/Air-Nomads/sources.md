@@ -23,6 +23,7 @@ All four images are copyrighted promotional artwork or stills from Avatar: The L
   - Source page: https://www.polygon.com/avatar-aang-last-airbender-review
   - Rights: Copyrighted promotional artwork / still. The work and artwork belong to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders. No license is claimed; editorial identification use only.
   - Changes: resized/converted to WebP for the web (1200x602, 69,002 bytes); no other alteration to the artwork.
+  - Hi-res upgrade: 1598×802 (153,444 bytes), centre crop of the same Polygon/Paramount+ still at its published 1920×802 size; no upscaling. Detail images also upgraded from their same sources (western temple 1200×600, Appa 1800×1013, Aang/Gyatso 1400×700).
 - `images/detail-western-air-temple.webp`
   - Original: Still of the Western Air Temple hanging beneath a cliff, published by Screen Rant
   - Source image: https://static0.srcdn.com/wordpress/wp-content/uploads/2021/04/Avatar-The-Last-Airbender-----Western-Air-Temple.jpg?q=50&fit=crop&w=1400&dpr=1.5
@@ -31,7 +32,7 @@ All four images are copyrighted promotional artwork or stills from Avatar: The L
   - Changes: resized/converted to WebP for the web (1000x500, 38,382 bytes); no other alteration to the artwork.
 - `images/detail-appa-sky-bison.webp`
   - Original: First-look film still of Appa carrying Team Avatar over snowy mountain peaks and clouds, credited to Paramount+ / Avatar Studios on the source page
-  - Source image: https://avatar-news.com/img/movie/aang-movie-appa-flying-mountains-1200.webp
+  - Source image: https://avatar-news.com/img/movie/aang-movie-appa-flying-mountains.webp
   - Source page: https://avatar-news.com/projects/avatar-aang-film/
   - Rights: Copyrighted promotional artwork / still. The work and artwork belong to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders. No license is claimed; editorial identification use only.
   - Changes: resized/converted to WebP for the web (1000x562, 24,612 bytes); no other alteration to the artwork.
