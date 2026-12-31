@@ -11,7 +11,7 @@ tags:
   - toph
   - ba-sing-se
   - azula
-cover: images/cover-ba-sing-se-walls.svg
+cover: images/cover-ba-sing-se-walls.webp
 order: 13
 reading_time_minutes: 10
 ---
@@ -22,9 +22,9 @@ reading_time_minutes: 10
 
 > **Spoiler warning:** This article discusses the complete second season of Avatar: The Last Airbender, Book Two: Earth (2006), including its ending and the fall of Ba Sing Se.
 
-![Illustrated concentric walls of Ba Sing Se under a pale sky](images/cover-ba-sing-se-walls.svg)
+![Aerial view of Ba Sing Se, its rings, monorail lines and distant Outer Wall](images/cover-ba-sing-se-walls.webp)
 
-*The great walls of Ba Sing Se, imagined as concentric rings of stone. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Ba Sing Se from above: ring within ring of walls and rooftops, monorail lines crossing the city, and the Outer Wall on the horizon. Still/key art from *Avatar: The Last Airbender*. Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only.*
 
 > Earth does not move for you; Book Two asks whether you can learn to stand where you are and still tell the truth.
 
@@ -56,9 +56,9 @@ In parallel, Iroh teaches Zuko a different discipline. Azula's lightning is the 
 
 "The Library" sends the group into the Si Wong Desert to find Wan Shi Tong's spirit library, a buried archive guarded by a vast owl who collects knowledge and distrusts humans who use it for war. Sokka, the group's planner, searches for a weakness in the Fire Nation and finds it: a solar eclipse, later called the Day of Black Sun, during which firebenders lose their power. Knowledge, however, has a price. Wan Shi Tong discovers their intent, sinks the library, and the group escapes only by abandoning the very place that helped them.
 
-![Illustrated buried desert library beneath dunes](images/detail-desert-library.svg)
+![Team Avatar and Professor Zei before the buried tower of Wan Shi Tong's library in the Si Wong Desert](images/detail-wan-shi-tong-library-tower.webp)
 
-*A buried library tower rising from desert dunes, an imagined echo of Wan Shi Tong's archive. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Team Avatar and Professor Zei before the single tower of Wan Shi Tong's buried library rising from the Si Wong Desert. Still/key art from *Avatar: The Last Airbender*. Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only.*
 
 Outside, sandbenders have stolen Appa, Aang's sky bison and oldest friend. "The Desert" is among the season's hardest episodes. Aang's grief curdles into rage; he accuses Toph, who could not save Appa while holding up the sinking library, and flies off alone. Katara becomes the group's center, rationing water, hope, and direction while Sokka, affected by cactus juice, provides bleak comedy. Iroh and Zuko seek help from the Order of the White Lotus. Aang is a child whose family keeps being taken, and his anger frightens even him.
 
@@ -72,9 +72,9 @@ To warn the Earth King about the eclipse and to search for Appa, the group heads
 
 The search for Appa leads beneath Lake Laogai, where the Dai Li brainwash dissenters and where Jet, the former freedom fighter, has been conditioned to forget and obey. In "Lake Laogai," Jet breaks free enough to help, confronts Long Feng, and is fatally wounded. His death is implied, later confirmed: state violence has consequences that cannot be reset. Zuko, infiltrating the facility as the Blue Spirit, finds Appa and, after Iroh confronts him about the life he wants, frees the bison instead of using him as bait.
 
-![Illustrated dark lake with a hidden stone entrance](images/detail-lake-laogai.svg)
+![Lake Laogai seen from above, calm water hiding the Dai Li base beneath it](images/detail-lake-laogai.webp)
 
-*A still, dark lake hiding a stone doorway below its surface, imagining Lake Laogai. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Lake Laogai from above: calm water in the Agrarian Zone, hiding the Dai Li's secret prison and brainwashing base beneath its surface. Still/key art from *Avatar: The Last Airbender*. Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only.*
 
 "The Earth King" finally brings the children before King Kuei, a sheltered ruler who did not know a war was being fought beyond his walls. They prove the conspiracy with the drill's remains, Long Feng is arrested, and the eclipse invasion can be planned with Earth Kingdom forces. Zuko falls ill after freeing Appa, a fever Iroh reads as an inner metamorphosis. For a moment, every thread bends toward repair.
 
@@ -84,9 +84,9 @@ The search for Appa leads beneath Lake Laogai, where the Dai Li brainwash dissen
 
 In "The Crossroads of Destiny," Azula, disguised as a Kyoshi Warrior, has infiltrated the palace and turned the Dai Li to her side by offering them the power Long Feng can no longer guarantee. Beneath the city, in crystal catacombs, Katara offers to heal Zuko's scar with spirit water from the North Pole, and Zuko seems close to choosing a new life. Then Azula offers him the old one: honor, home, his father's approval. Zuko chooses Azula. Iroh is captured helping the children escape. Aang, trying to enter the Avatar State to save Katara, is struck in the back by Azula's lightning and falls. Katara catches him, escapes with Iroh's sacrifice, and revives Aang with the spirit water, but Ba Sing Se falls to the Fire Nation without a siege. The impregnable city is taken by propaganda, infiltration, and a prince's unresolved hunger to be loved by the wrong person.
 
-![Illustrated walled city at dusk with a falling banner](images/detail-fall-of-ba-sing-se.svg)
+![Aang struck by Azula's lightning while rising in the Avatar State](images/detail-azula-lightning-strikes-aang.webp)
 
-*A walled city at dusk as a banner falls, imagining the quiet capture of Ba Sing Se. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Aang struck by Azula's lightning as he rises in the Avatar State in "The Crossroads of Destiny": the blow that fells the Avatar and delivers Ba Sing Se to the Fire Nation. Still/key art from *Avatar: The Last Airbender*. Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only.*
 
 That ending is why Book Two endures. Earth in this season means endurance, but also stubbornness, burial, and walls that protect lies. Toph teaches Aang to stand his ground; Ba Sing Se shows what happens when standing still becomes refusing to see. Loss runs through every arc: Appa taken and returned, Jet killed, Iroh imprisoned, Zuko choosing wrongly, Aang nearly dying and losing access to the Avatar State. Yet it builds the invasion plan and friendships the finale will need. Sometimes the ground is taken from under you, and the next book must begin in enemy colors.
 
