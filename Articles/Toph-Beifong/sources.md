@@ -1,0 +1,22 @@
+# Sources — Toph Beifong: The Greatest Earthbender
+
+## Article sources
+
+- Paramount+ — Avatar: The Last Airbender character guide and cast: https://www.paramountplus.com/sneak-peak/avatar-the-last-airbender-character-guide-cast
+- Polygon — The story behind Avatar's bending designs: https://www.polygon.com/24073790/avatar-last-airbender-atla-bending-fight-choreography-reference-photography-martial-artist-sifu-kisu
+- Dark Horse Comics — Avatar publishing line: https://www.darkhorse.com/newsfeed/dark-horse-comics-introduction/
+- Kansas State University — content analysis of disability representation in Avatar: https://krex.k-state.edu/server/api/core/bitstreams/12a56911-43fb-4ffa-b65b-add4f2c8dc17/content
+- Wikipedia — Toph Beifong: https://en.wikipedia.org/wiki/Toph_Beifong
+- Avatar Wiki — Toph Beifong (secondary cross-check only): https://avatar.fandom.com/wiki/Toph_Beifong
+
+The article text is original editorial writing. No source text was copied.
+
+## Images
+
+- `images/cover-toph-metal-armour.webp` (1800×1013, 48364 bytes) — Adult Toph metalbending in armour formed from bent metal, still from Avatar Aang: The Last Airbender, via Avatar News, via Avatar News catalog. Source: https://avatar-news.com/img/movie/aang-movie-toph-metal-mask-fight.webp — Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only. Changes: converted/recompressed to WebP at native resolution (quality 88); no upscaling, no cropping.
+- `images/detail-toph-blind-bandit-belt.webp` (1430×1079, 90712 bytes) — Episode still, The Blind Bandit: Toph holding up the Earth Rumble championship belt, via Avatar Wiki (German edition HD still). Source: https://static.wikia.nocookie.net/avatar/images/1/1e/Toph_hebt_den_Siegerg%C3%BCrtel_des_Erddonnerturniers.jpg/revision/latest?cb=20201117173628&path-prefix=de — Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only. Changes: converted/recompressed to WebP at native resolution (quality 88); no upscaling, no cropping.
+- `images/detail-toph-seismic-sense.webp` (1436×1079, 47918 bytes) — Episode still: Toph sensing opponents through seismic sense, via Avatar Wiki (German edition HD still). Source: https://static.wikia.nocookie.net/avatar/images/0/06/Toph_sp%C3%BCrt_Gegner.png/revision/latest?cb=20210315090053&path-prefix=de — Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only. Changes: converted/recompressed to WebP at native resolution (quality 88); no upscaling, no cropping.
+- `images/detail-toph-metalbending.webp` (1437×1079, 64322 bytes) — Episode still, The Guru: Toph’s hand denting metal as she discovers metalbending, via Avatar Wiki (German edition HD still). Source: https://static.wikia.nocookie.net/avatar/images/d/d4/Toph_metallb%C3%A4ndigt.png/revision/latest?cb=20210801091707&path-prefix=de — Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only. Changes: converted/recompressed to WebP at native resolution (quality 88); no upscaling, no cropping.
+- `images/detail-elderly-toph-korra.webp` (1920×1080, 97346 bytes) — Still from The Legend of Korra: elderly Toph confronting Kuvira’s forces, via Avatar Wiki (German edition HD still). Source: https://static.wikia.nocookie.net/avatar/images/1/13/Toph_spricht_mit_Kuvira.jpg/revision/latest?cb=20230418200602&path-prefix=de — Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only. Changes: converted/recompressed to WebP at native resolution (quality 88); no upscaling, no cropping.
+
+Avatar: The Last Airbender, The Legend of Korra, Avatar Aang: The Last Airbender and related names belong to Nickelodeon, Paramount, Avatar Studios and their respective rights holders. This article is editorial writing and claims no affiliation or license. Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only.
