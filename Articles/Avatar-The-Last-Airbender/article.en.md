@@ -11,7 +11,7 @@ tags:
   - nickelodeon
   - aang
   - four-nations
-cover: images/cover-four-elements-journey.svg
+cover: images/cover-team-avatar-key-art.webp
 order: 11
 reading_time_minutes: 10
 ---
@@ -22,9 +22,9 @@ reading_time_minutes: 10
 
 > **Spoiler warning:** This article discusses the complete series, including the endings of all three Books and the fate of its main characters.
 
-![Four elemental landscapes joined in one journey](images/cover-four-elements-journey.svg)
+![Team Avatar — Zuko, Sokka, Aang, Katara and Toph — in bending stances on a rocky ridge](images/cover-team-avatar-key-art.webp)
 
-*Four elemental landscapes — ice and ocean, green earth, volcanic fire, and open sky — joined as one journey. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Official Team Avatar key art: Zuko, Sokka, Aang, Katara and Toph side by side in bending stances on a rocky ridge, the four elements carried by one travelling family. Still/key art from *Avatar: The Last Airbender*. Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only.*
 
 > The series endures because it treats balance not as stillness, but as a relationship that must be repaired again and again.
 
@@ -38,9 +38,9 @@ The returning Avatar is Aang, a 12-year-old Air Nomad monk who spent 100 years s
 
 The series names its seasons Books, and the naming is more than decoration. Book One: Water (2005, 20 episodes) sends Aang north to find a waterbending master and ends with the Siege of the North. Book Two: Earth (2006, 20 episodes) turns the journey toward the Earth Kingdom, its capital Ba Sing Se, and a conspiracy that shows how even the side resisting the Fire Nation can rot from within. Book Three: Fire (2007–2008, 21 episodes) brings the group into the Fire Nation itself, where the supposed enemy becomes a society of schoolchildren, festivals, propaganda, and ordinary families, before the four-part finale, "Sozin's Comet."
 
-![Three panels for Water, Earth, and Fire](images/detail-three-books.svg)
+![Key art panels for Book One: Water, Book Two: Earth and Book Three: Fire](images/detail-three-books-key-art.webp)
 
-*Three panels for the three Books: Water, Earth, and Fire, each with its own landscape and palette. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Three panels cropped from the official key art for Book One: Water, Book Two: Earth and Book Three: Fire, with Aang at the centre of each season's palette. Still/key art from *Avatar: The Last Airbender*. Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only.*
 
 Each Book changes the question the story asks. Water asks whether the Avatar has really returned and what his return costs the people who shelter him. Earth asks what happens when the heroes reach the great stronghold and discover that safety can be a prison and truth can be banned by decree. Fire asks whether the enemy nation can be understood from inside, and whether its exiled prince can choose a different inheritance. The elements are therefore also stages of maturity: adaptation, endurance, and finally the disciplined use of the most dangerous power of all.
 
@@ -48,9 +48,9 @@ Each Book changes the question the story asks. Water asks whether the Avatar has
 
 Within that arc, individual episodes do several jobs at once. A typical chapter advances the journey, teaches or tests a bending idea, deepens one relationship, and closes with a joke, a wound, or a quiet image that lingers. Comedy is not filler between battles: Sokka's sarcasm, Aang's playfulness, and Toph's bluntness are how the characters survive being children in a war. When the tone turns — a temple of bones, a stolen sky bison, a city where there is no war — the laughter that came before makes the silence heavier.
 
-![A schematic map of the world with a journey route](images/detail-world-journey-map.svg)
+![Map of the World of Avatar showing the Fire Nation, Earth Kingdom, Water Tribes and Air Temples](images/detail-world-map.webp)
 
-*A schematic map of the four nations with a dotted journey route from the South Pole to the Fire Nation. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*The map of the World of Avatar in the series' own style, with the four nation emblems in the corners: the geography every episode travels across. Still/key art from *Avatar: The Last Airbender*. Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only.*
 
 The writing also trusts young viewers with moral complexity. Episodes such as "Jet," "The Storm," "Zuko Alone," "The Tales of Ba Sing Se," and "The Puppetmaster" present people whose pain explains their actions without excusing them. Antagonists are given childhoods, loyalties, and moments of tenderness; heroes are allowed to lie, steal, lose their tempers, and be wrong in ways that have consequences. Even the much-debated energybending of the finale grows from a question the series asks from the beginning: if the Avatar's duty is balance, what does victory over a person actually require?
 
@@ -76,9 +76,9 @@ Four themes hold the series together. The first is war seen from the height of a
 
 The second is grief. Aang mourns a whole people, Katara carries her mother's death, Sokka hides insecurity under jokes, and Zuko and Iroh carry different losses from the same family. The series allows mourning to coexist with play: these children laugh not because nothing is wrong, but because they are still alive.
 
-![The Avatar cycle of air, water, earth, and fire](images/detail-avatar-cycle.svg)
+![Aang in the Avatar State before a line of past Avatars, with Kyoshi and Roku nearest him](images/detail-avatar-cycle-past-avatars.webp)
 
-*The Avatar cycle turning through air, water, earth, and fire, the order in which each Avatar is born. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Aang in the Avatar State before the line of his past lives, with Avatar Kyoshi and Avatar Roku nearest him: the cycle made visible. Still/key art from *Avatar: The Last Airbender*. Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only.*
 
 The third is balance, the series' central idea: the four nations remain distinct, and the Avatar keeps any one of them, or any one emotion, from consuming the rest. The fourth is redemption, clearest in Zuko's road from hunter to ally, but extended in smaller ways to soldiers, rivals, and nations. Redemption requires truth, restitution, and time, and some characters refuse it.
 
