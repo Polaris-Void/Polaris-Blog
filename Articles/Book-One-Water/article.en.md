@@ -11,7 +11,7 @@ tags:
   - katara
   - sokka
   - northern-water-tribe
-cover: images/cover-iceberg-awakening.svg
+cover: images/cover-aang-in-iceberg.webp
 order: 12
 reading_time_minutes: 10
 ---
@@ -22,9 +22,9 @@ reading_time_minutes: 10
 
 > **Spoiler warning:** This article discusses the complete first season of Avatar: The Last Airbender, including its finale, in full detail.
 
-![A glowing iceberg cracking open at the South Pole](images/cover-iceberg-awakening.svg)
+![Aang meditating inside the glowing iceberg, his arrow tattoos lit](images/cover-aang-in-iceberg.webp)
 
-*A glowing iceberg cracking open under a polar sky, the moment the Avatar returns to the world. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Aang sealed in meditation inside the glowing iceberg in "The Boy in the Iceberg", the moment the Avatar returns to the world. Still/key art from *Avatar: The Last Airbender*. Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only.*
 
 > Water is the element of change, and the first season is about a world that must learn to change before it can be saved.
 
@@ -36,9 +36,9 @@ The opening is set in the Southern Water Tribe, reduced to a small village of wo
 
 The first two episodes establish the season's engine. A flare from a wrecked Fire Nation ship draws Prince Zuko, the exiled heir hunting the Avatar to restore his honour, to the village. Aang surrenders himself to protect it, escapes with Katara and Sokka's help, and enters the Avatar State for the first time on screen. The children leave the South Pole on Appa, the last sky bison, with a goal, a pursuer, and a question the season will answer slowly: what happened to the world, and to Aang, during the missing century?
 
-![A small Southern Water Tribe village on the ice](images/detail-southern-water-tribe.svg)
+![The small Southern Water Tribe village of tents and an ice wall on the polar shore](images/detail-southern-water-tribe-village.webp)
 
-*A small Southern Water Tribe village of tents and ice walls beneath the southern lights. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*The Southern Water Tribe's small village of tents, an igloo and a low ice wall on the polar shore, all that remains of a once-great tribe. Still/key art from *Avatar: The Last Airbender*. Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only.*
 
 ## Learning what the world became
 
@@ -68,9 +68,9 @@ Fire enters as danger in "The Deserter," where Jeong Jeong, a Fire Nation admira
 
 At last the group reaches the Northern Water Tribe, and the contrast with the South is the point. The North is a great ice city of canals, walls, and ceremony, unconquered and proud, where Master Pakku teaches waterbending to boys and healing to girls, and refuses Katara as a student. Katara challenges him, fights him with everything she has taught herself, and loses the duel but wins the argument when Pakku recognises her necklace — the one he carved for her grandmother Kanna, who left the North rather than accept its rules. Tradition, the episode shows, is not the same as wisdom, and the people who left carried its future with them.
 
-![The Northern Water Tribe ice city and its canals](images/detail-northern-water-tribe.svg)
+![The Northern Water Tribe capital Agna Qel'a behind its great ice wall](images/detail-northern-water-tribe-capital.webp)
 
-*The Northern Water Tribe's ice city of canals, bridges, and walls beneath a northern sky. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Agna Qel'a, the Northern Water Tribe capital, rising in tiers behind its great ice wall: the unconquered city at the end of the journey north. Still/key art from *Avatar: The Last Airbender*. Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only.*
 
 Meanwhile Sokka falls for Princess Yue, bound by duty and an arranged marriage, and Zuko infiltrates the city alone. Every thread — love, honour, tradition, ambition — is drawn into one place, under one moon.
 
@@ -82,9 +82,9 @@ Zhao knows it too. His plan is not merely to conquer the North but to kill the M
 
 Aang's answer is the season's most famous image. Merging with the Ocean Spirit in the Avatar State, he becomes a towering watery figure — fans call it Koizilla — drives the fleet from the city, and then stops, releasing the power when the moon returns. Zhao, defeated by Zuko, refuses Iroh's offered hand and is taken by the Ocean Spirit. The season ends with Pakku sailing south, Katara recognised as a master, and the comet still coming.
 
-![The moon and ocean spirits circling in balance](images/detail-moon-and-ocean.svg)
+![Tui and La, the Moon and Ocean spirits as white and black koi circling each other](images/detail-tui-and-la-moon-ocean-spirits.webp)
 
-*Two koi-like spirits, moon and ocean, circling each other in a still oasis pool. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Tui and La, the Moon and Ocean spirits as white and black koi, circling each other in the Spirit Oasis: push and pull, in eternal balance. Still/key art from *Avatar: The Last Airbender*. Copyrighted material of Nickelodeon/Paramount/Avatar Studios and their respective rights holders; no license is claimed, and it is used here for editorial identification only.*
 
 ## What Water means
 
