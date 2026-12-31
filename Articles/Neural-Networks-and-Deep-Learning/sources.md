@@ -13,12 +13,13 @@
 - LeCun, Cortes & Burges, The MNIST database of handwritten digits (cover dataset): https://yann.lecun.com/exdb/mnist/
 
 ## Images
-- `images/cover-nvidia-h100-gpus.jpg` (1075×675)
+- `images/cover-nvidia-h100-gpus.jpg` (2560×1607)
   - Original: NVIDIA H100 (极客湾Geekerwan) 011.png — NVIDIA H100 graphics processors.
   - Credit: 极客湾Geekerwan
   - License: Creative Commons Attribution 3.0 Unported (CC BY 3.0) — https://creativecommons.org/licenses/by/3.0
   - Source: https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_011.png
   - Changes: cropped and resized, converted to JPEG.
+  - Hi-res upgrade: 2560×1607 (170,010 bytes), same crop from the Wikimedia original (3840×2160); no upscaling.
 
 - `images/detail-perceptron-diagram.png` (1000×708)
   - Original: Perceptron.svg — diagram of a perceptron with weighted inputs, summation, and activation function.
