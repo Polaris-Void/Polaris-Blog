@@ -11,7 +11,7 @@ tags:
   - worldbuilding
   - united-republic
   - balance
-cover: images/cover-four-nations-map.svg
+cover: images/cover-four-nations-world-map.webp
 order: 15
 reading_time_minutes: 10
 ---
@@ -22,9 +22,9 @@ reading_time_minutes: 10
 
 > **Spoiler warning:** This article discusses the complete story of Avatar: The Last Airbender (2005–2008) and The Legend of Korra, including both endings and the fate of the nations.
 
-![A stylised map of a world divided into four elemental nations around a great continent](images/cover-four-nations-map.svg)
+![Map of the world of Avatar with the four nations' emblems](images/cover-four-nations-world-map.webp)
 
-*A stylised map of the four nations: polar water, a vast earth continent, a volcanic fire archipelago, and air temples at the edges of the world. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*The world map from Avatar: The Last Airbender: the Fire Nation archipelago in the west, the great Earth Kingdom continent, the Water Tribes at the poles, and the Air Temples at the corners, with the four nations' emblems. Copyrighted material belonging to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders; no license is claimed. Used for editorial identification only.*
 
 > Balance in this world never means sameness; it means four different peoples remaining different without destroying one another.
 
@@ -46,9 +46,9 @@ Each nation's element expresses a temperament. Water is the element of change: w
 
 Fire is the element of power and drive: firebenders generate their element from breath and inner energy. The Fire Nation is an absolute monarchy under the Fire Lord, organised and intensely nationalist under Sozin, Azulon, and Ozai; its virtues of discipline, ambition, and technological brilliance curdle into the belief that its greatness entitles it to rule others. Air, by contrast, is the element of freedom: the Air Nomads had no king or capital, only councils of elders at each temple, and built their lives around detachment, vegetarianism, meditation, and reverence for all life. Their weakness mirrored their strength: a people who owned little, fortified nothing, and refused violence could be destroyed by an enemy who respected none of those values.
 
-![Four elemental symbols arranged in a circle around a point of balance](images/detail-nations-in-balance.svg)
+![Adult Katara beneath banners of the four elements in Avatar Aang: The Last Airbender](images/detail-four-elements-banners.webp)
 
-*Four elements in balance: water, earth, fire, and air, each distinct, none complete alone. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Adult Katara stands beneath banners of the four elements — fire, air, water, and earth — in a still from the film Avatar Aang: The Last Airbender. Copyrighted material belonging to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders; no license is claimed. Used for editorial identification only.*
 
 ## Balance and the Avatar's role
 
@@ -62,9 +62,9 @@ The Hundred Year War is what system failure looks like. Fire Lord Sozin, once th
 
 What followed was a century of grinding expansion. The Southern Water Tribe was raided until its waterbenders were captured or killed; the Earth Kingdom lost territory piece by piece to Fire Nation colonies while Ba Sing Se pretended internally that nothing was wrong; only the Northern Water Tribe, protected by ice and distance, remained effectively untouched. Three nations could not combine effectively against one determined aggressor: the Earth Kingdom's size became fragmentation, the Water Tribes' distance became isolation, and the Air Nomads were simply gone. It took the Avatar's return — Aang, after 100 years in the ice — plus allies from every nation, including a Fire Nation prince, to end the war. Balance does not restore itself; people must restore it, often against their own governments.
 
-![A comet streaking over a burning landscape, symbolising a century of war](images/detail-hundred-year-war.svg)
+![Fire Nation soldiers marching beneath an orange sky during the Hundred Year War](images/detail-hundred-year-war.webp)
 
-*Sozin's Comet over a war-torn land: the weapon that opened the Hundred Year War and nearly closed it. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Fire Nation soldiers on the march beneath an orange sky: the military machine that waged the Hundred Year War, in a still from Avatar: The Last Airbender. Copyrighted material belonging to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders; no license is claimed. Used for editorial identification only.*
 
 ## Colonies, mixing, and the United Republic
 
@@ -72,9 +72,9 @@ Ending the war did not simply restore the old map, because a century of conquest
 
 The eventual answer, developed by Aang and Fire Lord Zuko, was something new in the world's history: the United Republic of Nations, a fifth, deliberately multinational state built on former colonial territory, with Republic City as its capital. For the first time, people of all four nations — benders and non-benders alike — could live as citizens of one polity whose identity was mixture itself. By the era of The Legend of Korra, some 70 years after the war, Republic City is a modern metropolis of automobiles, radio, industry, and pro-bending sport, governed first by a council drawn from the nations and later by an elected president. The United Republic does not abolish the Four Nations; it sits alongside them, making identity partly a matter of heritage and choice rather than birthplace alone.
 
-![A modern harbour city with towers, bridges, and people of many nations](images/detail-united-republic.svg)
+![Republic City skyline at night in The Legend of Korra](images/detail-republic-city.webp)
 
-*Republic City, capital of the United Republic of Nations, where all four nations live together. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Republic City at night in The Legend of Korra, capital of the United Republic of Nations, where people of all four nations live together. Copyrighted material belonging to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders; no license is claimed. Used for editorial identification only.*
 
 ## The nations in Korra's era
 
