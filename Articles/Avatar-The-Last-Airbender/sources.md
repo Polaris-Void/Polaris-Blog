@@ -20,4 +20,4 @@ The article text is original editorial writing. No source text was copied.
 - `images/detail-world-journey-map.svg` — original illustration created for Polaris Blog, released under the Apache License 2.0. It is an artistic interpretation of the subject, not official, screenshot, or promotional material. No third-party artwork was copied.
 - `images/detail-avatar-cycle.svg` — original illustration created for Polaris Blog, released under the Apache License 2.0. It is an artistic interpretation of the subject, not official, screenshot, or promotional material. No third-party artwork was copied.
 
-Avatar: The Last Airbender and related names belong to Nickelodeon, Paramount, and their respective rights holders. This article is independent editorial writing and claims no affiliation or license.
+Avatar: The Last Airbender and related names belong to Nickelodeon, Paramount, and their respective rights holders. This article is editorial writing and claims no affiliation or license.
