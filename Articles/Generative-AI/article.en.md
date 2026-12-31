@@ -59,9 +59,9 @@ Diffusion was not first. Generative adversarial networks, introduced in 2014, pi
 
 These families still matter. GAN-based methods drive face synthesis, image upscaling, and voice conversion; autoencoders sit inside many modern systems, including the latent space in which diffusion models work efficiently. The family tree is best read as variations on one theme: learn a compressed representation of a domain, then sample from it. Which variation wins depends on the medium, the budget, and whether speed, fidelity, diversity, or control matters most.
 
-![Family tree of deep generative models](images/detail-generative-model-types.png)
+![Diagram of a variational autoencoder](images/detail-variational-autoencoder.png)
 
-*The family tree of deep generative models: GANs, variational autoencoders, and their relatives. Cosmia Nebula, CC BY-SA 4.0, via Wikimedia Commons; resized.*
+*A variational autoencoder, one of the deep generative families: an encoder compresses input into a latent space, and a decoder samples from it to generate new output. EugenioTL, CC BY-SA 4.0, via Wikimedia Commons; resized.*
 
 ## One engine, many media
 

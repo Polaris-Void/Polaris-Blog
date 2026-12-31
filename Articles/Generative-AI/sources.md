@@ -29,12 +29,13 @@
   - License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) — https://creativecommons.org/licenses/by-sa/4.0
   - Source: https://commons.wikimedia.org/wiki/File:Example_of_Denoising_Diffusion_models.png
   - Changes: flattened onto a white background and resized. The resized version is offered under the same CC BY-SA 4.0 license.
-- `images/detail-generative-model-types.png` (1522×646)
-  - Original: Types of deep generative models (based on Figure 9 of Goodfellow's 2016 NIPS tutorial, arXiv:1701.00160).
-  - Credit: Cosmia Nebula (Wikimedia Commons)
+- `images/detail-variational-autoencoder.png` (1000×431)
+  - Original: VAE Basic.png — diagram of a variational autoencoder (encoder, latent space, decoder).
+  - Credit: EugenioTL (Wikimedia Commons)
   - License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) — https://creativecommons.org/licenses/by-sa/4.0
-  - Source: https://commons.wikimedia.org/wiki/File:Types_of_deep_generative_models.png
-  - Changes: flattened onto a white background. The flattened version is offered under the same CC BY-SA 4.0 license.
+  - Source: https://commons.wikimedia.org/wiki/File:VAE_Basic.png
+  - Changes: resized. The resized version is offered under the same CC BY-SA 4.0 license.
+
 - `images/detail-gan-synthetic-face.jpg` (1024×1024)
   - Original: GAN Mensch StyleGAN2 — image of a human being generated via GAN.
   - Credit: StyleGAN2
