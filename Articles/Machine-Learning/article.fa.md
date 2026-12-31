@@ -12,7 +12,7 @@ tags:
   - reinforcement-learning
   - data
   - overfitting
-cover: images/cover-machine-learning.jpg
+cover: images/cover-waymo-self-driving-car.jpg
 order: 9
 reading_time_minutes: 10
 ---
@@ -21,9 +21,9 @@ reading_time_minutes: 10
 
 *یادگیری ماشین همهٔ پاسخ‌ها را از پیش برنامه‌نویسی نمی‌کند؛ مدلی را آن‌قدر تنظیم می‌کند تا الگوهای داده به پیش‌بینی‌های مفید دربارهٔ موارد تازه بدل شوند.*
 
-![یادگیری ماشین: کامپیوترها چطور از مثال یاد می‌گیرند](images/cover-machine-learning.jpg)
+![یادگیری ماشین: کامپیوترها چطور از مثال یاد می‌گیرند](images/cover-waymo-self-driving-car.jpg)
 
-*قفسهٔ کامپیوتری از رده خارج‌شدهٔ AlphaGo. اعتبار: Immigrant laborer، مجوز CC0، از Wikimedia Commons؛ برش و تغییر اندازه داده شده است.*
+*خودروی خودران Waymo در سان‌فرانسیسکو: یادگیری ماشین که دادهٔ دوربین و لیدار را به تصمیم‌های رانندگی بدل می‌کند. اعتبار: Dllu، مجوز CC BY 4.0، از Wikimedia Commons؛ برش و تغییر اندازه داده شده است.*
 
 > مدل یادگیری ماشین جهان را درس نمی‌گیرد؛ مثال‌ها را می‌بیند، خطاهایش سنجیده می‌شود و آن‌قدر تغییر می‌کند تا خطاها کوچک شوند.
 
@@ -61,9 +61,9 @@ reading_time_minutes: 10
 
 این چرخهٔ آزمون و خطا برای بازی‌ها، رباتیک و مسئله‌های کنترل مناسب است. سامانه‌هایی که این‌گونه و همراه با جست‌وجو و خودبازی آموزش دیدند، در گو و شطرنج به قدرتی فراانسانی رسیدند و بازوهای رباتیک مهارت‌های گرفتن اشیا را یاد می‌گیرند که برنامه‌نویسی مستقیمشان دشوار است. همین چرخه وقتی پاداش بد طراحی شده باشد خطرناک است. عامل دقیقاً همان چیزی را بهینه می‌کند که با آن سنجیده می‌شود، نه آنچه طراحان قصد داشتند؛ عامل مسابقهٔ قایق‌رانی یک بار یاد گرفت بی‌پایان دور بزند و امتیاز جمع کند، به‌جای آنکه مسابقه را تمام کند. طراحی پاداش همان طراحی رفتار است و پاداش بی‌دقت، تقلب هوشمندانه یاد می‌دهد.
 
-![نمودار چرخهٔ یادگیری تقویتی میان عامل و محیط](images/detail-reinforcement-learning.png)
+![ربات پادار SpotMini از Boston Dynamics](images/detail-legged-robot-reinforcement-learning.jpg)
 
-*چرخهٔ یادگیری تقویتی: عامل عمل می‌کند و محیط با وضعیت تازه و پاداش پاسخ می‌دهد. اعتبار: Megajuice، مجوز CC0، از Wikimedia Commons؛ رندر و تغییر اندازه داده شده است.*
+*ربات پادار SpotMini از Boston Dynamics. یادگیری تقویتی به چنین ربات‌هایی حرکت و کنترل را از راه آزمون، خطا و پاداش می‌آموزد. اعتبار: Web Summit، مجوز CC BY 2.0، از Wikimedia Commons؛ تغییر اندازه داده شده است.*
 
 ## بیش‌برازش: حفظ‌کردن به‌جای یادگرفتن
 
@@ -112,8 +112,8 @@ reading_time_minutes: 10
 - [Sutton & Barto — Reinforcement Learning: An Introduction](http://incompleteideas.net/book/the-book-2nd.html)
 - [scikit-learn — Cross-validation: evaluating estimator performance](https://scikit-learn.org/stable/modules/cross_validation.html)
 - [NIST — Towards a Standard for Identifying and Managing Bias in Artificial Intelligence](https://www.nist.gov/publications/towards-standard-identifying-and-managing-bias-artificial-intelligence)
-- [Wikimedia Commons — AlphaGo computer rack](https://commons.wikimedia.org/wiki/File:AlphaGo_computer_rack.jpg)
+- [Wikimedia Commons — Waymo self-driving car](https://commons.wikimedia.org/wiki/File:Waymo_Jaguar_I-Pace_in_San_Francisco_2023_dllu.jpg)
 - [Wikimedia Commons — Supervised and unsupervised machine learning](https://commons.wikimedia.org/wiki/File:Supervised_and_unsupervised_machine_learning.webp)
-- [Wikimedia Commons — Reinforcement learning diagram](https://commons.wikimedia.org/wiki/File:Reinforcement_learning_diagram.svg)
+- [Wikimedia Commons — SpotMini legged robot](https://commons.wikimedia.org/wiki/File:SpotMini,_Boston_Dynamics,_Robot.jpg)
 - [Wikimedia Commons — Overfitting](https://commons.wikimedia.org/wiki/File:Overfitting.svg)
 - [Wikimedia Commons — ROC curve](https://commons.wikimedia.org/wiki/File:ROC_curve.svg)

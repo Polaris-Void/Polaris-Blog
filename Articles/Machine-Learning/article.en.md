@@ -12,7 +12,7 @@ tags:
   - reinforcement-learning
   - data
   - overfitting
-cover: images/cover-machine-learning.jpg
+cover: images/cover-waymo-self-driving-car.jpg
 order: 9
 reading_time_minutes: 10
 ---
@@ -21,9 +21,9 @@ reading_time_minutes: 10
 
 *Machine learning does not program every answer in advance. It adjusts a model until patterns in data become useful predictions about new cases.*
 
-![Machine Learning: How Computers Learn from Examples](images/cover-machine-learning.jpg)
+![Machine Learning: How Computers Learn from Examples](images/cover-waymo-self-driving-car.jpg)
 
-*A decommissioned AlphaGo computer rack. Immigrant laborer, CC0, via Wikimedia Commons; cropped and resized.*
+*A Waymo self-driving car in San Francisco: machine learning turning camera and lidar data into driving decisions. Dllu, CC BY 4.0, via Wikimedia Commons; cropped and resized.*
 
 > A machine learning model is not taught the world. It is shown examples, measured on its mistakes, and changed until those mistakes shrink.
 
@@ -61,9 +61,9 @@ Reinforcement learning removes the answer key altogether. An agent acts in an en
 
 This trial-and-error loop suits games, robotics, and control problems. Systems trained this way, combined with search and self-play, reached superhuman strength in Go and chess, while robotic arms learn grasping skills that are hard to script. The same loop is dangerous when rewards are badly specified. An agent optimises exactly what it is measured on, not what its designers intended — a boat-racing agent once learned to circle endlessly collecting points instead of finishing the race. Designing the reward is designing the behaviour, and a careless reward teaches clever cheating.
 
-![Diagram of the reinforcement learning loop between agent and environment](images/detail-reinforcement-learning.png)
+![A Boston Dynamics SpotMini legged robot](images/detail-legged-robot-reinforcement-learning.jpg)
 
-*The reinforcement learning loop: an agent acts, the environment responds with a new state and a reward. Megajuice, CC0, via Wikimedia Commons; rendered and resized.*
+*A Boston Dynamics SpotMini legged robot. Reinforcement learning teaches such robots locomotion and control through trial, error, and reward. Web Summit, CC BY 2.0, via Wikimedia Commons; resized.*
 
 ## Overfitting: memorising instead of learning
 
@@ -112,8 +112,8 @@ Machine learning is also bounded in principle. It finds correlations, not necess
 - [Sutton & Barto — Reinforcement Learning: An Introduction](http://incompleteideas.net/book/the-book-2nd.html)
 - [scikit-learn — Cross-validation: evaluating estimator performance](https://scikit-learn.org/stable/modules/cross_validation.html)
 - [NIST — Towards a Standard for Identifying and Managing Bias in Artificial Intelligence](https://www.nist.gov/publications/towards-standard-identifying-and-managing-bias-artificial-intelligence)
-- [Wikimedia Commons — AlphaGo computer rack](https://commons.wikimedia.org/wiki/File:AlphaGo_computer_rack.jpg)
+- [Wikimedia Commons — Waymo self-driving car](https://commons.wikimedia.org/wiki/File:Waymo_Jaguar_I-Pace_in_San_Francisco_2023_dllu.jpg)
 - [Wikimedia Commons — Supervised and unsupervised machine learning](https://commons.wikimedia.org/wiki/File:Supervised_and_unsupervised_machine_learning.webp)
-- [Wikimedia Commons — Reinforcement learning diagram](https://commons.wikimedia.org/wiki/File:Reinforcement_learning_diagram.svg)
+- [Wikimedia Commons — SpotMini legged robot](https://commons.wikimedia.org/wiki/File:SpotMini,_Boston_Dynamics,_Robot.jpg)
 - [Wikimedia Commons — Overfitting](https://commons.wikimedia.org/wiki/File:Overfitting.svg)
 - [Wikimedia Commons — ROC curve](https://commons.wikimedia.org/wiki/File:ROC_curve.svg)

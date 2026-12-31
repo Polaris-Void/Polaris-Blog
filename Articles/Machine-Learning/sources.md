@@ -9,24 +9,26 @@
 - NIST — Towards a Standard for Identifying and Managing Bias in Artificial Intelligence (sources of bias in data, models, and deployment): https://www.nist.gov/publications/towards-standard-identifying-and-managing-bias-artificial-intelligence
 
 ## Images
-- `images/cover-machine-learning.jpg` (1600×900)
-  - Original: AlphaGo computer rack — decommissioned AlphaGo backend rack.
-  - Credit: Immigrant laborer (Wikimedia Commons)
-  - License: CC0 1.0 Universal (public domain dedication) — https://creativecommons.org/publicdomain/zero/1.0/
-  - Source: https://commons.wikimedia.org/wiki/File:AlphaGo_computer_rack.jpg
+- `images/cover-waymo-self-driving-car.jpg` (1200×675)
+  - Original: Waymo Jaguar I-Pace in San Francisco 2023 dllu.jpg — a Waymo self-driving car.
+  - Credit: Dllu (Wikimedia Commons)
+  - License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0
+  - Source: https://commons.wikimedia.org/wiki/File:Waymo_Jaguar_I-Pace_in_San_Francisco_2023_dllu.jpg
   - Changes: cropped to 16:9 and resized.
+
 - `images/detail-supervised-unsupervised-learning.png` (1347×633)
   - Original: Supervised and unsupervised machine learning (diagram).
   - Credit: Langs, G., Röhrich, S., Hofmanninger, J. et al.
   - License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0
   - Source: https://commons.wikimedia.org/wiki/File:Supervised_and_unsupervised_machine_learning.webp
   - Changes: converted from WebP to PNG and resized.
-- `images/detail-reinforcement-learning.png` (1280×1238)
-  - Original: Reinforcement learning diagram — agent, environment, state, action, reward loop.
-  - Credit: Megajuice (Wikimedia Commons)
-  - License: CC0 1.0 Universal (public domain dedication) — https://creativecommons.org/publicdomain/zero/1.0/
-  - Source: https://commons.wikimedia.org/wiki/File:Reinforcement_learning_diagram.svg
-  - Changes: rendered from SVG on a white background and resized.
+- `images/detail-legged-robot-reinforcement-learning.jpg` (1000×663)
+  - Original: SpotMini, Boston Dynamics, Robot.jpg — a Boston Dynamics SpotMini legged robot.
+  - Credit: Web Summit
+  - License: Creative Commons Attribution 2.0 Generic (CC BY 2.0) — https://creativecommons.org/licenses/by/2.0
+  - Source: https://commons.wikimedia.org/wiki/File:SpotMini,_Boston_Dynamics,_Robot.jpg
+  - Changes: resized and recompressed.
+
 - `images/detail-overfitting.png` (1280×1280)
   - Original: Overfitting — diagram showing overfitting of a classifier.
   - Credit: Chabacano (Wikimedia Commons)
