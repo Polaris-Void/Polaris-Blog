@@ -11,7 +11,7 @@ tags:
   - ba-sing-se
   - toph
   - kyoshi
-cover: images/cover-ba-sing-se.svg
+cover: images/cover-ba-sing-se-walls.webp
 order: 18
 reading_time_minutes: 10
 ---
@@ -22,9 +22,9 @@ reading_time_minutes: 10
 
 > **Spoiler warning:** This article discusses the complete story of Avatar: The Last Airbender (2005–2008) and major events of The Legend of Korra, including both endings.
 
-![The great outer wall and rings of Ba Sing Se](images/cover-ba-sing-se.svg)
+![Aerial view of Ba Sing Se with its ring walls and dense districts](images/cover-ba-sing-se-walls.webp)
 
-*The immense outer wall and ringed districts of Ba Sing Se, capital of the Earth Kingdom. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Ba Sing Se from above: the ring walls and dense districts of the Earth Kingdom capital. Still from Avatar: The Last Airbender © Nickelodeon / Paramount / Avatar Studios; no license is claimed and the image is used for editorial identification only.*
 
 > The Earth Kingdom endures everything, including its own rulers; that is both its strength and its wound.
 
@@ -46,9 +46,9 @@ Travel away from the capital and the kingdom changes character. Omashu, a mounta
 
 Kyoshi Island, off the southern coast, is named for Avatar Kyoshi, who separated it from the mainland to protect her people from Chin the Conqueror, an earthbending warlord who had seized nearly the whole kingdom before her. The island is defended by the Kyoshi Warriors, non-bending fighters, traditionally women, who wear Kyoshi's green armor and face paint and fight with fans and discipline; Suki, their leader, becomes one of the war's quiet heroes. Gaoling, in the south, is a wealthy town dominated by the Beifong family, whose blind daughter Toph secretly fights in earthbending tournaments as the Blind Bandit. Each place is recognizably Earth Kingdom and unmistakably itself, which is precisely the point.
 
-![Omashu, a mountain city of chutes and stone towers](images/detail-omashu.svg)
+![Omashu, the conical mountain city of the Earth Kingdom](images/detail-omashu.webp)
 
-*Omashu, the mountain city of delivery chutes, ruled by King Bumi. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Omashu, the mountain city of delivery chutes ruled by King Bumi. Still from Avatar: The Last Airbender © Nickelodeon / Paramount / Avatar Studios; no license is claimed and the image is used for editorial identification only.*
 
 ## Desert, swamp, and the edges of the map
 
@@ -56,9 +56,9 @@ The kingdom's geography contains worlds of its own. The Si Wong Desert, a vast s
 
 In the southwest, the Foggy Swamp is a vast wetland inside Earth Kingdom territory, home to the Foggy Swamp Tribe of waterbenders and to a banyan-grove tree so spiritually charged that time and memory behave strangely beneath its canopy. Aang, Katara, and Sokka each see visions there of people they have lost or not yet met. The swamp's philosophy, that all life is one connected organism, sits oddly inside a kingdom of walls and rings, and that oddity is the kingdom in miniature. The Earth Kingdom contains multitudes, including a waterbending tribe, a desert that ignores it, and a swamp that contradicts it.
 
-![Kyoshi Island with its bay, statue, and warrior village](images/detail-kyoshi-island.svg)
+![Kyoshi Island village beneath the statue of Avatar Kyoshi](images/detail-kyoshi-island-village.webp)
 
-*Kyoshi Island, guarded by the Kyoshi Warriors in green and gold. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*The village on Kyoshi Island, watched over by the tall statue of Avatar Kyoshi. Still from Avatar: The Last Airbender © Nickelodeon / Paramount / Avatar Studios; no license is claimed and the image is used for editorial identification only.*
 
 ## Earthbending: endurance, neutral jing, and metal
 
@@ -72,9 +72,9 @@ The Hundred Year War carved into the kingdom more deeply than into any other nat
 
 The dispute is some of the franchise's most mature writing, because nobody in it is simply wrong. The land was stolen; the people living on it were also, by then, genuinely of it. The Earth Kingdom's loss was real, and so was the colonists' belonging. That the answer was a new nation rather than a restored border says much about the series' politics: balance is not the same as rewinding history, and endurance sometimes means accepting that the map has changed for good.
 
-![A stylized map of the Earth Kingdom continent](images/detail-earth-kingdom-map.svg)
+![The Four Nations world map, with the Earth Kingdom continent at its centre](images/detail-four-nations-world-map.webp)
 
-*A stylized map of the Earth Kingdom: continent, desert, swamp, and walled capital. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*The Four Nations world map from the series opening, with the vast Earth Kingdom continent at its centre, via Avatar News. © Nickelodeon / Paramount / Avatar Studios; no license is claimed and the image is used for editorial identification only.*
 
 ## The Korra era: Hou-Ting, Kuvira, and the Earth Empire
 

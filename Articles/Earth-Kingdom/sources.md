@@ -12,9 +12,23 @@
 
 ## Images
 
-- `images/cover-ba-sing-se.svg`: an original illustration created for Polaris Blog, released under the Apache License 2.0. It is an artistic interpretation of the subject, not official artwork, not a screenshot, and not promotional material. No third-party artwork was copied.
-- `images/detail-omashu.svg`: an original illustration created for Polaris Blog, released under the Apache License 2.0. It is an artistic interpretation of the subject, not official artwork, not a screenshot, and not promotional material. No third-party artwork was copied.
-- `images/detail-kyoshi-island.svg`: an original illustration created for Polaris Blog, released under the Apache License 2.0. It is an artistic interpretation of the subject, not official artwork, not a screenshot, and not promotional material. No third-party artwork was copied.
-- `images/detail-earth-kingdom-map.svg`: an original illustration created for Polaris Blog, released under the Apache License 2.0. It is an artistic interpretation of the subject, not official artwork, not a screenshot, and not promotional material. No third-party artwork was copied.
+All four images are copyrighted stills/key art. No license is claimed for any of them; they are used for editorial identification only. Avatar: The Last Airbender and the artwork belong to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders.
 
-Avatar: The Last Airbender, The Legend of Korra, and related names, characters, and places belong to Nickelodeon, Paramount, and their respective rights holders. These articles are editorial writing; no affiliation or endorsement is claimed, and no license to the underlying franchise material is claimed.
+- `images/cover-ba-sing-se-walls.webp` — Aerial view of Ba Sing Se and its ring walls, still from Avatar: The Last Airbender.
+  - Source image: https://static.wikia.nocookie.net/avatar/images/6/6f/Ba_Sing_Se.png/revision/latest?cb=20210511175636&path-prefix=de
+  - Source: Avatar Wiki (German edition), file "Ba Sing Se.png".
+  - Changes: cropped to 16:9, resized to 1200px wide, and re-encoded as WebP.
+- `images/detail-omashu.webp` — Omashu mountain city, still from Avatar: The Last Airbender.
+  - Source image: https://static.wikia.nocookie.net/avatar/images/e/ec/Omashu.jpg/revision/latest?cb=20201024104139&path-prefix=de
+  - Source: Avatar Wiki (German edition), file "Omashu.jpg".
+  - Changes: resized to 1000px wide and re-encoded as WebP.
+- `images/detail-kyoshi-island-village.webp` — Kyoshi Island village beneath Avatar Kyoshi's statue, still from Avatar: The Last Airbender.
+  - Source image: https://static.wikia.nocookie.net/avatar/images/b/b5/Oyajis_Dorf.png/revision/latest?cb=20201211111924&path-prefix=de
+  - Source: Avatar Wiki (German edition), file "Oyajis Dorf.png".
+  - Changes: resized to 1000px wide and re-encoded as WebP.
+- `images/detail-four-nations-world-map.webp` — Four Nations world map from the series opening, Earth Kingdom continent at its centre.
+  - Source image: https://avatar-news.com/img/atla/four-nations-world-map-1200.webp
+  - Source page: https://avatar-news.com/projects/atla-animated/
+  - Changes: resized to 1000px wide and re-encoded as WebP.
+
+Avatar: The Last Airbender, The Legend of Korra, and related names, characters, and places belong to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders. These articles are editorial writing; no affiliation or endorsement is claimed, and no license to the underlying franchise material is claimed.
