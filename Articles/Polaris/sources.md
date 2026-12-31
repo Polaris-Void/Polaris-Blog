@@ -20,6 +20,7 @@
   - Source: https://www.noirlab.edu/public/images/iotw2506a/
   - Mirror: https://commons.wikimedia.org/wiki/File:Star_Trails_Above_Gemini_North_(iotw2506a).jpg
   - Changes: cropped and resized.
+  - Hi-res upgrade: main 1600×900 (398,665 bytes, kept optimized for slow networks) plus `images/cover-polaris-star-trails@2x.jpg` 2560×1440 (1,224,150 bytes) for lightbox, same crop from the Wikimedia/NOIRLab original (4643×3033); no upscaling.
 - `images/map-ursa-minor-polaris.png` (1600×900)
   - Original: Ursa Minor constellation map (negative version), showing Polaris (α) at the end of the Little Dipper handle with Kochab (β) and Pherkad (γ).
   - Credit: Torsten Bronger (Wikimedia Commons user Bronger)
