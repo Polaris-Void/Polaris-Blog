@@ -16,10 +16,11 @@ All four images are copyrighted promotional artwork or stills from Avatar: The L
 
 - `images/cover-book-three-fire-key-art.webp`
   - Original: Official Book Three: Fire key art (cropped above the title block): shirtless Aang with glowing arrow before giant glaring eyes on a red, calligraphy-covered background
-  - Source image: https://avatar-news.com/img/atla/book-three-fire-key-art-aang-fire-lord-eyes-1200.webp
+  - Source image: https://avatar-news.com/img/atla/book-three-fire-key-art-aang-fire-lord-eyes.webp
   - Source page: https://avatar-news.com/projects/atla-animated/
   - Rights: Copyrighted promotional artwork / still. The work and artwork belong to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders. No license is claimed; editorial identification use only.
   - Changes: resized/converted to WebP for the web (1200x791, 78,832 bytes); no other alteration to the artwork.
+  - Hi-res upgrade: unsuffixed avatar-news original 1800×1187 (141,920 bytes) replaces the 1200px variant; largest published version found, no upscaling. Detail final Agni Kai upgraded to 2020×1068 from the same Sideshow source; fire-nation-capital (800×450) and day-of-black-sun (800×470) sources publish no larger version.
 - `images/detail-fire-nation-capital.webp`
   - Original: Still of the Fire Nation Capital / Hari Bulkan inside the dormant volcanic caldera, credited to Nickelodeon Animation Studio on the source page
   - Source image: https://images.thedirect.com/media/photos/firenationcapital1.png
