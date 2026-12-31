@@ -14,10 +14,11 @@ All four images are copyrighted promotional/editorial material. No license is cl
 
 - `images/cover-avatar-aang-adult-avatar-state.webp` (main/cover image)
   - Original: Official textless Paramount+ hero key art for the film Avatar Aang: The Last Airbender (released on Paramount+ 2026-07-25): adult Aang with eyes and arrow glowing in the Avatar State against teal carved Air Nomad circles
-  - Source image: https://avatar-news.com/img/movie/aang-movie-hero-avatar-state-aang-textless-1200.webp
+  - Source image: https://avatar-news.com/img/movie/aang-movie-hero-avatar-state-aang-textless.webp
   - Source page: https://avatar-news.com/projects/avatar-aang-film/ (image credited there to Paramount+ / Avatar Studios)
   - Rights: Copyrighted promotional key art. Character and artwork belong to Paramount, Nickelodeon, Avatar Studios, and their respective rights holders. No license is claimed; editorial identification use only.
   - Changes: none to the artwork; downloaded as published (1200x675 WebP, 29,606 bytes).
+  - Hi-res upgrade: unsuffixed avatar-news original 1800×1013 (51,842 bytes) replaces the 1200px variant; this is the largest published version found, no upscaling. Detail: `detail-avatar-aang-avatar-state@2x.png` 1920×1080 added from the same IGN source.
 - `images/detail-avatar-aang-glider.jpg` (new)
   - Original: Nickelodeon promotional artwork of Aang flying on his glider staff, with series title treatment
   - Source image: https://lightbox-prod.imgix.net/images/assets/100238492-5593260-Avatar_The_Last_Airbender_S3_STV1.jpg
