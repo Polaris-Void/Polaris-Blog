@@ -11,7 +11,7 @@ tags:
   - zuko
   - sozins-comet
   - fire-nation
-cover: images/cover-sozins-comet.svg
+cover: images/cover-book-three-fire-key-art.webp
 order: 14
 reading_time_minutes: 10
 ---
@@ -22,9 +22,9 @@ reading_time_minutes: 10
 
 > **Spoiler warning:** This article discusses the complete third and final season of Avatar: The Last Airbender, Book Three: Fire (2007–2008), and therefore the ending of the whole series.
 
-![Illustrated comet crossing a red sky above dark rooftops](images/cover-sozins-comet.svg)
+![Aang with glowing arrow before Fire Lord Ozai's eyes in Book Three: Fire key art](images/cover-book-three-fire-key-art.webp)
 
-*A comet crossing a red sky above dark rooftops, imagining Sozin's Comet. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Book Three: Fire key art: Aang, his arrow glowing, before the glaring eyes of Fire Lord Ozai on a red, calligraphy-covered ground. Copyrighted material belonging to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders; no license is claimed. Used for editorial identification only.*
 
 > Fire can burn a kingdom or warm a room; Book Three is about learning the difference before the comet arrives.
 
@@ -38,9 +38,9 @@ Disguised in Fire Nation clothing, the group travels toward the capital for the 
 
 Zuko, restored as crown prince, discovers that getting what he wanted does not quiet him. "The Beach" sends Zuko, Azula, Mai, and Ty Lee on an enforced holiday to Ember Island, where campfire confessions expose the damage beneath their competence. Ty Lee fears being one of identical sisters; Mai learned emotional silence at home; Azula admits, almost, that her mother thought her a monster; Zuko names his anger at himself. It explains how an imperial family manufactures lonely weapons. Meanwhile Combustion Man hunts Aang.
 
-![Illustrated volcanic island capital with red roofs and a harbor](images/detail-fire-nation-capital.svg)
+![Aerial view of the Fire Nation Capital inside its volcanic caldera](images/detail-fire-nation-capital.webp)
 
-*A volcanic island capital of red roofs above a harbor, imagining the Fire Nation capital. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*The Fire Nation Capital inside its volcanic caldera, with Hari Bulkan and the Royal Palace at its centre, in a still from Avatar: The Last Airbender. Copyrighted material belonging to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders; no license is claimed. Used for editorial identification only.*
 
 "The Avatar and the Fire Lord" is the season's historical hinge. Through Roku's memories and Sozin's testament, Aang and Zuko learn parallel truths: Avatar Roku and Fire Lord Sozin were once friends; Sozin betrayed Roku to pursue empire; and Zuko descends from both men, Roku through his mother Ursa and Sozin through Ozai. Destiny, the episode suggests, is inherited conflict, not inherited guilt. Iroh gives Zuko this knowledge as a gift. "The Runaway" tests Katara and Toph's friendship. By the invasion, everyone has been shown a possible self.
 
@@ -54,9 +54,9 @@ That question shadows Aang in "Nightmares and Daydreams," a comic, anxious prelu
 
 "The Day of Black Sun," in two parts, is the invasion the series has planned since the desert library. During the solar eclipse, firebenders lose their bending, and a coalition of Earth Kingdom and Water Tribe forces, led by Hakoda and Sokka, assaults the Fire Nation capital. Azula already knows the plan. She stalls the children while Ozai hides; when the eclipse ends, airships destroy the submarines. The adults surrender so the children can escape, buying the future with their freedom.
 
-![Illustrated black sun eclipse above a harbor invasion](images/detail-day-of-black-sun.svg)
+![Invasion force beneath the total solar eclipse of the Day of Black Sun](images/detail-day-of-black-sun.webp)
 
-*A black sun during an eclipse above a harbor, imagining the Day of Black Sun. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Members of the invasion force climb toward the Fire Nation Capital beneath the total solar eclipse of the Day of Black Sun, in a still from Avatar: The Last Airbender. Copyrighted material belonging to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders; no license is claimed. Used for editorial identification only.*
 
 Inside the palace, Zuko makes the season's decisive moral move. During the eclipse, when Ozai cannot firebend, Zuko confronts his father, rejects the lie that the Fire Nation is spreading greatness, and declares he will join the Avatar and free Iroh. Ozai stalls him with news of Ursa's banishment, then, as the eclipse ends, hurls lightning. Zuko redirects it, using Iroh's lesson, and leaves. Redemption is a sequence of costly actions begun before anyone has forgiven him.
 
@@ -82,9 +82,9 @@ His friends divide for the final battles. Sokka, Toph, and Suki board the airshi
 
 The finale intercuts four struggles. Aang fights Ozai among stone pillars under a red sky, using all four elements but refusing the killing blow even when the Avatar State, unlocked by a rock striking his lightning scar, gives him overwhelming power. He restrains Ozai and energybends, removing his firebending at risk to himself. Whether energybending arrives late can be debated; in canon it is prepared by earlier lion-turtle imagery and Aang's refusal to kill. It is the hardest available act.
 
-![Illustrated blue and orange flames facing each other in a courtyard](images/detail-final-agni-kai.svg)
+![Azula's blue fire and Zuko's orange fire colliding in the final Agni Kai](images/detail-final-agni-kai.webp)
 
-*Blue and orange flames facing each other across a courtyard, imagining the final Agni Kai. Original illustration created for Polaris Blog; released under the Apache License 2.0. It is an artistic interpretation, not official artwork.*
+*Azula's blue flames and Zuko's orange flames collide across the coronation plaza during the final Agni Kai under Sozin's Comet, in a still from Avatar: The Last Airbender. Copyrighted material belonging to Nickelodeon, Paramount, Avatar Studios, and their respective rights holders; no license is claimed. Used for editorial identification only.*
 
 Zuko challenges Azula to an Agni Kai for the throne and, calm at last, matches her blue fire with control. When she aims lightning at Katara instead, Zuko throws himself into its path. Katara then defeats Azula by freezing her in place and chaining her to a grate, after which Azula breaks down sobbing and breathing fire. Azula is not redeemed; she is a terrified girl whose only language was control. Sokka, Toph, and Suki crash the fleet and Ba Sing Se is freed. The war ends by coordinated mercy and courage.
 
