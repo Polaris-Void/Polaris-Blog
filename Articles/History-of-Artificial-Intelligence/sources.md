@@ -18,6 +18,7 @@
   - License: Public domain
   - Source: https://commons.wikimedia.org/wiki/File:Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg
   - Changes: none (downloaded as-is).
+  - Hi-res upgrade: Wikimedia original size 1340×1024 (349,416 bytes, recompressed) replaces the 960px resize; this is the full original, no larger version exists, no upscaling.
 - `images/detail-alan-turing-1936.jpg` (733×745)
   - Original: Alan Turing (1912–1954) in 1936 at Princeton University.
   - Credit: Unknown photographer
