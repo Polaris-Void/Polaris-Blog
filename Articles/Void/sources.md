@@ -14,12 +14,13 @@
 - ESA — Euclid Flagship Mock Galaxy Catalogue (cover image): https://sci.esa.int/j/59348
 
 ## Images
-- `images/cover-void-cosmic-web.jpg` (1500×845, kept from the previous version)
+- `images/cover-void-cosmic-web.jpg` (1280×720)
   - Original: Euclid flagship mock galaxy catalogue
   - Credit: J. Carretero (PIC), P. Tallada (PIC), S. Serrano (ICE) and the Euclid Consortium Cosmological Simulations SWG
   - Source: https://sci.esa.int/j/59348
   - License: ESA image; confirm the exact ESA reuse terms for this image before public release (carried over from the previous version's note).
   - Changes: resized to 1500x845, contrast/color adjusted, sharpened.
+  - Hi-res upgrade: main 1280×720 (377,476 bytes, kept optimized for slow networks) plus `images/cover-void-cosmic-web@2x.jpg` 2560×1440 (1,937,631 bytes) for lightbox; same crop region (x=467, y=63, 416×234 in the 1920×360 rendering) taken from the full ESA original (36000×6750, https://sci.esa.int/j/59348) with the same mild colour/contrast adjustment; no upscaling.
 - `images/detail-void-dark-matter-volume.jpg` (1440×810, kept from the previous version)
   - Original: Three-Dimensional Distribution of Dark Matter in the Universe
   - Credit: NASA, ESA, and R. Massey (California Institute of Technology)
