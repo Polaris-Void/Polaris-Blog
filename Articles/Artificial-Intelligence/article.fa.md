@@ -12,7 +12,7 @@ tags:
   - history
   - robotics
   - ai-safety
-cover: images/cover-asimo-robot.jpg
+cover: images/cover-sophia-robot.jpg
 order: 4
 reading_time_minutes: 10
 ---
@@ -21,9 +21,9 @@ reading_time_minutes: 10
 
 *هوش مصنوعی یک ماشین یا یک جهش واحد نیست؛ خانواده‌ای از روش‌هاست برای اینکه رایانه‌ها ببینند، پیش‌بینی کنند، تصمیم بگیرند و عمل کنند.*
 
-![هوش مصنوعی، به زبان دقیق](images/cover-asimo-robot.jpg)
+![هوش مصنوعی، به زبان دقیق](images/cover-sophia-robot.jpg)
 
-*ASIMO، ربات انسان‌نمای ساخته‌شده برای راه‌رفتن، دویدن و تعامل با انسان؛ چهره‌ای دیدنی برای حوزه‌ای که بیشترش نرم‌افزار نامرئی است. World Wide Gifts، مجوز CC BY-SA 2.0، از راه Wikimedia Commons؛ تغییر اندازه داده شده است.*
+*Sophia، ربات انسان‌نما؛ چهره‌ای دیدنی برای حوزه‌ای که بیشترش نرم‌افزار نامرئی است. ITU Pictures، مجوز CC BY 2.0، از راه Wikimedia Commons؛ برش و تغییر اندازه داده شده است.*
 
 > «هوش» در هوش مصنوعی نام مجموعه‌ای از کارهاست که خوب انجام می‌شوند، نه رونوشت اثبات‌شدهٔ ذهن انسان.
 
@@ -59,9 +59,9 @@ reading_time_minutes: 10
 
 شبکهٔ عصبی تابعی ریاضی و لایه‌لایه است که الهام سستی از نورون‌ها گرفته، نه مغز شبیه‌سازی‌شده. هر واحد ورودی‌های وزن‌دار را ترکیب می‌کند، تبدیل غیرخطی ساده‌ای اعمال می‌کند و نتیجه را جلو می‌فرستد. آموزش، وزن‌ها را، که گاهی میلیاردها عددند، چنان تنظیم می‌کند که خروجی شبکه روی مثال‌های آموزشی به خروجی دلخواه نزدیک‌تر شود. روش استاندارد، پس‌انتشار خطا، سهم هر وزن در خطا را به‌صرفه محاسبه می‌کند و گرادیان‌کاهی آن وزن‌ها را روی سطح خطا به سوی پایین می‌راند.
 
-![نمودار یک شبکهٔ عصبی مصنوعی](images/detail-neural-networks-diagram.png)
+![نمودار یک شبکهٔ عصبی مصنوعی](images/detail-neural-network-diagram.png)
 
-*شبکهٔ عصبی مصنوعی کوچک: ورودی‌ها در چپ، لایه‌های پنهان در میانه و خروجی‌ها در راست. سامانه‌های واقعی ممکن است میلیاردها اتصال وزن‌دار داشته باشند. Cburnett، مجوز CC BY-SA 3.0، از راه Wikimedia Commons؛ رندر و تغییر اندازه داده شده است.*
+*شبکهٔ عصبی مصنوعی کوچک: ورودی‌ها در چپ، لایهٔ پنهان در میانه و خروجی در راست. سامانه‌های واقعی ممکن است میلیاردها اتصال وزن‌دار داشته باشند. Dake و Mysid، مجوز CC BY 1.0، از راه Wikimedia Commons؛ از SVG روی پس‌زمینهٔ سفید رندر و تغییر اندازه داده شده است.*
 
 «عمیق» فقط یعنی لایه‌های بسیار. عمق به شبکه اجازه می‌دهد ویژگی‌ها را مرحله‌به‌مرحله بسازد: لبه‌ها به شکل‌ها و شکل‌ها به اشیا؛ نویسه‌ها به واژه‌ها و واژه‌ها به بازنمایی‌های معنادار. در حدود سال 2012، شبکه‌های عمیق آموزش‌دیده روی مجموعه‌های بزرگ تصویر، شناخت تصویر را به‌تندی بهبود دادند و روش‌های مشابه خیلی زود بازشناسی گفتار، ترجمه و سرانجام مدل‌سازی زبان را دگرگون کردند.
 
@@ -129,8 +129,8 @@ reading_time_minutes: 10
 - [Stanford Institute for Human-Centered AI — AI Index Report](https://aiindex.stanford.edu/report/)
 - [NIST — AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
 - [European Commission — AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
-- [Wikimedia Commons — ASIMO at Disneyland](https://commons.wikimedia.org/wiki/File:USA_-_California_-_Disneyland_-_Asimo_Robot_-_14.jpg)
+- [Wikimedia Commons — Sophia robot](https://commons.wikimedia.org/wiki/File:Sophia_(robot).jpg)
 - [Wikimedia Commons — Alan Turing Aged 16](https://commons.wikimedia.org/wiki/File:Alan_Turing_Aged_16.jpg)
-- [Wikimedia Commons — Artificial Neural Network](https://commons.wikimedia.org/wiki/File:Artificial_neural_network.svg)
+- [Wikimedia Commons — Neural network](https://commons.wikimedia.org/wiki/File:Neural_network.svg)
 - [Wikimedia Commons — MNIST Dataset Example](https://commons.wikimedia.org/wiki/File:MNIST_dataset_example.png)
 - [Wikimedia Commons — IBM Deep Blue at Computer History Museum](https://commons.wikimedia.org/wiki/File:IBM_Deep_Blue_at_Computer_History_Museum_(9361685537).jpg)

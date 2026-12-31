@@ -12,7 +12,7 @@ tags:
   - history
   - robotics
   - ai-safety
-cover: images/cover-asimo-robot.jpg
+cover: images/cover-sophia-robot.jpg
 order: 4
 reading_time_minutes: 10
 ---
@@ -21,9 +21,9 @@ reading_time_minutes: 10
 
 *Artificial intelligence is not one machine or one breakthrough, but a family of methods for making computers perceive, predict, decide, and act.*
 
-![Artificial Intelligence, Explained](images/cover-asimo-robot.jpg)
+![Artificial Intelligence, Explained](images/cover-sophia-robot.jpg)
 
-*ASIMO, a humanoid robot built to walk, run, and interact with people — a visible face for a field that is mostly invisible software. World Wide Gifts, CC BY-SA 2.0, via Wikimedia Commons; resized.*
+*Sophia, a humanoid robot — a visible face for a field that is mostly invisible software. ITU Pictures, CC BY 2.0, via Wikimedia Commons; cropped and resized.*
 
 > “Intelligence” in AI names a set of tasks performed well, not a proven copy of a human mind.
 
@@ -59,9 +59,9 @@ None is automatically superior. Rules suit exact, auditable knowledge; learning 
 
 A neural network is a layered mathematical function loosely inspired by neurons, not a simulated brain. Each unit combines weighted inputs, applies a simple nonlinear transformation, and passes the result onward. Training adjusts the weights — sometimes billions of them — so that the network’s output moves closer to the desired output on training examples. The standard method, backpropagation, efficiently assigns credit for an error to weights throughout the network, and gradient descent nudges those weights downhill on an error surface.
 
-![Diagram of an artificial neural network](images/detail-neural-networks-diagram.png)
+![Diagram of an artificial neural network](images/detail-neural-network-diagram.png)
 
-*A small artificial neural network: inputs on the left, hidden layers in the middle, outputs on the right. Real systems may have billions of weighted connections. Cburnett, CC BY-SA 3.0, via Wikimedia Commons; rendered and resized.*
+*A small artificial neural network: inputs on the left, a hidden layer in the middle, and an output on the right. Real systems may have billions of weighted connections. Dake and Mysid, CC BY 1.0, via Wikimedia Commons; rendered from SVG on a white background and resized.*
 
 “Deep” simply means many layers. Depth lets a network build features in stages: edges into shapes, shapes into objects; characters into words, words into meaning-bearing representations. Around 2012, deep networks trained on large image collections sharply improved image recognition, and similar methods soon transformed speech recognition, translation, and eventually language modelling. The 2015 review by Yann LeCun, Yoshua Bengio, and Geoffrey Hinton is a standard account of why representation learning — letting the system discover useful internal features — mattered so much.
 
@@ -129,8 +129,8 @@ A sober outlook is therefore neither worship nor dismissal. Treat AI as a set of
 - [Stanford Institute for Human-Centered AI — AI Index Report](https://aiindex.stanford.edu/report/)
 - [NIST — AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
 - [European Commission — AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
-- [Wikimedia Commons — ASIMO at Disneyland](https://commons.wikimedia.org/wiki/File:USA_-_California_-_Disneyland_-_Asimo_Robot_-_14.jpg)
+- [Wikimedia Commons — Sophia robot](https://commons.wikimedia.org/wiki/File:Sophia_(robot).jpg)
 - [Wikimedia Commons — Alan Turing Aged 16](https://commons.wikimedia.org/wiki/File:Alan_Turing_Aged_16.jpg)
-- [Wikimedia Commons — Artificial Neural Network](https://commons.wikimedia.org/wiki/File:Artificial_neural_network.svg)
+- [Wikimedia Commons — Neural network](https://commons.wikimedia.org/wiki/File:Neural_network.svg)
 - [Wikimedia Commons — MNIST Dataset Example](https://commons.wikimedia.org/wiki/File:MNIST_dataset_example.png)
 - [Wikimedia Commons — IBM Deep Blue at Computer History Museum](https://commons.wikimedia.org/wiki/File:IBM_Deep_Blue_at_Computer_History_Museum_(9361685537).jpg)
