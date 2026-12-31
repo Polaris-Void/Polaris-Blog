@@ -11,12 +11,13 @@
 - C2PA — Content Authenticity Initiative (content credentials and provenance standard): https://c2pa.org/
 
 ## Images
-- `images/cover-generative-ai.jpg` (1600×900)
+- `images/cover-generative-ai.jpg` (1920×1080)
   - Original: Stable Diffusion - In Spain - 1 (AI-generated street scene).
   - Credit: Stable Diffusion/Tullius Detritus
   - License: Public domain, as marked on Wikimedia Commons for this AI-generated work.
   - Source: https://commons.wikimedia.org/wiki/File:Stable_Diffusion_-_In_Spain_-_1.png
   - Changes: cropped to 16:9, converted to JPEG, and resized.
+  - Hi-res upgrade: main 1920×1080 (374,343 bytes) plus `images/cover-generative-ai@2x.jpg` 2560×1440 (735,266 bytes) for lightbox, same 16:9 crop from the Wikimedia original (3616×2048); no upscaling.
 - `images/detail-transformer-architecture.png` (1280×1346)
   - Original: Transformer, full architecture (illustration of the Transformer and attention mechanism).
   - Credit: dvgodoy (Wikimedia Commons)
