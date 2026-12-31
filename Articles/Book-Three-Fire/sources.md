@@ -16,4 +16,4 @@
 - `images/detail-day-of-black-sun.svg` — original illustration created for Polaris Blog, released under the Apache License 2.0. It is an artistic interpretation of the Day of Black Sun eclipse, not official artwork, not a screenshot, and not promotional material. No third-party artwork was copied.
 - `images/detail-final-agni-kai.svg` — original illustration created for Polaris Blog, released under the Apache License 2.0. It is an artistic interpretation of the final Agni Kai, not official artwork, not a screenshot, and not promotional material. No third-party artwork was copied.
 
-Avatar: The Last Airbender and related names belong to Nickelodeon, Paramount, and their respective rights holders. This article is independent editorial writing; no affiliation or license is claimed.
+Avatar: The Last Airbender and related names belong to Nickelodeon, Paramount, and their respective rights holders. This article is editorial writing; no affiliation or license is claimed.
